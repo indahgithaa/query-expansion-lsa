@@ -15,10 +15,12 @@ from qe_lsa.evaluate import aggregate, holm, stratified_bootstrap, verdict, wilc
 from qe_lsa.pipeline import METHODS
 
 
-def main():
-    df = pd.read_json(config.RESULTS_DIR / "04_test_runs.jsonl", lines=True)
+def load_wide(df: pd.DataFrame) -> pd.DataFrame:
     wide = df.pivot_table(index=["seed", "scenario", "qid", "qtype"], columns="method", values="rank").reset_index()
-    wide = wide.sort_values(["seed", "scenario", "qid"]).reset_index(drop=True)
+    return wide.sort_values(["seed", "scenario", "qid"]).reset_index(drop=True)
+
+
+def report(wide: pd.DataFrame) -> dict:
     out = {"n_units": len(wide), "overall": {}, "per_scenario": defaultdict(dict), "per_qtype": defaultdict(dict),
            "robustness": {}, "significance": []}
 
@@ -46,7 +48,12 @@ def main():
         t["p_holm"] = p_adj
         t["significant"] = verdict(p_adj, tuple(t["ci95"]))
     out["significance"] = tests
+    return out
 
+
+def main():
+    out = report(load_wide(pd.read_json(config.RESULTS_DIR / "04_test_runs.jsonl", lines=True)))
+    tests = out["significance"]
     path = config.RESULTS_DIR / "07_retrieval_metrics.json"
     path.write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
     print(json.dumps({"overall": out["overall"], "robustness": out["robustness"], "significance": tests},

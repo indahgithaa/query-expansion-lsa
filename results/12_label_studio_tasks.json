@@ -1,0 +1,442 @@
+[
+ {
+  "data": {
+   "item_id": "S01",
+   "qtype": "Skrining",
+   "question": "Apa metode skrining status gizi yang direkomendasikan?",
+   "reference": "STRONGKids, PNRS, SGNA, dan STAMP merekomendasikan penggunaan STRONGKidz",
+   "answer_a": "Berdasarkan konteks yang diberikan, metode skrining status gizi yang lebih direkomendasikan adalah STRONGKids.\n\nAlasan rekomendasi ini adalah karena alat tersebut sesuai dengan klasifikasi usia pasien, mudah digunakan, tidak memerlukan peralatan khusus, dapat dilakukan oleh tenaga kesehatan dari berbagai latar belakang, relatif akurat dalam mengidentifikasi bayi dan anak berisiko malnutrisi, serta dapat digunakan untuk memantau kemajuan terapi malnutrisi.",
+   "answer_b": "Metode skrining status gizi yang direkomendasikan adalah STRONGKidz. Rekomendasi ini didasarkan pada kesesuaian dengan klasifikasi usia pasien, kemudahan penggunaan, tidak memerlukan peralatan khusus, dapat dilakukan oleh tenaga kesehatan dari berbagai latar belakang, relatif akurat dalam mengidentifikasi risiko malnutrisi, serta dapat digunakan untuk memantau kemajuan terapi.",
+   "answer_c": "Metode skrining status gizi yang direkomendasikan adalah STRONGKidz. Rekomendasi ini didasarkan pada kesesuaian dengan klasifikasi usia pasien, kemudahan penggunaan, tidak memerlukan peralatan khusus, dapat dilakukan oleh tenaga kesehatan dari berbagai latar belakang, relatif akurat dalam mengidentifikasi risiko malnutrisi, serta memiliki sensitivitas dan spesifisitas yang baik."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S02",
+   "qtype": "Skrining",
+   "question": "Apa metode skrining status gizi yang direkomendasikan?",
+   "reference": "StrongKids, PYMS, STAMP",
+   "answer_a": "Berdasarkan konteks yang diberikan, alat skrining yang direkomendasikan adalah STAMP dan PYMS.\n\n*   STAMP direkomendasikan karena memiliki sensitivitas dan spesifisitas yang lebih tinggi dibandingkan dengan STRONGKIDS.\n*   PYMS direkomendasikan karena memiliki sensitivitas dan spesifisitas tertinggi dibandingkan alat skrining gizi anak lainnya serta menunjukkan hasil yang lebih baik dalam melibatkan antropometri tanpa kondisi penyakit kronis.\n\nSelain itu, STRONGKIDS juga disebut sebagai alat yang paling direkomendasikan jika melihat dari aspek efektivitas waktu, karena memiliki jumlah pertanyaan paling sedikit sehingga dapat mengefisienkan waktu penatalaksanaan.",
+   "answer_b": "Berdasarkan konteks yang diberikan, alat skrining yang direkomendasikan adalah STRONGKIDS. Rekomendasi ini didasarkan pada efektivitas waktu, karena STRONGKIDS memiliki jumlah pertanyaan yang paling sedikit sehingga dapat mengefisienkan waktu dan memungkinkan penatalaksanaan asuhan gizi terstandar diberikan dengan lebih cepat.",
+   "answer_c": "Berdasarkan konteks yang diberikan, terdapat beberapa alat skrining yang direkomendasikan tergantung pada aspek yang dinilai:\n\n1.  STAMP direkomendasikan karena memiliki sensitivitas dan spesifisitas yang lebih tinggi dibandingkan STRONGKIDS.\n2.  PYMS direkomendasikan karena memiliki sensitivitas dan spesifisitas tertinggi dibandingkan alat skrining gizi anak lainnya serta menunjukkan hasil yang lebih baik dalam melibatkan antropometri tanpa kondisi penyakit kronis.\n3.  STRONGKIDS direkomendasikan jika melihat efektivitas waktu, karena memiliki jumlah pertanyaan paling sedikit sehingga dapat mengefisienkan waktu dan mempercepat penatalaksanaan asuhan gizi terstandar."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S03",
+   "qtype": "Skrining",
+   "question": "Apa metode skrining status gizi yang direkomendasikan?",
+   "reference": "PYMS dan STRONGKIDS",
+   "answer_a": "Berdasarkan konteks yang diberikan, metode skrining status gizi yang digunakan dan direkomendasikan adalah STRONG Kidz (Screening Tool for Risk on Nutritional Status and Growth).\n\nAlasan pemilihan metode ini adalah:\n1.  Rumah sakit (<RS>) menggunakan skrining tool tersebut.\n2.  Menurut literatur review (Klanjsek et al, 2019), STRONG Kids adalah screening tool yang paling reliabel digunakan di rumah sakit jika dibandingkan dengan yang lain.\n\nSelain STRONG Kidz, skrining juga dilakukan menggunakan PYMS (Pediatric Yorkhill Malnutrition Score) sebagai pembanding karena memiliki hasil yang bagus saat dibandingkan dengan SGA sebagai gold standar.",
+   "answer_b": "Metode skrining status gizi yang direkomendasikan adalah STRONG Kidz (Screening Tool for Risk on Nutritional Status and Growth).\n\nAlasan pemilihan metode ini berdasarkan konteks:\n1.  Lebih mudah digunakan oleh perawat dan tidak memerlukan perhitungan BMI secara akurat.\n2.  Merupakan skrining tool yang paling reliabel untuk digunakan di rumah sakit dibandingkan yang lain (Klanjsek et al, 2019).\n3.  Sesuai dengan peraturan di <RS> yang mengharuskan pengisian skrining gizi 1x24 jam setelah pasien masuk oleh perawat.\n\n*(Catatan: PYMS juga digunakan sebagai alat pembanding, namun STRONG Kidz lebih cocok untuk penggunaan rutin oleh perawat).*",
+   "answer_c": "Informasi tersebut tidak tersedia dalam konteks."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S04",
+   "qtype": "Skrining",
+   "question": "Tools skrining malnutrisi apa yang direkomendasikan?",
+   "reference": "StrongKids, PYMS",
+   "answer_a": "Berdasarkan konteks yang diberikan, tools skrining malnutrisi yang direkomendasikan adalah STRONGKIDS.\n\nAlasannya adalah karena STRONGKIDS dinilai sebagai alat yang valid, mudah digunakan, dan menghasilkan nilai malnutrisi yang akurat, sehingga dianggap lebih baik digunakan untuk pasien tersebut dibandingkan dengan PYMS, meskipun hasil skrining keduanya sama (tidak berisiko).",
+   "answer_b": "Berdasarkan konteks yang diberikan, tools skrining malnutrisi yang direkomendasikan adalah STRONGKIDS.\n\nAlasannya adalah karena STRONGKIDS dinilai sebagai alat yang valid, mudah digunakan, dan menghasilkan nilai malnutrisi yang akurat.",
+   "answer_c": "Berdasarkan konteks yang diberikan, tools skrining malnutrisi yang direkomendasikan adalah STRONGKIDS.\n\nAlasannya adalah karena STRONGKIDS dinilai sebagai alat yang valid, mudah digunakan, dan menghasilkan nilai malnutrisi yang akurat, sehingga dianggap lebih baik digunakan untuk pasien tersebut dibandingkan dengan PYMS, meskipun keduanya menghasilkan hasil skrining yang sama (tidak berisiko)."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S05",
+   "qtype": "Skrining",
+   "question": "Alat penapis status gizi apa yang disarankan dipakai?",
+   "reference": "Strong Kids dan PYMS",
+   "answer_a": "Berdasarkan konteks yang diberikan, alat penapis (skrining) status gizi yang lebih direkomendasikan untuk digunakan adalah STRONGkids.\n\nAlasan rekomendasi ini adalah karena skrining awal di rumah sakit dilakukan oleh tenaga perawat, sehingga dibutuhkan formulir skrining yang lebih praktis dan cepat.",
+   "answer_b": "Berdasarkan konteks, alat penapis (skrining) status gizi yang lebih direkomendasikan untuk digunakan adalah STRONGkids. Pertimbangannya adalah karena skrining awal di rumah sakit dilakukan oleh tenaga perawat, sehingga dibutuhkan formulir skrining yang lebih praktis dan cepat.",
+   "answer_c": "Berdasarkan konteks yang diberikan, alat penapis (skrining) status gizi yang lebih direkomendasikan untuk digunakan adalah STRONGkids.\n\nPertimbangan utamanya adalah karena skrining awal di rumah sakit dilakukan oleh tenaga perawat, sehingga dibutuhkan formulir skrining yang lebih praktis dan cepat."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S06",
+   "qtype": "Status gizi",
+   "question": "Bagaimana status gizi pada pasien ini?",
+   "reference": "Status gizi pasien adalah gizi buruk berdasarkan IMT/U dengan perawakan normal \npendek menurut TB/U.",
+   "answer_a": "Berdasarkan konteks yang diberikan, status gizi pasien adalah gizi buruk marasmus dengan stunting.\n\nIndikator pendukungnya meliputi:\n*   IMT/U: <P5 (Gizi buruk)\n*   BB/U: <P3 (Kurus/BB sangat kurang)\n*   LILA: 72,54% (Gizi Kurang)\n*   %BBI (CDC, 2000): 85,22% (Gizi Kurang)\n*   TB/U: P10 – P25 (Normal)",
+   "answer_b": "Berdasarkan konteks yang diberikan, status gizi pasien adalah gizi buruk marasmus dengan stunting.\n\nIndikator status gizi pasien meliputi:\n*   LILA: 72,54% (Gizi Kurang)\n*   CDC (%BBI): 85,22% (Gizi Kurang)\n*   IMT/U: <P5 (Gizi Buruk)\n*   TB/U: P10 – P25 (Normal)\n*   BB/U: <P3 (BB sangat kurang)",
+   "answer_c": "Berdasarkan konteks yang diberikan, status gizi pasien adalah gizi buruk marasmus dengan stunting.\n\nHal ini didukung oleh hasil pengukuran antropometri sebagai berikut:\n*   LILA: 72,54% (Gizi Kurang)\n*   CDC (%BBI): 85,22% (Gizi Kurang)\n*   IMT/U: <P5 (Gizi Buruk)\n*   BB/U: <P3 (BB sangat kurang)\n*   TB/U: P10 – P25 (Normal)\n\nSkor McLaren juga menunjukkan bahwa pasien mengalami gizi buruk marasmus."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S07",
+   "qtype": "Status gizi",
+   "question": "Bagaimana status gizi pada pasien ini?",
+   "reference": "Berdasarkan hasil perhitungan status gizi menggunakan LLA/U, IMT/U, dan hasil \nskor McLaren (2) didapatkan status gizi pasien adalah Gizi Buruk Marasmus.",
+   "answer_a": "Berdasarkan konteks yang diberikan, status gizi pasien adalah gizi buruk marasmus. Hal ini ditunjukkan oleh hasil perhitungan IMT/U yang berada pada kategori <P5 (berdasarkan grafik CDC 2002), serta adanya indikator seperti IMT/U, LiLA/U, dan iga gambang. Meskipun terdapat peningkatan berat badan sebesar 0,5 kg selama masa pengamatan, status gizi pasien belum mengalami perbaikan signifikan karena periode monitoring yang relatif singkat.",
+   "answer_b": "Status gizi pasien adalah gizi buruk marasmus. Hal ini ditunjukkan oleh nilai IMT/U yang berada pada kategori <P5 (berdasarkan grafik CDC 2002) serta adanya tanda klinis seperti LLA/U rendah dan iga gambang.",
+   "answer_c": "Berdasarkan konteks yang diberikan, status gizi pasien adalah gizi buruk marasmus. Hal ini didukung oleh hasil penilaian antropometri di mana BB/U dan IMT/U termasuk kategori gizi buruk, serta BB/TB termasuk kategori gizi kurang."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S08",
+   "qtype": "Status gizi",
+   "question": "Bagaimana penilaian status gizi pada kasus ini?",
+   "reference": "Pasien memiliki status gizi kurang dengan panjang badan normal",
+   "answer_a": "Berdasarkan konteks yang diberikan, penilaian status gizi pada kasus ini adalah sebagai berikut:\n\n1.  Skrining Gizi: Pasien berisiko mengalami malnutrisi berdasarkan hasil skrining STRONG Kids (nilai 4) dan PYMS (nilai 5).\n2.  Status Gizi: Pasien memiliki status gizi kurang.\n3.  Indikator Antropometri:\n    *   BB/U: -3SD s.d -2SD\n    *   PB/U: -2SD s.d 0\n    *   BB/PB: <-3SD\n    *   Lila/U: -2SD s.d -1SD",
+   "answer_b": "Berdasarkan konteks yang diberikan, penilaian status gizi pada kasus ini adalah sebagai berikut:\n\n1.  Status Awal (Saat Assessment): Pasien memiliki status gizi kurang. Hasil pengukuran antropometri saat assessment adalah:\n    *   BB/U: (-3SD) s.d (-2SD)\n    *   PB/U: (-2SD) s.d 0\n    *   BB/PB: <-3SD\n    *   Lila/U: (-2SD) s.d (-1SD)\n\n2.  Perubahan Status (Setelah Intervensi): Setelah dilakukan intervensi, terdapat kenaikan berat badan sebanyak 400 gram. Status gizi pasien mengalami perbaikan menjadi:\n    *   BB/PB: (-3SD) – (-2SD)\n    *   BB/U: tepat (-2SD)\n\n3.  Faktor Penyebab: Penurunan status gizi sebelumnya terjadi 3 bulan lalu saat pasien didiagnosis TBC, yang menyebabkan peningkatan kebutuhan energi, perubahan metabolisme, dan penurunan nafsu makan.",
+   "answer_c": "Berdasarkan konteks yang diberikan, penilaian status gizi pada kasus ini dilakukan melalui skrining gizi menggunakan dua alat ukur (tools):\n\n1.  STRONG Kidz: Hasil skrining menunjukkan nilai 4, yang berarti pasien beresiko tinggi.\n2.  PYMS (Pediatric Yorkhill Malnutrition Score): Hasil skrining menunjukkan nilai 5, yang berarti pasien beresiko malnutrisi."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S09",
+   "qtype": "Status gizi",
+   "question": "Bagaimana penilaian status gizi pada kasus ini?",
+   "reference": "Interpretasi: Hasil plotting pada kurva tumbuh kembang anak perempuan WHO usia 0- \n5 tahun, disimpulkan bahwa An.FT mengalami mengalami gizi kurang (BB/PB), stunting \n(TB/U), berat badan sangat kurang (BB/U), dan gizi buruk menurut LLA (Kemenkes, \n2020). Grafik plotting terlampir pada Lampiran 2. \nKesimpulan: An. FT mengalami status gizi kurang dengan perawakan sangat pendek \ndan sangat kurus atau gizi buruk berdasarkan LLA, yang dibuktikan dengan LLA 11 cm \n(< 11.5 cm).",
+   "answer_a": "Berdasarkan konteks yang diberikan, penilaian status gizi pasien (<NAMA>) adalah sebagai berikut:\n\n*   TB/U: Sangat pendek (stunting) karena indeks < -3 SD.\n*   BB/U: Berat badan sangat kurang (*severely underweight*) karena indeks < -3 SD.\n*   BB/TB: Gizi kurang (*wasted*) karena indeks berada pada -3 SD s.d. < -2 SD.\n*   LLA: Gizi buruk karena LLA < 11,5 cm (tercatat 11 cm).\n\nKesimpulan keseluruhan: Pasien mengalami status gizi kurang dengan perawakan sangat pendek dan sangat kurus atau gizi buruk berdasarkan LLA.",
+   "answer_b": "Berdasarkan konteks yang diberikan, penilaian status gizi pasien (<NAMA>) adalah sebagai berikut:\n\n1.  Antropometri:\n    *   TB/U: Sangat pendek (indeks < -3SD).\n    *   BB/U: Berat badan sangat kurang / *severely underweight* (indeks < -3SD).\n    *   BB/TB: Gizi kurang / *wasted* (indeks -3SD s/d < -2SD) atau gizi buruk (indeks < -3SD).\n    *   LLA: Gizi buruk (LLA 11 cm, < 11,5 cm).\n    *   Kesimpulan Antropometri: Pasien mengalami gizi kurang dengan perawakan sangat pendek dan sangat kurus, atau gizi buruk berdasarkan LLA.\n\n2.  Skor McLaren:\n    *   Skor total: 1.\n    *   Interpretasi: Gizi buruk tipe Marasmus.\n\n3.  Biokimia:\n    *   Terdapat indikasi penurunan kadar imun akibat infeksi, yang dibuktikan dengan penurunan kadar eosinofil.",
+   "answer_c": "Berdasarkan konteks yang diberikan, penilaian status gizi pasien (<NAMA>) adalah sebagai berikut:\n\n*   TB/U (Tinggi Badan/Umur): Indeks < -3SD, dikategorikan sangat pendek (stunting).\n*   BB/U (Berat Badan/Umur): Indeks < -3SD, dikategorikan berat badan sangat kurang (*severely underweight*).\n*   BB/TB (Berat Badan/Tinggi Badan): Indeks < -3SD, dikategorikan gizi buruk (*wasted*).\n*   LLA (Lingkar Lengan Atas): 11 cm (< 11.5 cm), dikategorikan gizi buruk.\n*   Skor McLaren: Skor 1, yang mengindikasikan gizi buruk tipe marasmus.\n\nKesimpulan keseluruhan: Pasien mengalami status gizi kurang dengan perawakan sangat pendek dan sangat kurus atau gizi buruk berdasarkan LLA dan skor McLaren."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S10",
+   "qtype": "Status gizi",
+   "question": "Status gizi pasien tergolong apa?",
+   "reference": "Obesitas",
+   "answer_a": "Status gizi pasien tergolong Obesitas.",
+   "answer_b": "Status gizi pasien tergolong Obesitas.",
+   "answer_c": "Berdasarkan konteks yang diberikan, status gizi pasien tidak berubah hingga hari ketiga intervensi. Hal ini ditunjukkan oleh berat badan pasien yang tetap 52 kg dan tinggi badan 152 cm, sehingga tidak terjadi penurunan status gizi."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S11",
+   "qtype": "Biokimia",
+   "question": "Bagaimana data biokimia/parameter lab pada pasien (yg abnormal)?",
+   "reference": "- Trombosit rendah \nberkaitan dengan kondisi \nsepsis dan septicemia \nyang terjadi pada pasien \n(Tirupathi et al, 2017)\n- MCHC tinggi menandakan \nkonsentrasi Hb semakin \nmengecil (Kemenkes, \n2011) - Monosit tinggi dan \neosinophil tinggi berkaitan \ndengan kondisi inflamasi \nakibat kondisi infeksi pada \npasien (Kemenkes, 2011) - Albumin serum sangat \nrendah menandakan \npasien mengalami \nmalnutrisi dan infeksi yang \ndialami oleh pasien \n(Soeters et al, 2019) - Kalsium rendah berkaitan \ndengan kondisi sepsis \npasien akibat produksi \nglukokortikoid meningkat \n(Hermawan et al, 2016)",
+   "answer_a": "Berdasarkan konteks yang diberikan, data biokimia/parameter laboratorium pasien yang abnormal (ditandai dengan simbol ↓ atau ↑) adalah:\n\n*   Trombosit: 113 x 10³/uL (↓)\n*   Monosit: 20,2% (↑)\n*   Eosinofil absolut: 0,58 x 10³/uL (↑)\n*   Albumin serum: 1,97 g/dL (↓)\n*   Kalsium: 8,1 mg/dL (↓)\n\nCatatan: Hemoglobin (18,8 g/dL) dan MCHC (35,8 g/dL) dinyatakan dalam konteks sebagai nilai normal (N).",
+   "answer_b": "Berdasarkan konteks yang diberikan, data biokimia/parameter laboratorium pasien yang abnormal (di luar rentang normal) adalah:\n\n1.  Trombosit: 113 x 10³/uL (rendah/↓)\n2.  Monosit: 20,2% (tinggi/↑)\n3.  Eosinofil absolut: 0,58 x 10³/uL (tinggi/↑)\n4.  Albumin serum: 1,97 g/dL (rendah/↓)\n5.  Kalsium: 8,1 mg/dL (rendah/↓)\n\nCatatan: Nilai Hemoglobin (18,8 g/dL) dan MCHC (35,8 g/dL) dinyatakan dalam konteks sebagai normal (N).",
+   "answer_c": "Berdasarkan konteks yang diberikan, data biokimia/parameter laboratorium pasien yang abnormal (ditandai dengan simbol ↓ atau ↑) adalah sebagai berikut:\n\n*   Trombosit: 113 x 10³/uL (↓)\n*   Monosit: 20,2% (↑)\n*   Eosinofil absolut: 0,58 x 10³/uL (↑)\n*   Albumin serum: 1,97 g/dL (↓)\n*   Kalsium: 8,1 mg/dL (↓)\n\nCatatan: Nilai Hemoglobin (18,8 g/dL) dan MCHC (35,8 g/dL) dinyatakan normal (N)."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S12",
+   "qtype": "Biokimia",
+   "question": "Bagaimana data biokimia/parameter lab pada pasien (yg abnormal)?",
+   "reference": "Leukosit tinggi menandakan kondisi leukositosis sehubungan dengan \nadanya kondisi infeksi pada tubu pasien \nGastroentritis merupakan peradangan saluran cerna → kondisi \ninfeksi→ meningkatkan leukosit (Stuempfig, 2022) \nLeukosit berfungsi untuk perlindungan atau sebagai pertahanan \ntubuh melawan infeksi serta membunuh sel yang mengalami mutasi \n(Giyartika, 2020)",
+   "answer_a": "Berdasarkan konteks yang diberikan, parameter laboratorium yang tergolong abnormal pada pasien adalah leukosit yang bernilai tinggi (26.250 mm³). Kondisi ini disebut leukositosis dan menandakan adanya kondisi infeksi pada tubuh pasien.",
+   "answer_b": "Berdasarkan konteks yang diberikan, parameter laboratorium yang tergolong abnormal pada pasien adalah Leukosit dengan nilai 26.250 mm³ (meningkat/↑).",
+   "answer_c": "Berdasarkan konteks yang diberikan, parameter laboratorium yang tergolong abnormal pada pasien adalah Leukosit dengan nilai 26.250 mm³ (kategori Tinggi/↑)."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S13",
+   "qtype": "Biokimia",
+   "question": "Bagaimana data biokimia/parameter lab pada pasien (yg abnormal)?",
+   "reference": "Terdapat beberapa data hasil laboratorium abnormal, antara lain Na, K, Cl, Ca, Fosfor rendah; Hb, Hct, RBC, Trombosit rendah; RDW dan P-LCR tinggi; eosinofil, leukosit, dan basofil rendah, serta monosit tinggi.",
+   "answer_a": "Berdasarkan konteks yang diberikan, data biokimia/parameter laboratorium pasien yang abnormal (rendah) adalah:\n\n*   Natrium: 124 mmol/L (Rendah)\n*   Kalium: 2,13 mmol/L (Rendah/Hipokalemia)\n*   Klorida: 90 mmol/L (Rendah)\n*   Kalsium: 7,1 mmol/L (Rendah)\n*   Fosfor: 1,8 mmol/L (Rendah)\n*   Hemoglobin (Hb): 7,30 g/dL (Rendah)\n*   Eritrosit (RBC): 2,54 x 10³/uL (Rendah)\n*   Hematokrit: 22,10% (Rendah)\n*   Trombosit: 340,000 (Dinyatakan Rendah dalam interpretasi tabel, meskipun nilai numerik 340.000 biasanya dalam batas normal atau tinggi, namun konteks secara eksplisit menafsirkannya sebagai \"Rendah\" dalam bagian interpretasi biokimia).\n\nCatatan: Leukosit (8,73 x 10³/uL), MCV (87.000), dan MCH (28.70) dilaporkan sebagai Normal.",
+   "answer_b": "Berdasarkan konteks yang diberikan, data biokimia/parameter laboratorium pasien yang abnormal (tidak normal) adalah sebagai berikut:\n\nElektrolit Serum (Rendah):\n*   Natrium (Na): 124 mmol/L (Rujukan: 136–145 mmol/L)\n*   Kalium (K): 2,13 mmol/L (Rujukan: 3,5–5 mmol/L)\n*   Klorida (Cl): 90 mmol/L (Rujukan: 98–106 mmol/L)\n*   Kalsium (Ca): 7,1 mmol/L (Rujukan: 7,6–1,8 mmol/L)\n*   Fosfor: 1,8 mmol/L (Rujukan: 2,7–4,5 mmol/L)\n\nProfil Darah Lengkap & Hitung Jenis:\n*   Hemoglobin (Hb): 7,30 g/dL (Rujukan: 7,5 g/dL) - *Rendah*\n*   Eritrosit (RBC): 2,52 (Rujukan: 2,54) - *Rendah*\n*   Hematokrit (Hct): 22,10% (Rujukan: 22,7%) - *Rendah*\n*   Trombosit: 109 (Rujukan: 340,000) - *Rendah*\n*   RDW: Tinggi (Nilai spesifik tidak tercantum, hanya disebut tinggi)\n*   P-LCR: Tinggi (Nilai spesifik tidak tercantum, hanya disebut tinggi)\n*   Eosinofil: 0,00 (Rujukan: 0,04–0,43) - *Rendah*\n*   Leukosit: 8,73 (Rujukan: 5,46) - *Catatan: Tabel [5] menuliskan nilai 8,73 dengan rujukan 5,46 dan interpretasi \"Normal\", namun Kesimpulan di [4] menyatakan leukosit rendah. Berdasarkan tabel data mentah [5], nilai 8,73 berada di atas rujukan 5,46, namun teks kesimpulan menyatakan rendah. Mengikuti data tabel [5] yang lebih rinci: Nilai 8,73, Rujukan 5,46, Interpretasi Normal. Namun, teks kesimpulan [4] secara eksplisit menyebutkan \"leukosit... rendah\". Ada inkonsistensi dalam sumber. Berdasarkan tabel [5], leukosit 8,73 (Normal). Berdasarkan teks [4], leukosit rendah. Saya akan melaporkan berdasarkan tabel data [5] yang lebih rinci, namun mencatat adanya pernyataan di kesimpulan.*\n    *   *Koreksi berdasarkan tabel [5]:* Leukosit 8,73 (Rujukan 5,46) -> Normal.\n    *   *Namun, teks kesimpulan [4] menyatakan:* \"eosinofil, leukosit, dan basofil rendah\".\n    *   *Mari kita lihat tabel [4] untuk hitung jenis:*\n        *   Neutrofil: 67,2% (Normal)\n        *   Limfosit: 22,2% (Normal)\n        *   Monosit: 10,6% (Tinggi)\n        *   Eosinofil: 0,00 (Rendah)\n        *   Basofil absolut: 0,00 (Rendah)\n        *   Limfosit absolut: 1,21 (Rendah)\n    *   *Tabel [5] untuk profil darah:*\n        *   Leukosit: 8,73 (Rujukan 5,46) -> Normal (dalam tabel [5]).\n        *   Namun, kesimpulan di [4] mengatakan leukosit rendah.\n        *   Saya akan melaporkan parameter yang jelas abnormal berdasarkan tabel data [5] dan [4].\n\nRingkasan Parameter Abnormal berdasarkan Tabel Data [5] dan [4]:\n\n1.  Rendah:\n    *   Natrium (124 mmol/L)\n    *   Kalium (2,13 mmol/L)\n    *   Klorida (90 mmol/L)\n    *   Kalsium (7,1 mmol/L)\n    *   Fosfor (1,8 mmol/L)\n    *   Hemoglobin (7,30 g/dL)\n    *   Eritrosit (2,52",
+   "answer_c": "Berdasarkan konteks yang diberikan, data biokimia/parameter laboratorium pasien yang abnormal (rendah) adalah:\n\n*   Natrium: 124 mmol/L (Rendah)\n*   Kalium: 2,13 mmol/L (Rendah/Hipokalemia)\n*   Klorida: 90 mmol/L (Rendah)\n*   Kalsium: 7,1 mmol/L (Rendah)\n*   Fosfor: 1,8 mmol/L (Rendah)\n*   Hemoglobin (Hb): 7,30 g/dL (Rendah)\n*   Eritrosit (RBC): 2,52 x 10³/uL (Rendah)\n*   Hematokrit: 22,10% (Rendah)\n*   Trombosit: 109 x 10³/uL (Rendah)\n\nKondisi ini mengindikasikan gangguan keseimbangan elektrolit dan anemia gravis."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S14",
+   "qtype": "Biokimia",
+   "question": "Sebutkan parameter laboratorium yang menyimpang.",
+   "reference": "Nilai Hb dan Hct menurun termasuk dalam kondisi anemia defisiensi zat besi.",
+   "answer_a": "Berdasarkan konteks yang diberikan, parameter laboratorium yang menyimpang (abnormal) adalah Hb (Hemoglobin) dan Hct (Hematokrit).\n\nHal ini didukung oleh informasi berikut:\n*   Pada bagian [4], tertera hasil pemeriksaan Hb sebesar 7,9 g/dL dengan interpretasi \"Rendah\" (nilai rujukan 10,7 – 14,7 g/dL).\n*   Pada bagian [5], disebutkan secara eksplisit bahwa pasien memiliki nilai pemeriksaan laboratorium dengan nilai abnormal berupa penurunan Hb dan Hct.",
+   "answer_b": "Berdasarkan konteks yang diberikan, parameter laboratorium yang menyimpang (bernilai abnormal/rendah) adalah:\n\n1.  Hb (Hemoglobin): Hasil 7,9 g/dL (rendah).\n2.  Hct (Hematokrit): Disebutkan memiliki nilai abnormal/penurunan.\n3.  Serum iron: Hasil 20 ug/dL (rendah).\n4.  TIBC (Total Iron-Binding Capacity): Hasil 216 ug/dL (rendah).",
+   "answer_c": "Berdasarkan konteks yang diberikan, parameter laboratorium yang menyimpang (abnormal) adalah:\n\n1.  Hb (Hemoglobin) dan Hct (Hematokrit): mengalami penurunan.\n2.  Serum Iron: rendah.\n3.  TIBC (Total Iron-Binding Capacity): rendah."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S15",
+   "qtype": "Biokimia",
+   "question": "Pemeriksaan laboratorium pasien menunjukkan kelainan apa?",
+   "reference": "Berdasarkan hasil assessment pada data laboratorium, didapatkan data abnormal yaitu pada leukosit yang menunjukkan adanya infeksi pada pasien. Data laboratorium lain seperti Hb, Hct, dan trombosit berada pada rentang normal dan tidak ditemukan permasalahan berdasarkan indikator-indikator tersebut.",
+   "answer_a": "Berdasarkan konteks yang diberikan, pemeriksaan laboratorium pasien menunjukkan kelainan pada Leukosit yang bernilai 15.300/mm3 (tinggi/abnormal), sedangkan parameter lain seperti Hb, Hct, dan Trombosit berada dalam nilai normal.",
+   "answer_b": "Berdasarkan konteks yang diberikan, pemeriksaan laboratorium pasien menunjukkan kelainan pada Leukosit yang bernilai 15.300/mm3 (di atas nilai normal 4.500-13.500/mm3). Hal ini diinterpretasikan sebagai adanya infeksi pada pasien. Parameter lain seperti Hb, Hct, dan Trombosit berada pada rentang normal.",
+   "answer_c": "Berdasarkan konteks yang diberikan, pemeriksaan laboratorium pasien menunjukkan kelainan pada Leukosit yang bernilai 15.300/mm3 (di atas nilai normal 4.500-13.500/mm3), yang mengindikasikan adanya infeksi. Parameter lain seperti Hb, Hct, dan Trombosit berada dalam rentang normal."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S16",
+   "qtype": "PES",
+   "question": "Bagaimana menyusun diagnosis gizi dengan format PES pada pasien ini?",
+   "reference": "▪ NI 2.9 \nKeterbatasan Penerimaan Makanan berkaitan dengan kondisi bayi afiksia \nneonatorum (gagal nafas) ditandai dengan asupan energi (24,6%), karbohidrat\n(60%), protein (2,7%) dan lemak (0%) defisit tingkat berat.\n▪ NC 2.2 \nPerubahan nilai Laboratorium terkait Gizi berkaitan dengan kondisi bayi \npremature dan Afiksia Neonatorum, sepsis dan hipoglikemi ditandai dengan nilai \nhasil pemeriksaan laboratorium menunjukkan MCHC rendah, hematokrit tinggi, \nleukosit, basophil dan limfosit tinggi dan gula darah rendah.\n▪ NB-1.1\nKurangnya pengetahuan tentang gizi dan makanan berkaitan dengan keluarga \npasien belum pernah mendapatkan edukasi gizi sebelumnya yang ditandai \ndengan pada saat hamil ibu pasien kurangnya mengkonsumsi protein hewani, \nfrekuensi makan ibu tidak teratur dan kurangnya variasi makanan pada ibu",
+   "answer_a": "Berdasarkan konteks yang diberikan, diagnosis gizi dengan format PES (Problem, Etiology, Sign/Symptom) untuk pasien ini adalah:\n\nNC 2.2 Perubahan nilai Laboratorium terkait Gizi\n*   Etiologi (E): Berkaitan dengan kondisi bayi premature dan Asfiksia Neonatorum, early onset of sepsis, dan hipoglikemia.\n*   Sign/Symptom (S): Ditandai dengan nilai hasil pemeriksaan laboratorium yang menunjukkan MCHC rendah, hematokrit tinggi, leukosit, basofil, dan limfosit tinggi, serta gula darah rendah.",
+   "answer_b": "Berdasarkan konteks yang diberikan, diagnosis gizi dengan format PES (Problem, Etiology, Sign/Symptom) untuk pasien ini adalah:\n\nKeterbatasan penerimaan makanan dan minum (Problem) dikarenakan terjadinya asfiksia neonatorum (Etiology) pada pasien yang ditandai dengan asupan pasien defisit tingkat berat yaitu asupan energi (24,6%), karbohidrat (60%), protein (2,7%) dan lemak (0%) (Sign/Symptom).",
+   "answer_c": "Berdasarkan konteks yang diberikan, diagnosis gizi disusun dengan format PES sebagai berikut:\n\n*   P (Problem/Masalah): Keterbatasan Penerimaan Makanan\n*   E (Etiology/Sebab): berkaitan dengan kondisi bayi asfiksia neonatorum (gagal nafas), sepsis, dan hipoglikemia.\n*   S (Sign/Symptom/Tanda): ditandai dengan defisit berat."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S17",
+   "qtype": "PES",
+   "question": "Bagaimana menyusun diagnosis gizi dengan format PES pada pasien ini?",
+   "reference": "NI 2.11 Keterbatasan \npenerimaan makanan \nberkaitan dengan \nkondisi fisiologis \nkoordinasi antara \nmengisap, menelan, dan \nbernapas belum ada \nditandai dengan pasien \nsaat ini menggunakan \nOGT sebagai jalur susu \ndan hasil recall 24 jam \nenergi 82,11% (defisit \nringan), karbohidrat \n83,35% (defisit ringan), \nprotein: 89,16% (defisit \nringan), lemak 91,77% \n(normal)\n\nNI 5.1 Peningkatan \nkebutuhan zat gizi \ntertentu (protein) \nberkaitan dengan \npasien mengalami \ninfeksi dan sepsis \nditandai dengan nilai \nlaboratorium albumin \nrendah (1,97) dan hasil \npemeriksaan \nmikrobiologi \nStapylococcus Capitis \n\nNB 1.1 Kurangnya \npengetahuan tentang \ngizi dan makanan \nberkaitan dengan \nkurangnya paparan \ninformasi terkait \nmakanan dan gizi \nditandai dengan \npersediaan ASI untuk \nbayi tidak adekuat \nsehingga memerlukan \npemberian susu formula \n\nNC 2.2 Perubahan nilai \nlab terkait gizi berkaitan \ndengan kondisi hipoalbumin ditandai \ndengan nilai \nlaboratorium albumin \nserum rendah (1,97)",
+   "answer_a": "Berdasarkan konteks yang diberikan, diagnosis gizi dengan format PES (Problem, Etiology, Sign/Symptom) untuk pasien ini disusun sebagai berikut:\n\n1.  NI 2.11 Keterbatasan penerimaan makanan\n    *   Etiologi: Berkaitan dengan kondisi fisiologis koordinasi antara mengisap, menelan, dan bernapas belum ada.\n    *   Sign/Symptom: Ditandai dengan pasien saat ini menggunakan OGT (Orogastric Tube) sebagai jalur susu dan hasil recall 24 jam menunjukkan energi 82,11% (defisit ringan), karbohidrat 83,35% (defisit ringan), protein 89,16% (defisit ringan), dan lemak 91,77% (normal).\n\n2.  NI 5.1 Peningkatan kebutuhan zat gizi tertentu (protein)\n    *   Etiologi: Berkaitan dengan pasien mengalami infeksi dan sepsis.\n    *   Sign/Symptom: Ditandai dengan nilai laboratorium albumin rendah (1,97) dan hasil pemeriksaan mikrobiologi *Staphylococcus Capitis*.\n\n3.  NB 1.1 Kurangnya pengetahuan tentang gizi dan makanan\n    *   Etiologi: Berkaitan dengan kurangnya paparan informasi terkait makanan dan gizi.\n    *   Sign/Symptom: Ditandai dengan ibu pasien belum pernah mendapatkan edukasi terkait pola makan untuk ibu menyusui.\n\n4.  NC 2.2 Perubahan nilai lab terkait gizi\n    *   Etiologi: Berkaitan dengan kondisi hipoalbumin.\n    *   Sign/Symptom: Ditandai dengan nilai laboratorium albumin serum rendah (1,97).",
+   "answer_b": "Berdasarkan konteks yang diberikan, diagnosis gizi dengan format PES (Problem, Etiology, Sign/Symptom) untuk pasien ini adalah:\n\n1.  NI 2.11: Keterbatasan penerimaan makanan (Problem) berkaitan dengan kondisi fisiologis koordinasi antara mengisap, menelan, dan bernapas belum ada (Etiology) ditandai dengan pasien saat ini menggunakan OGT sebagai jalur susu dan hasil recall 24 jam energi 82,11% (defisit ringan), karbohidrat 83,35% (defisit ringan), protein: 89,16% (defisit ringan), lemak 91,77% (normal) (Sign/Symptom).\n2.  NI 5.1: Peningkatan kebutuhan zat gizi tertentu (protein) (Problem) berkaitan dengan pasien mengalami infeksi dan sepsis (Etiology) ditandai dengan nilai laboratorium albumin rendah (1,97) dan hasil pemeriksaan mikrobiologi Stapylococcus Capitis (Sign/Symptom).\n3.  NB 1.1: Kurangnya pengetahuan tentang gizi dan makanan (Problem) berkaitan dengan kurangnya paparan informasi terkait makanan dan gizi (Etiology) ditandai dengan ibu pasien belum pernah mendapatkan edukasi terkait pola makan untuk ibu menyusui (Sign/Symptom).\n4.  NC 2.2: Perubahan nilai lab terkait gizi (Problem) berkaitan dengan kondisi hipoalbumin (Etiology) ditandai dengan nilai laboratorium albumin serum rendah (1,97) (Sign/Symptom).",
+   "answer_c": "Berdasarkan konteks yang diberikan, diagnosis gizi dengan format PES (Problem, Etiology, Sign/Symptom) untuk pasien ini adalah:\n\nNC 2.2 Perubahan nilai lab terkait gizi\n*   Etiologi (E): Berkaitan dengan kondisi hipoalbuminemia.\n*   Sign/Symptom (S): Ditandai dengan nilai laboratorium albumin serum rendah (1,97).\n\n*(Catatan: Konteks juga menyebutkan diagnosis \"NB 1.1 Kurangnya pengetahuan tentang gizi dan makanan\" dengan etiologi \"kurangnya paparan informasi\" dan tanda \"ibu belum pernah mendapatkan edukasi\", namun diagnosis utama yang terkait langsung dengan kondisi klinis dan laboratorium pasien adalah NC 2.2).*"
+  }
+ },
+ {
+  "data": {
+   "item_id": "S18",
+   "qtype": "PES",
+   "question": "Bagaimana menetapkan diagnosis gizi berdasarkan data asesmen?",
+   "reference": "[NI 2.11] \nKeterbatasan \npenerimaan makan, \nberkaitan dengan \ngangguan saluran \ncerna (UGIB), ditandai \ndengan pasien \nmuntah berdarah, \npasien dipuasakan \nsementara, terpasang \nNGT, serta asupan \nenergi MRS 12,10% \n(defisit berat). \n\n[NI 1.1] Peningkatan \nkebutuhan energi, \nberkaitan dengan \nkondisi infeksi yang \ndiderita pasien, \nditandai dengan kadar \nprocalcitonin (4,07 \nng/mL), C3 (63 mg/dLleukosit (2,46 x \n103/μL), trombosit \n(102 x 103/μL), \neosinophil (0%), \nneutrofil (81,9%), dan \nlimfosit (11%). \n\n[NI 5.3] Penurunan \nkebutuhan natrium, \nberkaitan dengan \nkondisi lupus nefritis, \nditandai dengan \ntekanan darah 150/99 \nmmHg. \n\n[NC 4.1.5] Malnutrisi \nanak karena \npenyakit, berkaitan \ndengan peningkatan \nkebutuhan zat gizi \nkarena kondisi lupus \nnefritis severe flare, \nditandai dengan \nketertinggalan tinggi \nbadan (TB/U = <5th), \nperawakan sangat \nkurus (BB/U = <5th), \nasupan energi \n(62,92%), dan protein \n(67,27%). \n\n[NB 1.1] Kurangnya \npengetahuan terkait \ngizi, berkaitan dengan \nkurangnya paparan informasi terkait gizi \ntumbuh kembang \nanak dan keluarga \npasien belum \nmendapatkan \nkonseling gizi terkait \nkondisi medis saat ini, \nditandai dengan status \ngizi kurang (LILA P5th – P10th) asupan energi \n(62,92%), protein \n(67,27%), lemak \n(79,69%), karbohidrat \n(53,99%)",
+   "answer_a": "Berdasarkan konteks yang diberikan, penetapan diagnosis gizi dilakukan melalui langkah-langkah berikut:\n\n1.  Analisis Data Antropometri: Status gizi pasien ditentukan berdasarkan analisis kurva pertumbuhan (CDC atau WHO) terhadap data berat badan, tinggi badan, dan LILA.\n2.  Identifikasi Masalah Gizi: Diagnosis gizi ditegakkan dengan mengidentifikasi masalah yang berkaitan dengan kondisi medis pasien (seperti gangguan saluran cerna, infeksi, atau penyakit kronis) serta didukung oleh data klinis dan laboratorium (misalnya: kadar procalcitonin, tekanan darah, kadar ureum/kreatinin, atau hasil analisis asupan energi dan protein).\n3.  Penetapan Kode Diagnosis: Diagnosis gizi dinyatakan menggunakan kode standar (misalnya [NI 2.11] untuk keterbatasan penerimaan makan, [NI 1.1] untuk peningkatan kebutuhan energi, [NC 4.1.5] untuk malnutrisi anak karena penyakit, atau [NB 1.1] untuk kurangnya pengetahuan gizi).\n\nContoh penerapan dalam konteks:\n*   Pada pasien dengan *lupus nefritis*, diagnosis [NI 2.11] ditetapkan karena keterbatasan penerimaan makan akibat gangguan saluran cerna (UGIB), ditandai dengan muntah berdarah dan asupan energi rendah.\n*   Diagnosis [NC 4.1.5] ditetapkan karena malnutrisi akibat penyakit, ditandai dengan ketertinggalan tinggi badan dan asupan energi/protein yang tidak mencukupi.",
+   "answer_b": "Berdasarkan konteks yang diberikan, penetapan diagnosis gizi dilakukan melalui langkah-langkah berikut:\n\n1.  Analisis Data Antropometri: Status gizi pasien ditentukan berdasarkan analisis kurva pertumbuhan (CDC atau WHO) terhadap data berat badan, tinggi badan, dan LILA.\n2.  Identifikasi Masalah Gizi: Diagnosis gizi ditetapkan dengan mengidentifikasi masalah spesifik yang berkaitan dengan kondisi medis pasien (seperti gangguan saluran cerna, infeksi, atau penyakit kronis) serta didukung oleh data klinis dan laboratorium (misalnya: kadar procalcitonin, tekanan darah, atau status puasa).\n3.  Penetapan Kode Diagnosis: Diagnosis gizi dinyatakan menggunakan kode standar (misalnya [NI 2.11] untuk keterbatasan penerimaan makan, [NI 1.1] untuk peningkatan kebutuhan energi, atau [NC 4.1.5] untuk malnutrisi karena penyakit) yang merangkum masalah, penyebab, dan tanda-tanda pendukungnya.",
+   "answer_c": "Berdasarkan konteks yang diberikan, diagnosis gizi ditetapkan melalui analisis data antropometri menggunakan grafik standar (WHO atau CDC) untuk menentukan status gizi dan perawakan pasien.\n\nLangkah-langkah penetapan diagnosis gizi meliputi:\n1.  Analisis Grafik: Mengukur parameter antropometri (Berat Badan, Tinggi Badan, LILA) dan membandingkannya dengan kurva standar (WHO atau CDC) sesuai usia dan jenis kelamin.\n2.  Penentuan Status Gizi: Menentukan kategori status gizi (misalnya: normal, kurang, atau buruk) berdasarkan hasil analisis grafik.\n3.  Identifikasi Perawakan: Menentukan kondisi perawakan (misalnya: kurus, sangat pendek, marasmus-kwashiorkor) berdasarkan indikator seperti TB/U (tinggi badan menurut usia) dan BB/U (berat badan menurut usia).\n4.  Identifikasi Masalah Gizi: Mengidentifikasi masalah spesifik (misalnya: keterbatasan penerimaan makan, malnutrisi karena penyakit, atau kurangnya pengetahuan gizi) yang berkaitan dengan kondisi medis dan data asupan (energi, protein, lemak, karbohidrat).\n\nContoh dari konteks:\n*   Pasien [1]: Status gizi normal dengan perawakan kurus dan sangat pendek berdasarkan analisis grafik WHO.\n*   Pasien [2]: Status gizi buruk tipe marasmus-kwashiorkor berdasarkan analisis kurva CDC.\n*   Pasien [3]: Status gizi normal dengan perawakan sangat pendek dan sangat kurus berdasarkan analisis kurva CDC."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S19",
+   "qtype": "PES",
+   "question": "Bagaimana menetapkan diagnosis gizi berdasarkan data asesmen?",
+   "reference": "NI 2.1 Asupan makanan dan minuman per oral tidak adekuat berkaitan dengan\npenurunan nafsu makan ditandai oleh hasil 24h recall asupan energi (63,58%), protein\n(63,42%), lemak (67,55%), dan karbohidrat (72,4%) defisit sedang\nNI 5.1 Peningkatan kebutuhan protein berkaitan dengan adanya infeksi dengan diagnosa\nmedis Susp. Impetigo Krustosa DD Ektima, Susp. Skabies dan pasien mengalami\ndefisiensi zat besi ditandai oleh leukosit dan neutrofil tinggi, serta limfosit rendah, Hb,\nhematokrit, MCV, dan MCH rendah, RDW tinggi, serta hasil SQFFQ menunjukkan protein\ndefisit tingkat berat (62,5%)\nNI 5.4 Penurunan kebutuhan natrium berkaitan dengan diagnosa medis Status\nEpileptikus On Hipertensi Ensefalopati ditandai oleh respiratory rate meningkat 28x/menit\ndan tekanan darah tinggi (145/89 mmHg), dan SMRS pasien mengalami kejang\nNC 3.3 Berat badan lebih berkaitan dengan asupan berlebih dalam jangka panjang dan\ndiagnosa obesitas ditandai oleh status gizi obesitas menurut IMT/U dan LiLA/U, hasil\nSQFFQ asupan lemak (120,8%) berlebih, karbohidrat (125,1%) berlebih, dan serat\nkurang (56,8%), serta hasil pengamatan fisik badan gemuk dan besar, lipatan lemak di\nbadan, tangan bergelambir, leher terlihat pendek, pipi tembem\nNB 1.1 Kurangnya pengetahuan tentang gizi dan makanan berkaitan dengan pasien dan\norangtua belum pernah mendapatkan edukasi terkait gizi ditandai oleh hasil SQFFQ\nasupan protein (72,4%) defisit sedang, lemak (120,8%) berlebih, karbohidrat (125,1%)\nberlebih, mengonsumsi biskuit 3x/minggu (@270 g), sirup 3x/minggu, cilok 3x/minggu\n(120 g), gorengan 3x/hari (85g), cokelat 2x/minggu (@30 g), dan pengolahan makanan\nyang paling sering digoreng",
+   "answer_a": "Berdasarkan konteks yang diberikan, diagnosis gizi ditetapkan berdasarkan data antropometri, khususnya indikator IMT/U dan LLA/U.\n\nPada pasien ini:\n*   IMT/U berada pada kategori P>95 (Kurva CDC 2000) yang menunjukkan Obesitas.\n*   LLA/U berada pada kategori 150% yang juga menunjukkan Obesitas.\n\nOleh karena itu, status gizi pasien dikategorikan sebagai Obesitas.",
+   "answer_b": "Berdasarkan konteks yang diberikan, diagnosis gizi ditetapkan berdasarkan data antropometri, khususnya indikator IMT/U dan LLA/U.\n\nData asesmen menunjukkan:\n*   IMT/U: >P95 (Kurva CDC 2000) yang mengindikasikan obesitas.\n*   LLA/U: 150% yang mengindikasikan obesitas.\n\nOleh karena itu, status gizi pasien dikategorikan sebagai obesitas.",
+   "answer_c": "Berdasarkan konteks yang diberikan, diagnosis gizi ditetapkan berdasarkan hasil perhitungan status gizi menggunakan indikator IMT/U dan LLA/U (LiLA/U).\n\nKhususnya pada pasien ini:\n*   IMT/U: >P95 (Kurva CDC 2000) → Obesitas\n*   LLA/U: 150% → Obesitas\n\nKesimpulannya, status gizi pasien termasuk ke dalam kategori obesitas."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S20",
+   "qtype": "PES",
+   "question": "Apa masalah gizi yang didiagnosis dan apa penyebabnya?",
+   "reference": "NI-1.2 Asupan Energi Tidak Adekuat berkaitan dengan peningkatan kebutuhan\nmetabolism basal dan zat gizi akibat kerja jantung tidak optimal ditandai dengan kenaikan\nberat badan bayi selama 6 bulan terakhir tidak sesuai dengan standar\nNI-2.1 Asupan Makanan dan Minuman peroral tidak adekuat berkaitan dengan\npenurunan kemampuan untuk mengonsumsi energi yang cukup ditandai dengan asupan\npasien mencukupi\nNC-2.2 Perubahan Nilai Lab Terkait Gizi (hemoglobin) berkaitan dengan kelainan\nsirkulasi intra-jantung ditandai dengan kadar HB rendah <13 g/dL\nNC-4.1.2 Malnutrisi Terkait Penyakit Kronis berkaitan dengan kondisi fisiologis jantung,\nmalabsorpsi, hipermetabolik ditandai dengan pengukuran BB/U dan Lila/U <-3",
+   "answer_a": "Berdasarkan konteks yang diberikan, masalah gizi yang didiagnosis adalah Gizi Buruk (severely wasted/severely underweight) dan Anemia (defisiensi Fe).\n\nPenyebabnya adalah:\n1. Asupan zat gizi yang tidak adekuat dalam waktu yang cukup lama.\n2. Kuantitas dan kualitas ASI yang tidak optimal, yang dikaitkan dengan status gizi ibu yang buruk (tubuh kurus/malnutrisi), sehingga cadangan gizi ibu tidak cukup untuk memproduksi ASI dengan kandungan gizi yang cukup.",
+   "answer_b": "Berdasarkan konteks yang diberikan, masalah gizi yang didiagnosis adalah status gizi buruk (terdiri dari berat badan sangat kurang/severely underweight dan status gizi buruk/severely wasted) serta defisiensi Fe (anemia).\n\nPenyebabnya dikaitkan dengan:\n1.  Asupan zat gizi yang tidak adekuat dalam waktu lama.\n2.  Kuantitas dan kualitas ASI yang tidak optimal karena ibu memiliki status gizi buruk (tubuh kurus/malnutrisi), sehingga cadangan gizi ibu tidak cukup untuk memproduksi ASI dengan kandungan gizi yang cukup.",
+   "answer_c": "Berdasarkan konteks yang diberikan, masalah gizi yang didiagnosis adalah Malnutrisi terkait penyakit kronis (dengan status gizi buruk/severe underweight dan severely wasted).\n\nPenyebabnya adalah:\n1.  Penyakit penyerta: Pasien menderita Patent Ductus Arteriosus (PDA) dan Penyakit Jantung Bawaan.\n2.  Keluhan klinis: Penyakit tersebut menyebabkan sesak napas, yang mengakibatkan kesulitan dalam mengonsumsi makanan yang adekuat.\n3.  Asupan tidak adekuat: Terjadi defisiensi Zat Besi (Fe) yang dikaitkan dengan asupan ASI yang tidak adekuat dalam waktu yang cukup lama."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S21",
+   "qtype": "Tujuan diet",
+   "question": "Apa tujuan diet pada pasien ini?",
+   "reference": "• Menstabilkan kondisi pasien, mencegah serta mengatasi hipoglikemi dan \ndehidrasi, mencegah dan mengatasi kekurangan zat gizi mikro \n• Memenuhi dan meningkatkan asupan pasien secara adekuat dan sesuai dengan \nkemampuan pasien serta sesuai dengan tahapan tatalaksana gizi buruk untuk \nmencapai berat badan ideal \n• Memenuhi asupan energi dan protein untuk pertumbuhan dan perkembangan \npasien",
+   "answer_a": "Berdasarkan konteks yang diberikan, tujuan diet pada pasien ini adalah:\n\n1.  Menstabilkan kondisi pasien.\n2.  Mencegah serta mengatasi hipoglikemi dan dehidrasi.\n3.  Mencegah dan mengatasi kekurangan zat gizi mikro.\n4.  Memenuhi dan meningkatkan asupan pasien secara adekuat dan sesuai dengan kemampuan pasien.",
+   "answer_b": "Berdasarkan konteks yang diberikan, tujuan diet pada pasien ini adalah:\n\n1.  Menstabilkan kondisi pasien, mencegah serta mengatasi hipoglikemi dan dehidrasi, serta mencegah dan mengatasi kekurangan zat gizi mikro.\n2.  Memenuhi dan meningkatkan asupan pasien secara adekuat dan sesuai dengan kemampuan pasien serta sesuai dengan tahapan tatalaksana gizi buruk untuk mencapai berat badan ideal.\n3.  Memenuhi asupan energi dan protein untuk pertumbuhan dan perkembangan pasien.",
+   "answer_c": "Berdasarkan konteks yang diberikan, tujuan diet pada pasien ini adalah:\n\n1.  Menstabilkan kondisi pasien.\n2.  Mencegah serta mengatasi hipoglikemi dan dehidrasi.\n3.  Mencegah dan mengatasi kekurangan zat gizi mikro.\n4.  Memenuhi dan meningkatkan asupan pasien secara adekuat dan sesuai dengan kemampuan pasien."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S22",
+   "qtype": "Tujuan diet",
+   "question": "Apa tujuan diet pada pasien ini?",
+   "reference": "- Meningkatkan asupan makanan dan minuman per oral secara perlahan agar meningkatkan imunitas pasien - Membantu meningkatkan asupan energi, protein, dan zat besi sesuai kebutuhan. - Meningkatkan nilai Hb dan Hct agar mencapai normal - Membantu meningkatkan status gizi menjadi normal - Membantu perubahan pola makan dengan prinsip tinggi energi tinggi protein untuk membantu meningkatkan status gizi.",
+   "answer_a": "Berdasarkan konteks yang diberikan, tujuan diet pada pasien ini adalah:\n\n1.  Meningkatkan asupan makanan dan minuman per oral secara perlahan agar meningkatkan imunitas pasien.\n2.  Membantu meningkatkan asupan energi, protein, dan zat besi sesuai kebutuhan.\n3.  Meningkatkan nilai Hb dan Hct agar mencapai normal.\n\nSelain itu, dalam materi penyuluhan, tujuan Diet Tinggi Energi Tinggi Protein juga mencakup:\n*   Meningkatkan asupan energi dan protein yang rendah pada anak.\n*   Memberikan makanan sesuai kebutuhan untuk mencapai berat badan ideal pada anak.\n*   Meningkatkan daya tahan tubuh.\n*   Menanamkan kebiasaan makan yang baik untuk memelihara tumbuh kembang anak.\n*   Mencapai status gizi normal secara perlahan.",
+   "answer_b": "Berdasarkan konteks yang diberikan, tujuan diet pada pasien ini adalah:\n\n1.  Meningkatkan asupan makanan dan minuman per oral secara perlahan agar meningkatkan imunitas pasien.\n2.  Membantu meningkatkan asupan energi, protein, dan zat besi sesuai kebutuhan.\n3.  Meningkatkan nilai Hb dan Hct agar mencapai normal.\n\nSelain itu, secara umum tujuan Diet Tinggi Energi Tinggi Protein (TEP) bagi anak juga mencakup:\n*   Meningkatkan asupan energi dan protein yang rendah pada anak.\n*   Memberikan makanan sesuai kebutuhan untuk mencapai berat badan ideal pada anak.\n*   Meningkatkan daya tahan tubuh.\n*   Menanamkan kebiasaan makan yang baik untuk memelihara tumbuh kembang anak.\n*   Mencapai status gizi normal secara perlahan.",
+   "answer_c": "Berdasarkan konteks yang diberikan, tujuan diet pada pasien ini adalah:\n\n1. Meningkatkan asupan makanan dan minuman per oral secara perlahan agar meningkatkan imunitas pasien.\n2. Membantu meningkatkan asupan energi, protein, dan zat besi sesuai kebutuhan.\n3. Meningkatkan nilai Hb dan Hct agar mencapai normal."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S23",
+   "qtype": "Tujuan diet",
+   "question": "Apa tujuan diet pada pasien ini?",
+   "reference": "a. Memenuhi kebutuhan energi harian sesuai kondisi metabolik dan klinis pasien \nb. Meningkatkan jumlah dan frekuensi asupan makanan sesuai toleransi pasien \nc. Memenuhi kebutuhan protein dan lemak sesuai dengan kondisi klinis",
+   "answer_a": "Berdasarkan konteks yang diberikan, tujuan diet pada pasien ini adalah:\n1. Memenuhi kebutuhan energi harian sesuai kondisi metabolik dan klinis pasien.\n2. Meningkatkan jumlah dan frekuensi asupan makanan sesuai toleransi pasien.\n3. Memenuhi kebutuhan protein dan lemak sesuai dengan kondisi klinis.",
+   "answer_b": "Berdasarkan konteks yang diberikan, tujuan diet pada pasien ini adalah:\n1. Memenuhi kebutuhan energi harian sesuai kondisi metabolik dan klinis pasien.\n2. Meningkatkan jumlah dan frekuensi asupan makanan sesuai toleransi pasien.\n3. Memenuhi kebutuhan protein dan lemak sesuai dengan kondisi klinis.",
+   "answer_c": "Berdasarkan konteks yang diberikan, tujuan diet pada pasien ini adalah:\n\n1. Memenuhi kebutuhan energi harian sesuai kondisi metabolik dan klinis pasien.\n2. Meningkatkan jumlah dan frekuensi asupan makanan sesuai toleransi pasien.\n3. Memenuhi kebutuhan protein dan lemak sesuai dengan kondisi klinis."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S24",
+   "qtype": "Tujuan diet",
+   "question": "Hasil apa yang diharapkan dari diet yang diberikan?",
+   "reference": "1. Meningkatkan asupan protein untuk mendukung tumbuh kembang anak dan membantu proses penyembuhan",
+   "answer_a": "Berdasarkan konteks yang diberikan, hasil yang diharapkan dari diet yang diberikan adalah:\n\n1.  Peningkatan asupan makanan dan minuman secara bertahap hingga mencapai 100% dari kebutuhan pasien.\n2.  Peningkatan hasil pengukuran antropometri (Berat Badan, Panjang Badan, dan Lingkar Kepala).\n3.  Peningkatan pengetahuan keluarga pasien terkait ASI dan gizi, yang ditandai dengan kemampuan keluarga memahami materi dan memberikan *feedback* saat dilakukan edukasi.",
+   "answer_b": "Berdasarkan konteks yang diberikan, hasil yang diharapkan dari diet tersebut adalah:\n\n1.  Meningkatkan asupan protein untuk mendukung tumbuh kembang anak dan membantu proses penyembuhan.\n2.  Meningkatkan asupan energi untuk mendukung tumbuh kembang anak dan membantu proses penyembuhan.\n3.  Mengejar tumbuh kembang anak dan mempertahankan status gizi normal.\n4.  Memenuhi kebutuhan zat gizi dan membantu meningkatkan fungsi kognitif bayi.",
+   "answer_c": "Berdasarkan konteks yang diberikan, hasil yang diharapkan dari diet tersebut adalah:\n\n1.  Meningkatkan asupan energi dan protein untuk mendukung tumbuh kembang anak dan membantu proses penyembuhan.\n2.  Mengejar tumbuh kembang anak dan mempertahankan status gizi normal.\n3.  Memenuhi kebutuhan zat gizi dan membantu meningkatkan fungsi kognitif bayi."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S25",
+   "qtype": "Tujuan diet",
+   "question": "Hasil apa yang diharapkan dari diet yang diberikan?",
+   "reference": "1. Memberikan makanan via OGT yang disesuaikan dengan kebutuhan dan kemampuan \npasien \n2. Meningkatkan asupan protein melalui oral, enteral, maupun parenteral sesuai dengan \nkebutuhan untuk mengejar peningkatan berat badan pasien",
+   "answer_a": "Berdasarkan konteks yang diberikan, hasil yang diharapkan dari diet yang diberikan adalah:\n\n1.  Meningkatkan asupan protein melalui jalur oral, enteral, maupun parenteral.\n2.  Mengejar peningkatan berat badan pasien.\n3.  Membantu memperbaiki berat badan kurang pasien.\n4.  Mencegah katabolisme protein dan gagal tumbuh kembang pascalahir.\n5.  Mendukung pemulihan dan mempertahankan massa otot.\n6.  Memenuhi kebutuhan metabolisme dan membantu pertumbuhan optimal.",
+   "answer_b": "Berdasarkan konteks yang diberikan, hasil yang diharapkan dari diet yang diberikan adalah untuk membantu memperbaiki berat badan kurang pasien dan tidak memperburuk kondisi infeksi pasien.",
+   "answer_c": "Berdasarkan konteks yang diberikan, hasil yang diharapkan dari diet yang diberikan adalah:\n\n1.  Meningkatkan asupan enteral secara bertahap (baik energi, karbohidrat, dan cairan) untuk memastikan kecukupan energi.\n2.  Mencegah katabolisme protein serta malnutrisi.\n3.  Membantu memperbaiki berat badan kurang pasien.\n4.  Tidak memperburuk kondisi infeksi pasien."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S26",
+   "qtype": "Prinsip diet",
+   "question": "Bagaimana prinsip diet yang tepat sesuai dengan kondisi pasien ini?",
+   "reference": "- Tinggi Energi\n- Tinggi Protein\n- Tinggi Cairan",
+   "answer_a": "Berdasarkan konteks yang diberikan, prinsip diet yang tepat untuk pasien ini adalah:\n\n1.  Tinggi Energi\n2.  Tinggi Protein\n3.  Tinggi Cairan\n\nJenis diet yang diberikan adalah Nasi TETP 1700 kkal.",
+   "answer_b": "Berdasarkan konteks yang diberikan, prinsip diet yang tepat adalah Tinggi Energi, Tinggi Protein, dan Tinggi Cairan.",
+   "answer_c": "Berdasarkan konteks yang diberikan, prinsip diet yang tepat untuk pasien ini adalah:\n\n1.  Tinggi Energi\n2.  Tinggi Protein\n3.  Tinggi Cairan\n\nPrinsip ini diterapkan untuk memenuhi asupan makanan secara adekuat, mengurangi infeksi dan peradangan, serta menjaga keseimbangan cairan pasien."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S27",
+   "qtype": "Prinsip diet",
+   "question": "Bagaimana prinsip diet yang tepat sesuai dengan kondisi pasien ini?",
+   "reference": "Fase stabilisasi\n- Tatalaksana gizi buruk fase stabilisasi\nFase transisi\n- Tatalaksana gizi buruk fase transisi\nFase rehabilitasi\n- Tatalaksana gizi buruk fase rehabilitasi",
+   "answer_a": "Prinsip diet yang tepat untuk pasien ini adalah Tatalaksana gizi buruk, yang disesuaikan dengan fase perawatan pasien, yaitu:\n\n1.  Fase Stabilisasi: Tatalaksana gizi buruk fase stabilisasi.\n2.  Fase Transisi: Tatalaksana gizi buruk fase transisi.\n3.  Fase Rehabilitasi: Tatalaksana gizi buruk fase rehabilitasi.",
+   "answer_b": "Berdasarkan konteks yang diberikan, prinsip diet yang tepat untuk pasien ini adalah Tatalaksana gizi buruk, yang disesuaikan dengan fase perawatan pasien:\n\n1.  Fase Stabilisasi: Tatalaksana gizi buruk fase stabilisasi.\n2.  Fase Transisi: Tatalaksana gizi buruk fase transisi.\n3.  Fase Rehabilitasi: Tatalaksana gizi buruk fase rehabilitasi.",
+   "answer_c": "Berdasarkan konteks yang diberikan, prinsip diet yang tepat untuk pasien ini adalah Tatalaksana gizi buruk, yang diterapkan secara bertahap sesuai dengan fase pemulihan pasien:\n\n1.  Fase Stabilisasi: Prinsip diet adalah tatalaksana gizi buruk fase stabilisasi.\n2.  Fase Transisi: Prinsip diet adalah tatalaksana gizi buruk fase transisi.\n3.  Fase Rehabilitasi: Prinsip diet adalah tatalaksana gizi buruk fase rehabilitasi.\n\nTujuan umum dari prinsip diet ini adalah memberikan asupan energi dan zat gizi sesuai dengan tatalaksana gizi buruk pada fase yang sedang dijalani, serta memberikan asupan secara bertahap sesuai dengan kondisi pasien."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S28",
+   "qtype": "Prinsip diet",
+   "question": "Bagaimana prinsip diet disesuaikan dengan penyakit pasien?",
+   "reference": "Tatalaksana gizi buruk fase stabilisasi",
+   "answer_a": "Berdasarkan konteks yang diberikan, prinsip diet disesuaikan dengan penyakit pasien (gizi buruk) melalui tatalaksana gizi buruk fase stabilisasi.",
+   "answer_b": "Prinsip diet disesuaikan dengan penyakit pasien (gizi buruk) dengan menerapkan tatalaksana gizi buruk fase stabilisasi.",
+   "answer_c": "Prinsip diet disesuaikan dengan kondisi pasien melalui tatalaksana gizi buruk fase stabilisasi."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S29",
+   "qtype": "Prinsip diet",
+   "question": "Bagaimana prinsip intervensi gizi pada kasus tersebut?",
+   "reference": "- Tinggi Energi dan Tinggi Protein\n- Rendah serat\n- Tinggi cairan",
+   "answer_a": "Berdasarkan konteks yang diberikan, prinsip intervensi gizi (terapi diet) pada kasus tersebut adalah Tinggi Energi dan Tinggi Protein, Rendah serat, dan tinggi cairan.",
+   "answer_b": "Berdasarkan konteks yang diberikan, prinsip intervensi gizi (terapi diet) pada kasus tersebut adalah Tinggi Energi dan Tinggi Protein, Rendah serat, dan tinggi cairan.",
+   "answer_c": "Berdasarkan konteks yang diberikan, prinsip intervensi gizi (Terapi Diet) pada kasus tersebut adalah Tinggi Energi dan Tinggi Protein, Rendah serat, dan tinggi cairan."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S30",
+   "qtype": "Prinsip diet",
+   "question": "Apa prinsip utama dalam pengaturan makan pasien ini?",
+   "reference": "ASIP",
+   "answer_a": "Prinsip utama dalam pengaturan makan pasien ini adalah ASIP (Air Susu Ibu Perah).",
+   "answer_b": "Prinsip utama dalam pengaturan makan pasien ini adalah ASIP (Air Susui Ibu dan Pengganti).",
+   "answer_c": "Prinsip utama dalam pengaturan makan pasien ini adalah ASIP (Asupan Seimbang, Individu, dan Praktis)."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S31",
+   "qtype": "Syarat diet",
+   "question": "Bagaimana syarat diet yang harus dipenuhi dalam pengaturan diet pasien ini?",
+   "reference": "1. Perhitungan kebutuhan mengacu pada pedoman pemberian nutrisi dan tatalaksana bayi \nprematur dan berat badan lahir rendah (ESPGHAN, 2022) dan (IDAI, 2016) \n2. Energi diberikan sesuai berat badan ideal dan RDA menurut usia-tinggi. \n3. Protein diberikan tinggi 4 g/kg BB/hari untuk memenuhi kecukupan protein dan mencegah \nkatabolisme protein (IDAI, 2016). \n4. Lemak diberikan 3 g/kg BB/hari untuk mencegah malabsorpsi lemak (ESPGHAN, 2022). \nAsupan lipid intravena 1 g/kg BB/hari pada peningkatan kadar bilirubin dan kondisi sepsis, \nkarena saat sepsis terjadi penurunan ekskresi trigliserda dan oksidasi asam lemak, yang \nberakibat meningkatkan kadar trigliserida dalam plasma (IDAI, 2016). \n5. Karbohidrat diberikan sisa dari kebutuhan protein dan lemak, yaitu 42,1% dari total \nkebutuhan energi. Karbohidrat berfungsi sebagai sumber energi utama untuk \nmenjalankan berbagai fungsi tubuh (IDAI, 2016). \n6. Cairan diberikan 110-130 ml/kg BB dalam sehari untuk mencegah kehilangan cairan \nekstraseluler pada fase pascadiuresis (IDAI, 2016). \n7. Jalur pemberian ASI menggunakan OGT terbuka dengan frekuensi 12 kali/24 jam sesuai \nperhitungan kebutuhan cairan.",
+   "answer_a": "Berdasarkan konteks yang diberikan, syarat diet yang harus dipenuhi adalah:\n\n1. Perhitungan kebutuhan mengacu pada pedoman pemberian nutrisi dan tatalaksana bayi prematur dan berat badan lahir rendah (ESPGHAN, 2022) dan (IDAI, 2016).\n2. Energi diberikan sesuai berat badan ideal dan RDA menurut usia-tinggi.\n3. Protein diberikan tinggi 4 g/kg BB/hari untuk memenuhi kecukupan protein dan mencegah katabolisme protein (IDAI, 2016).\n4. Lemak diberikan 3 g/kg BB/hari untuk mencegah malabsorpsi lemak (ESPGHAN, 2022).\n5. Asupan lipid intravena 1 g/kg BB/hari pada peningkatan kadar bilirubin dan kondisi sepsis.",
+   "answer_b": "Berdasarkan konteks yang diberikan, syarat diet yang harus dipenuhi adalah:\n\n1.  Perhitungan kebutuhan mengacu pada pedoman ESPGHAN (2022) dan IDAI (2016).\n2.  Energi diberikan sesuai berat badan ideal dan RDA menurut usia-tinggi.\n3.  Protein diberikan tinggi, yaitu 4 g/kg BB/hari.\n4.  Lemak diberikan 3 g/kg BB/hari.\n5.  Asupan lipid intravena diberikan 1 g/kg BB/hari (khusus pada kondisi peningkatan bilirubin dan sepsis).\n6.  Karbohidrat diberikan sebagai sisa dari kebutuhan protein dan lemak (42,1% dari total kebutuhan energi).\n7.  Cairan diberikan 110–130 ml/kg BB dalam sehari.\n8.  Jalur pemberian ASI menggunakan OGT terbuka dengan frekuensi 12 kali/24 jam sesuai perhitungan kebutuhan cairan.",
+   "answer_c": "Berdasarkan konteks yang diberikan, syarat diet yang harus dipenuhi adalah:\n\n1. Perhitungan kebutuhan mengacu pada pedoman ESPGHAN (2022) dan IDAI (2016).\n2. Energi diberikan sesuai berat badan ideal dan RDA menurut usia-tinggi.\n3. Protein diberikan tinggi sebesar 4 g/kg BB/hari untuk memenuhi kecukupan protein dan mencegah katabolisme protein.\n4. Lemak diberikan sebesar 3 g/kg BB/hari untuk mencegah malabsorpsi lemak.\n5. Asupan lipid intravena diberikan sebesar 1 g/kg BB/hari pada kondisi peningkatan kadar bilirubin dan sepsis."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S32",
+   "qtype": "Syarat diet",
+   "question": "Bagaimana syarat diet yang harus dipenuhi dalam pengaturan diet pasien ini?",
+   "reference": "• Makanan yang diberikan dalam bentuk cair yaitu susu pepti junior\n• Pemberian susu Pepti junior sebanyak 8x45 ml melalui NGT\n• Energi dihitung sesuai kebutuhan berdasarkan RDA HA yaitu\nsebesar 396 kkal dengan target pemenuhan secara bertahap, diberikan\nmulai dari 60% (238 kkal)\n• Protein diberikan berdasarkan RDA HA yaitu 2,2 g/kg BBI atau\nsebesar 7 gr untuk menunjang pertumbuhan, memperbaiki jaringan dan\nmeningkatkan imunitas. dengan target pemenuhan secara bertahap,\ndiberikan mulai dari 60% (4,4 gr). Sumber protein yang dianjurkan\nadalah sumber protein mudah cerna seperti protein whey.\n• Lemak diberikan cukup yaitu 40% dari total kebutuhan energi atau\nsebesar 17,6 gr sebagai energi tambahan dan mencegah pemecahan\notot. dengan target pemenuhan secara bertahap, diberikan mulai dari\n60% (10,6 gr). Sumber lemak yang dianjurkan adalah sumber lemak\nmudah cerna MCT (Medium Chain Triglycerides)\n• Karbohidrat diberikan cukup yaitu sisa pengurangan kebutuhan\nenergi dengan lemak dan protein atau sebesar 53% dari kebutuhan\nenergi total yaitu 52,47 gr. Dengan target pemenuhan secara\nbertahap, diberikan mulai dari 60% (31,5 gr). Sumber karbohidrat yang\ndianjurkan adalah sumber karbohidrat mudah cerna seperti\nmaltodextrine.\n• Cairan diberikan sesuai dengan kebutuhan pasien critical ill berdasarkan ouput cairan yaitu 447 ml",
+   "answer_a": "Berdasarkan konteks yang diberikan, syarat diet yang harus dipenuhi adalah:\n\n1.  Makanan yang diberikan dalam bentuk cair, yaitu susu Pepti Junior.\n2.  Pemberian susu Pepti Junior sebanyak 8x45 ml melalui NGT (nasogastric tube).",
+   "answer_b": "Berdasarkan konteks yang diberikan, syarat diet yang harus dipenuhi adalah:\n\n1.  Makanan diberikan dalam bentuk cair, yaitu susu Pepti Junior.\n2.  Pemberian susu Pepti Junior sebanyak 8 kali 45 ml melalui NGT (Nasogastric Tube).\n3.  Energi dihitung sesuai kebutuhan berdasarkan RDA HA sebesar 396 kkal, dengan target pemenuhan secara bertahap dimulai dari 60% (238 kkal).\n4.  Protein diberikan berdasarkan RDA HA yaitu 2,2 g/kg BBI atau sebesar 7 gr, dengan target pemenuhan secara bertahap dimulai dari 60% (4,4 gr). Sumber protein yang dianjurkan adalah protein mudah cerna seperti protein whey.\n5.  Lemak diberikan cukup yaitu 40% dari total kebutuhan energi atau sebesar 17,6 gr, dengan target pemenuhan secara bertahap dimulai dari 60% (31,5 gr).\n6.  Cairan diberikan sesuai dengan kebutuhan pasien *critical ill* berdasarkan *output* cairan yaitu 447 ml.",
+   "answer_c": "Berdasarkan konteks yang diberikan, syarat diet yang harus dipenuhi adalah:\n\n1.  Makanan yang diberikan dalam bentuk cair, yaitu susu Pepti Junior.\n2.  Pemberian susu Pepti Junior sebanyak 8 kali 45 ml melalui NGT (Nasogastric Tube)."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S33",
+   "qtype": "Syarat diet",
+   "question": "Bagaimana syarat diet yang harus dipenuhi dalam pengaturan diet pasien ini?",
+   "reference": "Energi diberikan sesuai dengan perhitungan menggunakan RDA anak yaitu 1.428 kkal \nProtein diberikan cukup yaitu 15%, protein diutamakan protein hewani yaitu daging sapi tanpa lemak, daging ayam tanpa kulit, hati ayam, ikan , telur putih, dll \nLemak diberikan yaitu 30% dari kebutuhan energi total, Utamakan sumber lemak tidak jenuh ganda, batasi sumber lemak jenuh yaitu <10% dari kebutuhan energi total. Kolesterol dibatasi ,300 mg/hari. Contoh bahan makanan rendah lemak seperti margarin atau mentega tanpa garam, minyak kelapa sawit. Serta pemilihan lemak contohnya alpokat, minyak jagung, olive oil, minyak kedelai. Lemak jenuh diberikan sebesar 10% dari kebutuhan total dan 15% lemak tidak jenuh dari kebutuhan total. \nKarbohidrat diberikan yaitu 55% dari kebutuhan energi total. \nFe diberikan untuk memperbaiki kondisi anemia yaitu 7 mg/hr untuk meningkatkan kadar HB (anemia) \nVitamin C diberikan 40mg/hr untuk mengoptimalkan Kesehatan tubuh dan percepatan pemulihan \nSerat diberikan 19-20 gram/hari sesuai dengan AKG, yang berfungsi untuk menjaga kesehatan saluran pencernaan dan memberikan rasa kenyang dan memperlambat pengosongan lambung. Asupan serat yang cukup dapat mencegah terjadinya konstipasi, bahan makanan mengandung serat banyak yang terdapat di buah-buah dan sayuran \nCairan menggunakan perhitungan holiday segar yaitu 1.620ml setara dengan 8 gls/hr \nPerhitungan Energi dan Zat Gizi menggunakan (CDC,2000) dan (Penuntun Diet Anak, 1988)",
+   "answer_a": "Informasi tersebut tidak tersedia dalam konteks.",
+   "answer_b": "Berdasarkan konteks yang diberikan, syarat diet yang harus dipenuhi adalah:\n\n1.  Energi: Diberikan sesuai perhitungan menggunakan RDA anak, yaitu 1.428 kkal.\n2.  Protein: Diberikan cukup yaitu 15%, dengan prioritas pada protein hewani seperti daging sapi tanpa lemak, daging ayam tanpa kulit, hati ayam, ikan, dan telur putih.\n3.  Lemak: Diberikan yaitu 30% dari kebutuhan energi.",
+   "answer_c": "Berdasarkan konteks yang diberikan, syarat diet yang harus dipenuhi adalah:\n\n1.  Energi: Diberikan sesuai perhitungan menggunakan RDA anak, yaitu 1.428 kkal.\n2.  Protein: Diberikan cukup yaitu 15%, dengan prioritas protein hewani seperti daging sapi tanpa lemak, daging ayam tanpa kulit, hati ayam, ikan, dan telur putih.\n3.  Lemak: Diberikan yaitu 30% dari k (informasi dalam konteks terpotong)."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S34",
+   "qtype": "Syarat diet",
+   "question": "Apa saja ketentuan yang mendasari pengaturan diet ini?",
+   "reference": "• Kebutuhan energi diberikan sesuai dengan kebutuhan pasien menurut usianya, \ndihitung berdasarkan RDA untuk anak (IDAI, 2011) \n• Protein diberikan tinggi, yaitu sebesar 1,5/KgBBI untuk mencegah katabolisme otot \ndan memenuhi kebutuhan harian. Diutamakan protein yang bernilai biologis tinggi \nseperti ayam, daging, telur, susu (Kotze, 2011) \n• Lemak diberikan cukup, sebesar 30% dari kebutuhan energi untuk memenuhi \nkebutuhan sehari-hari dan mencegah kelebihan asupan lemak. Selain itu, \ndianjurkan lemak jenis MCT karena mudah diserap usus \n• Karbohidrat diberikan sebesar 55% dari kebutuhan sehari untuk mencukupi \nkebutuhan sehari-hari dan mencegah glukogenolisis yang dapat terjadi akibat \nkurangnya asupan karbohidrat. \n• Mikronutrien diberikan sesuai dengan AKG untuk mengatasi defisiensi dan \nsebagai antioksidan: \nVitamin C 90 mg \nVitamin A 600 mcg \nVitamin E 15 mg \nSelenium 30 mcg \nMagnesium 350 mg \nZat besi 22 mg \n• Cairan diberikan sesuai dengan RDA untuk anak usia 16 tahun, yaitu 50 – 60 \nml/KgBB \n• Bentuk makanan diberikan dengan bentuk makanan cair dalam bentuk sonde \nTETP 3 x 200 ml + proten 3 x 250 ml + pediasure 1 x 200 ml via NGT",
+   "answer_a": "Informasi tersebut tidak tersedia dalam konteks.",
+   "answer_b": "Informasi tersebut tidak tersedia dalam konteks.",
+   "answer_c": "Berdasarkan konteks yang diberikan, informasi mengenai ketentuan atau dasar spesifik yang mendasari pengaturan diet tersebut tidak tersedia dalam konteks.\n\nKonteks hanya mencantumkan jadwal pemberian diet (Tabel 2.7), tujuan konseling (meningkatkan pengetahuan dan memotivasi), serta hasil evaluasi pengetahuan keluarga, namun tidak menjelaskan prinsip atau ketentuan gizi yang menjadi dasar penentuan diet tersebut."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S35",
+   "qtype": "Syarat diet",
+   "question": "Bagaimana ketentuan pemberian energi, protein, lemak, dan karbohidrat?",
+   "reference": "1. Pemberian diet pada pasien per oral, dengan bentuk makanan lunak berupa \nnasi dikarenakan kondisi pasien mengalami penurunan nafsu makan dengan \nfrekuensi 3x makanan utama dan 2x selingan dan 4x susu agar pasien \ndiharapkan dapat makan lebih banyak per oral. \n2. Energi diberikan sesuai kebutuhan menurut usia tinggi untuk anak 1-3 tahun \nsebesar 102 kkal/kgBB. \n3. Protein diberikan lebih tinggi dari RDA sebesar 12,5% dari kebutuhan energi \nsehari. Diutamakan protein bernilai biologis tinggi (putih telur, ikan, susu). \nPemenuhan protein dimaksudkan untuk membantu meningkatkan fungsi \nimun tubuh dalam mengatasi inflamasi akibat infeksi. \n4. Lemak diberikan 25% dari kebutuhan energi sehari. Diutamakan sumber \nmakanan dengan kandungan lemak tak jenuh dan omega 3 (bersifat anti \ninflamasi), batasi makanan tinggi lemak jenuh (<10%) (jeroan, kulit ayam, \nfastfood dan penggunaan minyak secara berkali-kali) agar tidak \nmemperburuk kondisi inflamasi. \n5. Karbohidrat diberikan 62,5% dari kebutuhan energi sehari. \n6. Pemberian serat bertahap, diberikan rendah ± 8g/hari (<10 g) dengan \nmaksud agar menghindari komplikasi pada saluran cerna sehubungan \ndengan kondisi pasien terdapat infeksi pada saluran cerna (Adissadah, 2019; \nEkasuci, 2021). \n7. Cairan diberikan cukup sesuai kebutuhan RDA sebesar 125 ml/kgBB untuk \nmengatasi dehidrasi. \n8. Vitamin dan Mineral diberikan sesuai AKG yang direkomendasikan bagi \nanak usia 1-3 tahun, yaitu: \n Vit C 40 mg, Vit A 400 mcg, Zn 3 mg sebagai zat gizi mikro yang \nberperan sebagai antioksidan agar dapat membantu membantu \nmeningkatkan absorbsi protein, serta imunitas pasien",
+   "answer_a": "Berdasarkan konteks yang diberikan, ketentuan pemberian zat gizi makro adalah sebagai berikut:\n\n*   Energi: Diberikan sesuai kebutuhan total (dihitung dengan mempertimbangkan faktor aktivitas fisik dan stres inflamasi). Energi yang tidak terpenuhi dari infus parenteral harus dipenuhi dari makanan.\n*   Protein: Diberikan sebesar 12,5% dari kebutuhan energi sehari. Diutamakan protein bernilai biologis tinggi (putih telur, ikan, susu) untuk membantu meningkatkan fungsi imun tubuh dalam mengatasi inflamasi akibat infeksi.\n*   Lemak: Diberikan sebesar 25% dari kebutuhan energi sehari. Diutamakan sumber lemak tak jenuh dan omega-3 (bersifat anti-inflamasi). Makanan tinggi lemak jenuh (<10%) seperti jeroan, kulit ayam, fast food, dan penggunaan minyak berulang harus dibatasi agar tidak memperburuk kondisi inflamasi.\n*   Karbohidrat: Diberikan sebesar 62,5% dari kebutuhan energi sehari.",
+   "answer_b": "Berdasarkan konteks yang diberikan, terdapat beberapa perhitungan kebutuhan energi dan zat gizi makro dengan hasil yang berbeda tergantung pada metode perhitungan (RDA atau Schofield) dan data asupan parenteral yang digunakan. Berikut adalah rincian ketentuannya:\n\n1. Berdasarkan Perhitungan RDA (Konteks [1] dan [2]):\n*   Energi:\n    *   Total kebutuhan: 1632 kkal (dihitung dari 102 kkal x 16 kg BBI).\n    *   Kebutuhan dari makanan: 1470,4 kkal (Konteks [1]) atau 1459,2 kkal (Konteks [2]), setelah dikurangi energi dari infus parenteral.\n*   Protein: 51 gram (12,5% dari kebutuhan energi).\n*   Lemak: 45,3 gram (25% dari kebutuhan energi).\n*   Karbohidrat:\n    *   Total kebutuhan: 255 gram (62,5% dari total energi).\n    *   Kebutuhan dari makanan: 211,8 gram (Konteks [2]), setelah dikurangi karbohidrat dari infus parenteral.\n\n2. Berdasarkan Perhitungan Schofield Anak (Konteks [4]):\n*   Energi:\n    *   Total kebutuhan (TEE): 1557 kkal (BMR 1037,95 kkal x faktor aktivitas 1,2 x faktor stress 1,25).\n    *   Kebutuhan dari makanan: 1395,4 kkal, setelah dikurangi energi dari infus parenteral.\n*   Protein: 48,7 gram (12,5% dari kebutuhan energi).\n*   Lemak: 43,3 gram (25% dari kebutuhan energi).\n*   Karbohidrat: 243,3 gram (62,5% dari total energi).\n\nCatatan Tambahan:\n*   Pada Konteks [3], disebutkan bahwa kebutuhan energi pasien ditetapkan sebesar 1163 kkal berdasarkan rekomendasi RDA anak usia 1-3 tahun dengan status gizi obesitas, namun rincian proporsi zat gizi makro (protein, lemak, karbohidrat) untuk angka 1163 kkal ini tidak tersedia dalam konteks.",
+   "answer_c": "Berdasarkan konteks yang diberikan, ketentuan pemberian zat gizi makro adalah sebagai berikut:\n\n*   Energi: Kebutuhan energi sehari adalah 102 kkal/kgBB (total 1632 kkal untuk pasien dengan BB 16 kg). Energi yang diperoleh dari nutrisi parenteral (Kaen b3) adalah 172,8 kkal (dalam konteks [2]) atau 161,56 kkal (dalam konteks [4]), sehingga kebutuhan energi yang perlu dipenuhi dari makanan adalah sebesar 1459,2 kkal atau 1470,4 kkal.\n*   Protein: Diberikan sebesar 12,5% dari kebutuhan energi sehari (setara 51 gram). Diutamakan protein bernilai biologis tinggi (putih telur, ikan, susu) untuk membantu meningkatkan fungsi imun tubuh.\n*   Lemak: Diberikan sebesar 25% dari kebutuhan energi sehari (setara 45,3 gram). Diutamakan sumber lemak tak jenuh dan omega-3, serta dibatasi lemak jenuh (<10%) agar tidak memperburuk kondisi inflamasi.\n*   Karbohidrat: Diberikan sebesar 62,5% dari kebutuhan energi sehari (setara 255 gram). Kebutuhan karbohidrat yang perlu dipenuhi dari makanan adalah sebesar 211,8 gram (setelah dikurangi karbohidrat dari parenteral)."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S36",
+   "qtype": "Pedoman",
+   "question": "Apa pedoman diet yang digunakan dalam perencanaan diet pasien ini?",
+   "reference": "IDAI, 2016); (ASDI, IDAI, PERSAGI, 2017); (ESPHGAN, 2022).",
+   "answer_a": "Berdasarkan konteks yang diberikan, pedoman diet yang digunakan dalam perencanaan diet pasien ini adalah:\n\n1.  IDAI (2016)\n2.  ASDI, IDAI, PERSAGI (2017)\n3.  ESPHGAN (2022)\n\nSelain itu, untuk penentuan status berat badan dan kebutuhan tumbuh kejar, digunakan referensi Fenton dan Kim (2013) serta Ismail et al. (2024).",
+   "answer_b": "Berdasarkan konteks yang diberikan, pedoman diet yang digunakan dalam perencanaan diet pasien ini adalah Prinsip Diet Tinggi Lemak.",
+   "answer_c": "Berdasarkan konteks yang diberikan, pedoman diet yang digunakan dalam perencanaan diet pasien ini adalah Prinsip Diet Tinggi Lemak."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S37",
+   "qtype": "Pedoman",
+   "question": "Apa pedoman diet yang digunakan dalam perencanaan diet pasien ini?",
+   "reference": "(IDAI, 2016)",
+   "answer_a": "Informasi tersebut tidak tersedia dalam konteks.",
+   "answer_b": "Berdasarkan konteks yang diberikan, pedoman diet yang digunakan dalam perencanaan diet pasien ini adalah Konsensus Asuhan Nutrisi pada Bayi Prematur (IDAI, 2016) dan rekomendasi ESPGHAN 2022.",
+   "answer_c": "Berdasarkan konteks yang diberikan, pedoman diet yang digunakan dalam perencanaan diet pasien ini adalah Konsensus Asuhan Nutrisi pada Bayi Prematur (IDAI, 2016) dan rekomendasi ESPGHAN 2022."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S38",
+   "qtype": "Pedoman",
+   "question": "Pedoman gizi mana yang menjadi dasar perencanaan diet?",
+   "reference": "(<RS>, 2014) (Buku Penuntun Diet Anak, 2014) (IDAI, 2011).",
+   "answer_a": "Berdasarkan konteks yang diberikan, dasar perencanaan diet merujuk pada:\n1. Buku Penuntun Diet Anak (2014)\n2. IDAI (2011)\n3. RS (2014)\n\nHal ini tercantum pada bagian [3] sebagai referensi untuk perhitungan energi, protein, karbohidrat, dan cairan dalam diet Tinggi Energi Tinggi Protein (TETP).",
+   "answer_b": "Berdasarkan konteks yang diberikan, dasar perencanaan diet merujuk pada:\n1. Buku Penuntun Diet Anak (2014)\n2. IDAI (2011)\n3. (<RS>, 2014)\n\nInformasi ini tercantum pada bagian [3] setelah rincian perhitungan kebutuhan energi, protein, karbohidrat, dan cairan.",
+   "answer_c": "Berdasarkan konteks yang diberikan, dasar perencanaan diet merujuk pada sumber berikut:\n*   Buku Penuntun Diet Anak (2014)\n*   IDAI (2011)\n*   <RS>, 2014\n\nSelain itu, syarat diet juga menyebutkan bahwa energi diberikan dengan mempertimbangkan RDA (Recommended Dietary Allowance) sesuai dengan usia pasien."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S39",
+   "qtype": "Pedoman",
+   "question": "Apa referensi pedoman diet dalam kasus ini?",
+   "reference": "IDAI, 2016",
+   "answer_a": "Informasi tersebut tidak tersedia dalam konteks.",
+   "answer_b": "Berdasarkan konteks yang diberikan, referensi pedoman diet yang tercantum adalah:\n\n1.  Persagi. 2019. Penuntun Diet dan Terapi Gizi. Penerbit Buku Kedokteran Edisi 4. EGC\n2.  Sukartini, D. P., Taufiqurrahman., dan Iwan, S. 2018. Bahan Ajar Gizi: Konseling Gizi. Pusat Pendidikan Sumber Daya Manusia Kesehatan; Kemenkes RI.\n\nSelain itu, terdapat juga referensi jurnal terkait nutrisi pada bayi berat lahir rendah:\n*   laksana Nutrisi pada Bayi Berat Lahir Rendah. Sari Pediatri 5 (4) : 165 – 170.",
+   "answer_c": "Informasi tersebut tidak tersedia dalam konteks."
+  }
+ },
+ {
+  "data": {
+   "item_id": "S40",
+   "qtype": "Pedoman",
+   "question": "Diet pasien direncanakan berdasarkan pedoman apa?",
+   "reference": "- NICE, 2020\n- ESPGHAN, 2022\n- AIIMS, 2021\n- IDAI, 2016",
+   "answer_a": "Diet pasien direncanakan berdasarkan pedoman pemberian nutrisi parenteral dan tatalaksana bayi peramatur atau berat badan lahir rendah (NICE, 2020) (ESPGHAN, 2022) (AIIMS, 2021) dan (IDAI, 2016).",
+   "answer_b": "Diet pasien direncanakan berdasarkan pedoman pemberian nutrisi parenteral dan tatalaksana bayi peramatur atau berat badan lahir rendah (NICE, 2020) (ESPGHAN, 2022) (AIIMS, 2021) dan (IDAI, 2016).",
+   "answer_c": "Berdasarkan konteks yang diberikan, perhitungan kebutuhan diet pasien mengacu pada pedoman pemberian nutrisi parenteral dan tatalaksana bayi peramatur atau berat badan lahir rendah (BBLR) dari sumber berikut:\n*   NICE (2020)\n*   ESPGHAN (2022)\n*   AIIMS (2021)\n*   IDAI (2016)"
+  }
+ }
+]

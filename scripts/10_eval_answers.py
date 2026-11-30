@@ -54,8 +54,7 @@ def summary(sub: pd.DataFrame) -> dict:
     return out
 
 
-def main():
-    df = load()
+def report(df: pd.DataFrame) -> dict:
     out = {"overall": {}, "per_scenario": defaultdict(dict), "per_qtype": defaultdict(dict), "significance": {}}
     for meth in METHODS:
         sm = df[df.method == meth]
@@ -84,7 +83,11 @@ def main():
             t["p_holm"] = p_adj
             t["significant"] = verdict(p_adj, tuple(t["ci95"]))
         out["significance"][k] = tests
+    return out
 
+
+def main():
+    out = report(load())
     path = config.RESULTS_DIR / "10_answer_metrics.json"
     path.write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
     print(json.dumps({"overall": out["overall"], "significance": out["significance"]}, indent=1, ensure_ascii=False))

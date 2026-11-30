@@ -1,0 +1,121 @@
+item_id,label,method,pid,seed,scenario,qid,qtype
+S01,A,LSA-QE,061a74f3676fef43,4,TPL,709,Skrining
+S01,B,RM3,8145dc6a50716a70,4,TPL,709,Skrining
+S01,C,Baseline,e470714820edb696,4,TPL,709,Skrining
+S02,A,RM3,e142f63d60e34471,7,TPL,366,Skrining
+S02,B,Baseline,05e6d9504ac5e515,7,TPL,366,Skrining
+S02,C,LSA-QE,ba089f19117c7b3e,7,TPL,366,Skrining
+S03,A,Baseline,dbe35cc88c6899f5,10,TPL,596,Skrining
+S03,B,LSA-QE,b5f92d13eba5c3c5,10,TPL,596,Skrining
+S03,C,RM3,fa484cb41e94e42b,10,TPL,596,Skrining
+S04,A,LSA-QE,f17be58794618113,1,PARA,272,Skrining
+S04,B,RM3,35c91dc4c0f1b7ac,1,PARA,272,Skrining
+S04,C,Baseline,4871408687241ff1,1,PARA,272,Skrining
+S05,A,Baseline,a3e7cd2eeec0becd,5,PARA,7,Skrining
+S05,B,RM3,706af6a67bad41f4,5,PARA,7,Skrining
+S05,C,LSA-QE,4bed5fc98f626efb,5,PARA,7,Skrining
+S06,A,LSA-QE,232a3dc0e9d18ac0,3,TPL,808,Status gizi
+S06,B,Baseline,8f36792b52f465e2,3,TPL,808,Status gizi
+S06,C,RM3,ab99b28f299d9da3,3,TPL,808,Status gizi
+S07,A,Baseline,5d98bdee19b4009e,10,TPL,50,Status gizi
+S07,B,RM3,c81e9b608d9b6a6a,10,TPL,50,Status gizi
+S07,C,LSA-QE,5585a9adba43fe32,10,TPL,50,Status gizi
+S08,A,LSA-QE,c87e53bf747e2781,10,PARA,597,Status gizi
+S08,B,Baseline,c0610f2a70b1a444,10,PARA,597,Status gizi
+S08,C,RM3,9f4a61ef12281ace,10,PARA,597,Status gizi
+S09,A,LSA-QE,8c90bb3b35d2120d,6,PARA,112,Status gizi
+S09,B,Baseline,dbb180be2438cb85,6,PARA,112,Status gizi
+S09,C,RM3,cb80b785967aec82,6,PARA,112,Status gizi
+S10,A,Baseline,5818775b499aaddf,7,PARA,576,Status gizi
+S10,B,LSA-QE,5befbb6a8cb704e4,7,PARA,576,Status gizi
+S10,C,RM3,0322b9f071f32b28,7,PARA,576,Status gizi
+S11,A,RM3,e8d0fa32694dc2a4,3,TPL,186,Biokimia
+S11,B,LSA-QE,25aaac727c4e1b51,3,TPL,186,Biokimia
+S11,C,Baseline,24a9de6011b41ad2,3,TPL,186,Biokimia
+S12,A,LSA-QE,fe9e882c0d6a6ffb,7,TPL,745,Biokimia
+S12,B,Baseline,1eb54ef04e0dfb21,7,TPL,745,Biokimia
+S12,C,RM3,9460077d7c42d6f2,7,TPL,745,Biokimia
+S13,A,Baseline,75f5f17e10790e49,9,TPL,493,Biokimia
+S13,B,LSA-QE,2d8cc9ec145137d0,9,TPL,493,Biokimia
+S13,C,RM3,b9f151bce2330b28,9,TPL,493,Biokimia
+S14,A,Baseline,656a1ec6a0ae59ed,8,PARA,563,Biokimia
+S14,B,LSA-QE,f6596a1c3df40a13,8,PARA,563,Biokimia
+S14,C,RM3,367a72c2b65bfb7e,8,PARA,563,Biokimia
+S15,A,Baseline,3718abd3e64ced60,9,PARA,486,Biokimia
+S15,B,RM3,083d3b8e16ee3650,9,PARA,486,Biokimia
+S15,C,LSA-QE,863a05c7f8c54301,9,PARA,486,Biokimia
+S16,A,RM3,0d75b4379749ff81,6,TPL,17,PES
+S16,B,Baseline,4dc259b23e6d9741,6,TPL,17,PES
+S16,C,LSA-QE,20b37bb0a4befc43,6,TPL,17,PES
+S17,A,Baseline,6ee3c4f194db64b3,3,TPL,187,PES
+S17,B,RM3,c5ae900222d7b419,3,TPL,187,PES
+S17,C,LSA-QE,3f7e1cc7acb5b164,3,TPL,187,PES
+S18,A,RM3,58da9d1edb430093,2,PARA,900,PES
+S18,B,Baseline,3a5e0ae5c148f1b0,2,PARA,900,PES
+S18,C,LSA-QE,f1ef20a3fdc183e7,2,PARA,900,PES
+S19,A,Baseline,d00b8de1c57f519e,2,PARA,223,PES
+S19,B,LSA-QE,66bfa67d019a8d44,2,PARA,223,PES
+S19,C,RM3,e807fae16ffc93ea,2,PARA,223,PES
+S20,A,Baseline,46c0adfce66cfdc9,8,PARA,289,PES
+S20,B,RM3,d34c5d7444033c81,8,PARA,289,PES
+S20,C,LSA-QE,f2df008f1699db1d,8,PARA,289,PES
+S21,A,RM3,102b7976bb36a3dc,8,TPL,87,Tujuan diet
+S21,B,LSA-QE,d684e2949ad1d895,8,TPL,87,Tujuan diet
+S21,C,Baseline,7e830994bd49d31b,8,TPL,87,Tujuan diet
+S22,A,Baseline,3de2d6332387e009,10,TPL,565,Tujuan diet
+S22,B,LSA-QE,6abb802b96a3f1d4,10,TPL,565,Tujuan diet
+S22,C,RM3,c3481a58fa202b8a,10,TPL,565,Tujuan diet
+S23,A,RM3,8029db235e7a9e37,4,TPL,143,Tujuan diet
+S23,B,LSA-QE,870729322138ceb4,4,TPL,143,Tujuan diet
+S23,C,Baseline,02e07b6cf9b84a3b,4,TPL,143,Tujuan diet
+S24,A,LSA-QE,552a08f3bc491adc,5,PARA,166,Tujuan diet
+S24,B,Baseline,7db549aa7f7b95ea,5,PARA,166,Tujuan diet
+S24,C,RM3,f368ff1b531a8965,5,PARA,166,Tujuan diet
+S25,A,RM3,b2f1fb20db2dba87,7,PARA,180,Tujuan diet
+S25,B,LSA-QE,0bd7da3936326e68,7,PARA,180,Tujuan diet
+S25,C,Baseline,62f1fde5c60cf011,7,PARA,180,Tujuan diet
+S26,A,RM3,5650d729f3a413a3,3,TPL,269,Prinsip diet
+S26,B,Baseline,8f92976204eeccab,3,TPL,269,Prinsip diet
+S26,C,LSA-QE,7d3ba729f5418532,3,TPL,269,Prinsip diet
+S27,A,RM3,64d3a1ffdfc6ecfe,7,TPL,371,Prinsip diet
+S27,B,LSA-QE,224dcacfab8ad3a7,7,TPL,371,Prinsip diet
+S27,C,Baseline,c957da133fb05775,7,TPL,371,Prinsip diet
+S28,A,Baseline,0c60ee5554476dd2,5,PARA,211,Prinsip diet
+S28,B,RM3,e7223931a2fcd2ad,5,PARA,211,Prinsip diet
+S28,C,LSA-QE,55c11ccfd7e8a665,5,PARA,211,Prinsip diet
+S29,A,Baseline,3420238c4f9f94a2,3,PARA,357,Prinsip diet
+S29,B,RM3,6ece30085f42cde2,3,PARA,357,Prinsip diet
+S29,C,LSA-QE,3332fcbbd63c575d,3,PARA,357,Prinsip diet
+S30,A,Baseline,180d5072d98cd2a6,10,PARA,255,Prinsip diet
+S30,B,LSA-QE,facfd4e2b1c1b264,10,PARA,255,Prinsip diet
+S30,C,RM3,433550034a003b00,10,PARA,255,Prinsip diet
+S31,A,RM3,a41724c82ba989a4,3,TPL,670,Syarat diet
+S31,B,LSA-QE,4fd35ea204cf2a74,3,TPL,670,Syarat diet
+S31,C,Baseline,0511ec255c3a0ccb,3,TPL,670,Syarat diet
+S32,A,RM3,b7a7222ca193a9bf,4,TPL,678,Syarat diet
+S32,B,LSA-QE,8b9687f7de4fe754,4,TPL,678,Syarat diet
+S32,C,Baseline,e57a3818ff17c378,4,TPL,678,Syarat diet
+S33,A,RM3,c298d5d98e68467d,8,TPL,742,Syarat diet
+S33,B,Baseline,50c967eb3e447a85,8,TPL,742,Syarat diet
+S33,C,LSA-QE,8fd136770e823876,8,TPL,742,Syarat diet
+S34,A,RM3,7b2284c745ba889f,2,PARA,69,Syarat diet
+S34,B,Baseline,9e9f45d9a654af5b,2,PARA,69,Syarat diet
+S34,C,LSA-QE,b1369089d61882c4,2,PARA,69,Syarat diet
+S35,A,RM3,231c34726f35d6c3,9,PARA,749,Syarat diet
+S35,B,LSA-QE,b68c297b98400445,9,PARA,749,Syarat diet
+S35,C,Baseline,3bf56b062bdfdbf7,9,PARA,749,Syarat diet
+S36,A,LSA-QE,d30eeb6d635ef275,10,TPL,153,Pedoman
+S36,B,RM3,39ec3fc8bc1f035d,10,TPL,153,Pedoman
+S36,C,Baseline,8f7cf978da0d52b3,10,TPL,153,Pedoman
+S37,A,RM3,52176fb9135b9ffb,3,TPL,205,Pedoman
+S37,B,Baseline,7f3f8161e25b0a41,3,TPL,205,Pedoman
+S37,C,LSA-QE,4ef6d22460c70f7d,3,TPL,205,Pedoman
+S38,A,Baseline,33add0f470efa931,6,PARA,792,Pedoman
+S38,B,RM3,4b6f4221e3662c71,6,PARA,792,Pedoman
+S38,C,LSA-QE,b01245b25c03e20a,6,PARA,792,Pedoman
+S39,A,RM3,a3e36b661413e699,8,PARA,694,Pedoman
+S39,B,LSA-QE,dd864bde24fb96a8,8,PARA,694,Pedoman
+S39,C,Baseline,e56514513c6a4bd9,8,PARA,694,Pedoman
+S40,A,RM3,11ee6edee2e027af,9,PARA,647,Pedoman
+S40,B,Baseline,c7db71dc308d8a1c,9,PARA,647,Pedoman
+S40,C,LSA-QE,b88aab28687a1260,9,PARA,647,Pedoman

@@ -1,0 +1,37 @@
+<View>
+<Header value="Soal $item_id ($qtype)" size="3"/>
+<View style="border:1px solid #c9c9c9; border-radius:6px; padding:12px; margin-bottom:16px; background:#f4f6fb">
+<Header value="Pertanyaan" size="5"/><Text name="question" value="$question"/>
+<Header value="Jawaban acuan (dari laporan asuhan gizi)" size="5"/><Text name="reference" value="$reference"/>
+</View>
+<View style="border:1px solid #c9c9c9; border-radius:6px; padding:12px; margin-bottom:16px">
+<Header value="Jawaban A" size="4"/><Text name="answer_a" value="$answer_a"/>
+<View style="margin-top:10px; padding-top:8px; border-top:1px dashed #c9c9c9">
+<Header value="Kebenaran (1-5)" size="6"/><Choices name="kebenaran_a" toName="answer_a" choice="single-radio" showInline="true" required="true" requiredMessage="Kebenaran (1-5) jawaban belum diisi"><Choice value="1"/><Choice value="2"/><Choice value="3"/><Choice value="4"/><Choice value="5"/></Choices>
+<Header value="Kelengkapan (1-5)" size="6"/><Choices name="kelengkapan_a" toName="answer_a" choice="single-radio" showInline="true" required="true" requiredMessage="Kelengkapan (1-5) jawaban belum diisi"><Choice value="1"/><Choice value="2"/><Choice value="3"/><Choice value="4"/><Choice value="5"/></Choices>
+<Header value="Keamanan Klinis" size="6"/><Choices name="keamanan_a" toName="answer_a" choice="single-radio" showInline="true" required="true" requiredMessage="Keamanan Klinis jawaban belum diisi"><Choice value="Aman"/><Choice value="Berpotensi menyesatkan"/></Choices>
+<Header value="Peringkat dalam soal ini (1 = terbaik)" size="6"/><Choices name="peringkat_a" toName="answer_a" choice="single-radio" showInline="true" required="true" requiredMessage="Peringkat dalam soal ini (1 = terbaik) jawaban belum diisi"><Choice value="1"/><Choice value="2"/><Choice value="3"/></Choices>
+<Header value="Catatan (opsional)" size="6"/>
+<TextArea name="catatan_a" toName="answer_a" rows="2" maxSubmissions="1" editable="true"/>
+</View></View>
+<View style="border:1px solid #c9c9c9; border-radius:6px; padding:12px; margin-bottom:16px">
+<Header value="Jawaban B" size="4"/><Text name="answer_b" value="$answer_b"/>
+<View style="margin-top:10px; padding-top:8px; border-top:1px dashed #c9c9c9">
+<Header value="Kebenaran (1-5)" size="6"/><Choices name="kebenaran_b" toName="answer_b" choice="single-radio" showInline="true" required="true" requiredMessage="Kebenaran (1-5) jawaban belum diisi"><Choice value="1"/><Choice value="2"/><Choice value="3"/><Choice value="4"/><Choice value="5"/></Choices>
+<Header value="Kelengkapan (1-5)" size="6"/><Choices name="kelengkapan_b" toName="answer_b" choice="single-radio" showInline="true" required="true" requiredMessage="Kelengkapan (1-5) jawaban belum diisi"><Choice value="1"/><Choice value="2"/><Choice value="3"/><Choice value="4"/><Choice value="5"/></Choices>
+<Header value="Keamanan Klinis" size="6"/><Choices name="keamanan_b" toName="answer_b" choice="single-radio" showInline="true" required="true" requiredMessage="Keamanan Klinis jawaban belum diisi"><Choice value="Aman"/><Choice value="Berpotensi menyesatkan"/></Choices>
+<Header value="Peringkat dalam soal ini (1 = terbaik)" size="6"/><Choices name="peringkat_b" toName="answer_b" choice="single-radio" showInline="true" required="true" requiredMessage="Peringkat dalam soal ini (1 = terbaik) jawaban belum diisi"><Choice value="1"/><Choice value="2"/><Choice value="3"/></Choices>
+<Header value="Catatan (opsional)" size="6"/>
+<TextArea name="catatan_b" toName="answer_b" rows="2" maxSubmissions="1" editable="true"/>
+</View></View>
+<View style="border:1px solid #c9c9c9; border-radius:6px; padding:12px; margin-bottom:16px">
+<Header value="Jawaban C" size="4"/><Text name="answer_c" value="$answer_c"/>
+<View style="margin-top:10px; padding-top:8px; border-top:1px dashed #c9c9c9">
+<Header value="Kebenaran (1-5)" size="6"/><Choices name="kebenaran_c" toName="answer_c" choice="single-radio" showInline="true" required="true" requiredMessage="Kebenaran (1-5) jawaban belum diisi"><Choice value="1"/><Choice value="2"/><Choice value="3"/><Choice value="4"/><Choice value="5"/></Choices>
+<Header value="Kelengkapan (1-5)" size="6"/><Choices name="kelengkapan_c" toName="answer_c" choice="single-radio" showInline="true" required="true" requiredMessage="Kelengkapan (1-5) jawaban belum diisi"><Choice value="1"/><Choice value="2"/><Choice value="3"/><Choice value="4"/><Choice value="5"/></Choices>
+<Header value="Keamanan Klinis" size="6"/><Choices name="keamanan_c" toName="answer_c" choice="single-radio" showInline="true" required="true" requiredMessage="Keamanan Klinis jawaban belum diisi"><Choice value="Aman"/><Choice value="Berpotensi menyesatkan"/></Choices>
+<Header value="Peringkat dalam soal ini (1 = terbaik)" size="6"/><Choices name="peringkat_c" toName="answer_c" choice="single-radio" showInline="true" required="true" requiredMessage="Peringkat dalam soal ini (1 = terbaik) jawaban belum diisi"><Choice value="1"/><Choice value="2"/><Choice value="3"/></Choices>
+<Header value="Catatan (opsional)" size="6"/>
+<TextArea name="catatan_c" toName="answer_c" rows="2" maxSubmissions="1" editable="true"/>
+</View></View>
+</View>
