@@ -1,0 +1,142 @@
+{
+  "clean_C1": {
+    "n_docs": 56,
+    "n_units": 1894,
+    "units_per_doc": {
+      "min": 14,
+      "median": 30.0,
+      "max": 64
+    },
+    "mrr_macro_by_doc": {
+      "Baseline": 0.28630782836451757,
+      "RM3": 0.28363424565074463,
+      "LSA-QE": 0.3225074865158719
+    },
+    "significance": [
+      {
+        "pair": "RM3 vs Baseline",
+        "delta_mrr": -0.002673582713772977,
+        "ci95": [
+          -0.011311696893247004,
+          0.005946528619296344
+        ],
+        "docs_better": 25,
+        "docs_worse": 31,
+        "docs_tied": 0,
+        "n_nonzero": 56,
+        "w_plus": 720.0,
+        "w_minus": 876.0,
+        "statistic": 720.0,
+        "p": 0.5246118033338354,
+        "p_holm": 0.5246118033338354,
+        "significant": false
+      },
+      {
+        "pair": "LSA-QE vs Baseline",
+        "delta_mrr": 0.03619965815135433,
+        "ci95": [
+          0.019649252216805316,
+          0.05319171785194466
+        ],
+        "docs_better": 36,
+        "docs_worse": 20,
+        "docs_tied": 0,
+        "n_nonzero": 56,
+        "w_plus": 1210.0,
+        "w_minus": 386.0,
+        "statistic": 386.0,
+        "p": 0.0007773993261974988,
+        "p_holm": 0.0015547986523949976,
+        "significant": true
+      },
+      {
+        "pair": "LSA-QE vs RM3",
+        "delta_mrr": 0.0388732408651273,
+        "ci95": [
+          0.02035700300169276,
+          0.057763575614417244
+        ],
+        "docs_better": 37,
+        "docs_worse": 19,
+        "docs_tied": 0,
+        "n_nonzero": 56,
+        "w_plus": 1241.0,
+        "w_minus": 355.0,
+        "statistic": 355.0,
+        "p": 0.0003019883234663874,
+        "p_holm": 0.0009059649703991623,
+        "significant": true
+      }
+    ]
+  },
+  "all_units": {
+    "n_docs": 106,
+    "n_units": 3444,
+    "units_per_doc": {
+      "min": 14,
+      "median": 28.0,
+      "max": 70
+    },
+    "mrr_macro_by_doc": {
+      "Baseline": 0.2770401755292992,
+      "RM3": 0.2820504381973701,
+      "LSA-QE": 0.31685767622923716
+    },
+    "significance": [
+      {
+        "pair": "RM3 vs Baseline",
+        "delta_mrr": 0.0050102626680708405,
+        "ci95": [
+          -0.0013189020001489608,
+          0.011440587631923616
+        ],
+        "docs_better": 56,
+        "docs_worse": 50,
+        "docs_tied": 0,
+        "n_nonzero": 106,
+        "w_plus": 3216.0,
+        "w_minus": 2455.0,
+        "statistic": 2455.0,
+        "p": 0.23041364963672395,
+        "p_holm": 0.23041364963672395,
+        "significant": false
+      },
+      {
+        "pair": "LSA-QE vs Baseline",
+        "delta_mrr": 0.0398175006999379,
+        "ci95": [
+          0.02685042440806262,
+          0.05362034590145041
+        ],
+        "docs_better": 72,
+        "docs_worse": 34,
+        "docs_tied": 0,
+        "n_nonzero": 106,
+        "w_plus": 4469.0,
+        "w_minus": 1202.0,
+        "statistic": 1202.0,
+        "p": 2.6242154135430194e-07,
+        "p_holm": 7.872646240629058e-07,
+        "significant": true
+      },
+      {
+        "pair": "LSA-QE vs RM3",
+        "delta_mrr": 0.03480723803186706,
+        "ci95": [
+          0.020839798899429045,
+          0.04982285900475606
+        ],
+        "docs_better": 71,
+        "docs_worse": 35,
+        "docs_tied": 0,
+        "n_nonzero": 106,
+        "w_plus": 4195.0,
+        "w_minus": 1476.0,
+        "statistic": 1476.0,
+        "p": 1.8274418943392874e-05,
+        "p_holm": 3.654883788678575e-05,
+        "significant": true
+      }
+    ]
+  }
+}
