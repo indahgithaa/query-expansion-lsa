@@ -6,3 +6,11 @@ results/02_dev_grid_units.csv
 kaggle/faith/input/faith_inputs.jsonl
 kaggle/faith/input/faithfulness.jsonl
 kaggle/faith/out_*/
+results/dense_cache/
+kaggle/dense/input/dense_*.json
+kaggle/dense/out_*/
+kaggle/dense_gen/input/prompts.jsonl
+kaggle/dense_gen/out_*/
+kaggle/dense_faith/input/faith_inputs.jsonl
+kaggle/dense_faith/input/faithfulness.jsonl
+kaggle/dense_faith/out_*/

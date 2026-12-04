@@ -54,9 +54,9 @@ def summary(sub: pd.DataFrame) -> dict:
     return out
 
 
-def report(df: pd.DataFrame) -> dict:
+def report(df: pd.DataFrame, methods=METHODS, pairs=config.PAIRS) -> dict:
     out = {"overall": {}, "per_scenario": defaultdict(dict), "per_qtype": defaultdict(dict), "significance": {}}
-    for meth in METHODS:
+    for meth in methods:
         sm = df[df.method == meth]
         out["overall"][meth] = summary(sm)
         for scen in ("TPL", "PARA"):
@@ -68,7 +68,7 @@ def report(df: pd.DataFrame) -> dict:
         wide = df.pivot_table(index=["seed", "scenario", "qid"], columns="method", values=k,
                               dropna=False).reset_index().sort_values(["seed", "scenario", "qid"])
         tests = []
-        for a, b in config.PAIRS:
+        for a, b in pairs:
             ok = wide[a].notna() & wide[b].notna()
             if ok.sum() == 0:
                 continue

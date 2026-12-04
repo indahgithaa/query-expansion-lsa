@@ -1,0 +1,76 @@
+{
+  "locked_at": "2026-12-02",
+  "source": "results/18_dense_dev_selection.json (dev seed 1-3, 1026 unit)",
+  "model_key": "e5-base",
+  "name": "intfloat/multilingual-e5-base",
+  "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "query_prefix": "query: ",
+  "passage_prefix": "passage: ",
+  "dev_criterion": 0.28774586241415245,
+  "batch_size": 16,
+  "dtype": "float32",
+  "embedding_environment_dev": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.17.0",
+    "sentence-transformers": "5.7.0",
+    "tokenizers": "0.23.2",
+    "huggingface_hub": "1.33.0",
+    "python": "3.13.16",
+    "cuda": "13.0",
+    "gpus": [
+      "Tesla T4",
+      "Tesla T4"
+    ]
+  },
+  "test": {
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "scenarios": [
+      "TPL",
+      "PARA"
+    ],
+    "pairs": [
+      [
+        "Dense",
+        "Baseline"
+      ],
+      [
+        "LSA-QE",
+        "Dense"
+      ],
+      [
+        "RM3",
+        "Dense"
+      ]
+    ],
+    "multiple_testing": "Holm (3 pasangan, keluarga terpisah dari tiga pasangan utama)",
+    "rule": "p_Holm < 0,05 dan CI 95% tidak memuat 0"
+  },
+  "sha256": {
+    "qe_lsa/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "qe_lsa/answer_metrics.py": "13607fd5fbd9c27b5a1c08f63f79ad225e228ada2714b4c7790a7dd1ce19e13a",
+    "qe_lsa/bm25.py": "52a77549a3ff2664aa1b6163e6879e80e0b160382af11b26f5151ce50dfc2dca",
+    "qe_lsa/config.py": "9fd927efa14e8eb89b0d584cb3bdcb99da2405d649f849ac3e912848e32d2ac4",
+    "qe_lsa/data.py": "7e4cf5f76b1292af351514d5e7c6449f23e0dcc9521d88faee3408a5c92ee210",
+    "qe_lsa/dense.py": "3c27160c64d1eb506b41e00f0ba855e5fd48d44c10ad3df9ac23e6a6b38cc0ec",
+    "qe_lsa/evaluate.py": "30dd2e50ccef9fe0ce2aff7688ba89538efb5dd1735732169409f168fa5346bd",
+    "qe_lsa/generation.py": "76e6f39fc5eb29730120a171bfa9176cdc178153f6590e77ae7f64371a22c025",
+    "qe_lsa/lsa.py": "1c2ca1a14270c777ef3bdfb1d431e7fe22433ac3cd19ab3bf9ab82bc1eec5b99",
+    "qe_lsa/pipeline.py": "c250ef4e9470703afe871aee00201ddacd8bf63cb7367c0411f16b7663864873",
+    "qe_lsa/rm3.py": "33706f385e8977d4cf327d610dbc05797a102fbea991e25968eba379dcaa37f7",
+    "qe_lsa/split.py": "574eb5fa26448586cb66d4aeb8250b3f12504c7028403d80f86f7a7b62025e59",
+    "qe_lsa/text.py": "5e7a063d9d68bcfe74bf32f485587c457d267042cb5954c348f7d4857bde05d5",
+    "config/paraphrases.json": "916ce83a706fe60740e63758e09b8dc765e0e352c0c3825ae5e118300fcaec5d",
+    "scripts/20_dense_test_retrieval.py": "8a065ce854aa169e3c7effdf869b2b18f37a9f9753368a372e2383ec738ce82f"
+  }
+}

@@ -1,0 +1,41 @@
+item_id,seed,scenario,qid,qtype,pair,method_A,method_B
+S01,4,TPL,709,Skrining,LSA-QE vs Dense,LSA-QE,Dense
+S02,7,TPL,366,Skrining,LSA-QE vs Baseline,Baseline,LSA-QE
+S03,10,TPL,596,Skrining,LSA-QE vs Dense,Dense,LSA-QE
+S04,1,PARA,272,Skrining,LSA-QE vs Dense,LSA-QE,Dense
+S05,5,PARA,7,Skrining,LSA-QE vs Baseline,Baseline,LSA-QE
+S06,3,TPL,808,Status gizi,LSA-QE vs Baseline,LSA-QE,Baseline
+S07,10,TPL,50,Status gizi,LSA-QE vs Dense,LSA-QE,Dense
+S08,10,PARA,597,Status gizi,LSA-QE vs Baseline,Baseline,LSA-QE
+S09,6,PARA,112,Status gizi,LSA-QE vs Dense,LSA-QE,Dense
+S10,7,PARA,576,Status gizi,LSA-QE vs Baseline,LSA-QE,Baseline
+S11,3,TPL,186,Biokimia,LSA-QE vs Baseline,LSA-QE,Baseline
+S12,7,TPL,745,Biokimia,LSA-QE vs Baseline,Baseline,LSA-QE
+S13,9,TPL,493,Biokimia,LSA-QE vs Dense,LSA-QE,Dense
+S14,8,PARA,563,Biokimia,LSA-QE vs Dense,Dense,LSA-QE
+S15,9,PARA,486,Biokimia,LSA-QE vs Dense,Dense,LSA-QE
+S16,6,TPL,17,PES,LSA-QE vs Baseline,LSA-QE,Baseline
+S17,3,TPL,187,PES,LSA-QE vs Dense,Dense,LSA-QE
+S18,2,PARA,900,PES,LSA-QE vs Baseline,Baseline,LSA-QE
+S19,2,PARA,223,PES,LSA-QE vs Dense,LSA-QE,Dense
+S20,8,PARA,289,PES,LSA-QE vs Dense,LSA-QE,Dense
+S21,8,TPL,87,Tujuan diet,LSA-QE vs Baseline,LSA-QE,Baseline
+S22,10,TPL,565,Tujuan diet,LSA-QE vs Dense,LSA-QE,Dense
+S23,4,TPL,143,Tujuan diet,LSA-QE vs Dense,Dense,LSA-QE
+S24,5,PARA,166,Tujuan diet,LSA-QE vs Baseline,LSA-QE,Baseline
+S25,7,PARA,180,Tujuan diet,LSA-QE vs Baseline,Baseline,LSA-QE
+S26,3,TPL,269,Prinsip diet,LSA-QE vs Baseline,LSA-QE,Baseline
+S27,7,TPL,371,Prinsip diet,LSA-QE vs Baseline,LSA-QE,Baseline
+S28,5,PARA,211,Prinsip diet,LSA-QE vs Dense,Dense,LSA-QE
+S29,3,PARA,357,Prinsip diet,LSA-QE vs Dense,Dense,LSA-QE
+S30,10,PARA,255,Prinsip diet,LSA-QE vs Dense,Dense,LSA-QE
+S31,3,TPL,670,Syarat diet,LSA-QE vs Dense,LSA-QE,Dense
+S32,4,TPL,678,Syarat diet,LSA-QE vs Dense,Dense,LSA-QE
+S33,8,TPL,742,Syarat diet,LSA-QE vs Baseline,LSA-QE,Baseline
+S34,2,PARA,69,Syarat diet,LSA-QE vs Baseline,Baseline,LSA-QE
+S35,9,PARA,749,Syarat diet,LSA-QE vs Baseline,Baseline,LSA-QE
+S36,10,TPL,153,Pedoman,LSA-QE vs Baseline,LSA-QE,Baseline
+S37,3,TPL,205,Pedoman,LSA-QE vs Dense,LSA-QE,Dense
+S38,6,PARA,792,Pedoman,LSA-QE vs Baseline,Baseline,LSA-QE
+S39,8,PARA,694,Pedoman,LSA-QE vs Baseline,Baseline,LSA-QE
+S40,9,PARA,647,Pedoman,LSA-QE vs Dense,Dense,LSA-QE

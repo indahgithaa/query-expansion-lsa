@@ -1,0 +1,23 @@
+model: {'model_key': 'e5-base', 'name': 'intfloat/multilingual-e5-base', 'revision': 'd128750597153bb5987e10b1c3493a34e5a4502a', 'dev_criterion': 0.28774586241415245}
+== clean_C1: 1894 unit, 56 laporan
+   Baseline MRR 0.2828 R@1 0.1463 R@5 0.4266 R@10 0.5602 nDCG@10 0.3343 | TPL 0.3124 PARA 0.2532
+   RM3      MRR 0.2801 R@1 0.1331 R@5 0.4298 R@10 0.5945 nDCG@10 0.3407 | TPL 0.3106 PARA 0.2497
+   LSA-QE   MRR 0.3124 R@1 0.1589 R@5 0.4810 R@10 0.6278 nDCG@10 0.3746 | TPL 0.3382 PARA 0.2866
+   Dense    MRR 0.3130 R@1 0.1806 R@5 0.4546 R@10 0.6172 nDCG@10 0.3712 | TPL 0.3167 PARA 0.3092
+   [unit] Dense vs Baseline: delta +0.0302 CI [+0.0141, +0.0466] p_Holm 3.55e-07 signifikan True
+   [unit] LSA-QE vs Dense: delta -0.0006 CI [-0.0166, +0.0156] p_Holm 0.377 signifikan False
+   [unit] RM3 vs Dense: delta -0.0328 CI [-0.0489, -0.0171] p_Holm 6.35e-05 signifikan True
+   [laporan] Dense vs Baseline: delta +0.0362 CI [+0.0104, +0.0614] p_Holm 0.00537 signifikan True
+   [laporan] LSA-QE vs Dense: delta -0.0000 CI [-0.0273, +0.0272] p_Holm 0.896 signifikan False
+   [laporan] RM3 vs Dense: delta -0.0389 CI [-0.0649, -0.0121] p_Holm 0.00479 signifikan True
+== all_units: 3444 unit, 106 laporan
+   Baseline MRR 0.2763 R@1 0.1388 R@5 0.4265 R@10 0.5749 nDCG@10 0.3334 | TPL 0.3084 PARA 0.2442
+   RM3      MRR 0.2806 R@1 0.1359 R@5 0.4405 R@10 0.6095 nDCG@10 0.3454 | TPL 0.3133 PARA 0.2478
+   LSA-QE   MRR 0.3106 R@1 0.1626 R@5 0.4742 R@10 0.6310 nDCG@10 0.3739 | TPL 0.3412 PARA 0.2800
+   Dense    MRR 0.3057 R@1 0.1742 R@5 0.4451 R@10 0.6095 nDCG@10 0.3638 | TPL 0.3113 PARA 0.3002
+   [unit] Dense vs Baseline: delta +0.0295 CI [+0.0178, +0.0411] p_Holm 1.05e-10 signifikan True
+   [unit] LSA-QE vs Dense: delta +0.0048 CI [-0.0075, +0.0169] p_Holm 0.035 signifikan False
+   [unit] RM3 vs Dense: delta -0.0252 CI [-0.0370, -0.0135] p_Holm 0.000271 signifikan True
+   [laporan] Dense vs Baseline: delta +0.0282 CI [+0.0095, +0.0468] p_Holm 0.00315 signifikan True
+   [laporan] LSA-QE vs Dense: delta +0.0117 CI [-0.0078, +0.0306] p_Holm 0.205 signifikan False
+   [laporan] RM3 vs Dense: delta -0.0231 CI [-0.0430, -0.0035] p_Holm 0.011 signifikan True

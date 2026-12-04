@@ -1,0 +1,3079 @@
+seed,scenario,qid,qtype,model,rank,rr
+1,TPL,14,Skrining,e5-base,4,0.25
+1,PARA,14,Skrining,e5-base,9,0.1111111111111111
+1,TPL,15,Status gizi,e5-base,33,0.030303030303030304
+1,PARA,15,Status gizi,e5-base,34,0.029411764705882353
+1,TPL,16,Biokimia,e5-base,30,0.03333333333333333
+1,PARA,16,Biokimia,e5-base,23,0.043478260869565216
+1,TPL,17,PES,e5-base,18,0.05555555555555555
+1,PARA,17,PES,e5-base,21,0.047619047619047616
+1,TPL,18,Tujuan diet,e5-base,4,0.25
+1,PARA,18,Tujuan diet,e5-base,2,0.5
+1,TPL,19,Prinsip diet,e5-base,110,0.00909090909090909
+1,PARA,19,Prinsip diet,e5-base,104,0.009615384615384616
+1,TPL,20,Syarat diet,e5-base,7,0.14285714285714285
+1,PARA,20,Syarat diet,e5-base,10,0.1
+1,TPL,21,Skrining,e5-base,51,0.0196078431372549
+1,PARA,21,Skrining,e5-base,65,0.015384615384615385
+1,TPL,22,Status gizi,e5-base,9,0.1111111111111111
+1,PARA,22,Status gizi,e5-base,3,0.3333333333333333
+1,TPL,23,Biokimia,e5-base,41,0.024390243902439025
+1,PARA,23,Biokimia,e5-base,41,0.024390243902439025
+1,TPL,24,PES,e5-base,5,0.2
+1,PARA,24,PES,e5-base,5,0.2
+1,TPL,25,Tujuan diet,e5-base,1,1.0
+1,PARA,25,Tujuan diet,e5-base,1,1.0
+1,TPL,26,Prinsip diet,e5-base,9,0.1111111111111111
+1,PARA,26,Prinsip diet,e5-base,6,0.16666666666666666
+1,TPL,27,Syarat diet,e5-base,1,1.0
+1,PARA,27,Syarat diet,e5-base,3,0.3333333333333333
+1,TPL,63,Skrining,e5-base,5,0.2
+1,PARA,63,Skrining,e5-base,30,0.03333333333333333
+1,TPL,64,Status gizi,e5-base,78,0.01282051282051282
+1,PARA,64,Status gizi,e5-base,87,0.011494252873563218
+1,TPL,65,Biokimia,e5-base,3,0.3333333333333333
+1,PARA,65,Biokimia,e5-base,23,0.043478260869565216
+1,TPL,66,PES,e5-base,2,0.5
+1,PARA,66,PES,e5-base,2,0.5
+1,TPL,67,Tujuan diet,e5-base,3,0.3333333333333333
+1,PARA,67,Tujuan diet,e5-base,2,0.5
+1,TPL,68,Prinsip diet,e5-base,4,0.25
+1,PARA,68,Prinsip diet,e5-base,1,1.0
+1,TPL,69,Syarat diet,e5-base,1,1.0
+1,PARA,69,Syarat diet,e5-base,3,0.3333333333333333
+1,TPL,104,Skrining,e5-base,5,0.2
+1,PARA,104,Skrining,e5-base,6,0.16666666666666666
+1,TPL,105,Status gizi,e5-base,123,0.008130081300813009
+1,PARA,105,Status gizi,e5-base,131,0.007633587786259542
+1,TPL,106,Biokimia,e5-base,1,1.0
+1,PARA,106,Biokimia,e5-base,2,0.5
+1,TPL,107,PES,e5-base,1,1.0
+1,PARA,107,PES,e5-base,1,1.0
+1,TPL,108,Tujuan diet,e5-base,16,0.0625
+1,PARA,108,Tujuan diet,e5-base,38,0.02631578947368421
+1,TPL,109,Prinsip diet,e5-base,1,1.0
+1,PARA,109,Prinsip diet,e5-base,5,0.2
+1,TPL,110,Syarat diet,e5-base,2,0.5
+1,PARA,110,Syarat diet,e5-base,2,0.5
+1,TPL,118,Skrining,e5-base,8,0.125
+1,PARA,118,Skrining,e5-base,9,0.1111111111111111
+1,TPL,119,Status gizi,e5-base,91,0.01098901098901099
+1,PARA,119,Status gizi,e5-base,89,0.011235955056179775
+1,TPL,120,Biokimia,e5-base,41,0.024390243902439025
+1,PARA,120,Biokimia,e5-base,6,0.16666666666666666
+1,TPL,121,PES,e5-base,1,1.0
+1,PARA,121,PES,e5-base,1,1.0
+1,TPL,122,Tujuan diet,e5-base,1,1.0
+1,PARA,122,Tujuan diet,e5-base,1,1.0
+1,TPL,123,Prinsip diet,e5-base,3,0.3333333333333333
+1,PARA,123,Prinsip diet,e5-base,1,1.0
+1,TPL,124,Syarat diet,e5-base,9,0.1111111111111111
+1,PARA,124,Syarat diet,e5-base,6,0.16666666666666666
+1,TPL,176,Skrining,e5-base,2,0.5
+1,PARA,176,Skrining,e5-base,2,0.5
+1,TPL,177,Status gizi,e5-base,97,0.010309278350515464
+1,PARA,177,Status gizi,e5-base,56,0.017857142857142856
+1,TPL,178,Biokimia,e5-base,64,0.015625
+1,PARA,178,Biokimia,e5-base,51,0.0196078431372549
+1,TPL,179,PES,e5-base,10,0.1
+1,PARA,179,PES,e5-base,35,0.02857142857142857
+1,TPL,180,Tujuan diet,e5-base,1,1.0
+1,PARA,180,Tujuan diet,e5-base,1,1.0
+1,TPL,181,Prinsip diet,e5-base,1,1.0
+1,PARA,181,Prinsip diet,e5-base,1,1.0
+1,TPL,182,Syarat diet,e5-base,15,0.06666666666666667
+1,PARA,182,Syarat diet,e5-base,26,0.038461538461538464
+1,TPL,183,Pedoman,e5-base,36,0.027777777777777776
+1,PARA,183,Pedoman,e5-base,16,0.0625
+1,TPL,198,Skrining,e5-base,6,0.16666666666666666
+1,PARA,198,Skrining,e5-base,7,0.14285714285714285
+1,TPL,199,Status gizi,e5-base,5,0.2
+1,PARA,199,Status gizi,e5-base,7,0.14285714285714285
+1,TPL,200,Biokimia,e5-base,65,0.015384615384615385
+1,PARA,200,Biokimia,e5-base,65,0.015384615384615385
+1,TPL,201,PES,e5-base,14,0.07142857142857142
+1,PARA,201,PES,e5-base,2,0.5
+1,TPL,202,Tujuan diet,e5-base,3,0.3333333333333333
+1,PARA,202,Tujuan diet,e5-base,1,1.0
+1,TPL,203,Prinsip diet,e5-base,3,0.3333333333333333
+1,PARA,203,Prinsip diet,e5-base,1,1.0
+1,TPL,204,Syarat diet,e5-base,2,0.5
+1,PARA,204,Syarat diet,e5-base,2,0.5
+1,TPL,205,Pedoman,e5-base,2,0.5
+1,PARA,205,Pedoman,e5-base,2,0.5
+1,TPL,213,Skrining,e5-base,3,0.3333333333333333
+1,PARA,213,Skrining,e5-base,10,0.1
+1,TPL,214,Status gizi,e5-base,5,0.2
+1,PARA,214,Status gizi,e5-base,5,0.2
+1,TPL,215,Biokimia,e5-base,15,0.06666666666666667
+1,PARA,215,Biokimia,e5-base,5,0.2
+1,TPL,216,PES,e5-base,4,0.25
+1,PARA,216,PES,e5-base,14,0.07142857142857142
+1,TPL,217,Tujuan diet,e5-base,4,0.25
+1,PARA,217,Tujuan diet,e5-base,2,0.5
+1,TPL,218,Prinsip diet,e5-base,1,1.0
+1,PARA,218,Prinsip diet,e5-base,1,1.0
+1,TPL,219,Syarat diet,e5-base,2,0.5
+1,PARA,219,Syarat diet,e5-base,2,0.5
+1,TPL,300,Skrining,e5-base,5,0.2
+1,PARA,300,Skrining,e5-base,7,0.14285714285714285
+1,TPL,301,Status gizi,e5-base,33,0.030303030303030304
+1,PARA,301,Status gizi,e5-base,49,0.02040816326530612
+1,TPL,302,Biokimia,e5-base,73,0.0136986301369863
+1,PARA,302,Biokimia,e5-base,55,0.01818181818181818
+1,TPL,303,PES,e5-base,10,0.1
+1,PARA,303,PES,e5-base,50,0.02
+1,TPL,304,Tujuan diet,e5-base,1,1.0
+1,PARA,304,Tujuan diet,e5-base,3,0.3333333333333333
+1,TPL,305,Prinsip diet,e5-base,5,0.2
+1,PARA,305,Prinsip diet,e5-base,4,0.25
+1,TPL,306,Syarat diet,e5-base,56,0.017857142857142856
+1,PARA,306,Syarat diet,e5-base,13,0.07692307692307693
+1,TPL,438,Skrining,e5-base,3,0.3333333333333333
+1,PARA,438,Skrining,e5-base,3,0.3333333333333333
+1,TPL,439,Status gizi,e5-base,9,0.1111111111111111
+1,PARA,439,Status gizi,e5-base,23,0.043478260869565216
+1,TPL,440,Biokimia,e5-base,28,0.03571428571428571
+1,PARA,440,Biokimia,e5-base,19,0.05263157894736842
+1,TPL,441,PES,e5-base,17,0.058823529411764705
+1,PARA,441,PES,e5-base,22,0.045454545454545456
+1,TPL,442,Tujuan diet,e5-base,4,0.25
+1,PARA,442,Tujuan diet,e5-base,17,0.058823529411764705
+1,TPL,443,Prinsip diet,e5-base,9,0.1111111111111111
+1,PARA,443,Prinsip diet,e5-base,4,0.25
+1,TPL,444,Syarat diet,e5-base,3,0.3333333333333333
+1,PARA,444,Syarat diet,e5-base,4,0.25
+1,TPL,491,Skrining,e5-base,11,0.09090909090909091
+1,PARA,491,Skrining,e5-base,2,0.5
+1,TPL,492,Status gizi,e5-base,46,0.021739130434782608
+1,PARA,492,Status gizi,e5-base,75,0.013333333333333334
+1,TPL,493,Biokimia,e5-base,8,0.125
+1,PARA,493,Biokimia,e5-base,4,0.25
+1,TPL,494,PES,e5-base,8,0.125
+1,PARA,494,PES,e5-base,2,0.5
+1,TPL,495,Tujuan diet,e5-base,3,0.3333333333333333
+1,PARA,495,Tujuan diet,e5-base,5,0.2
+1,TPL,496,Prinsip diet,e5-base,11,0.09090909090909091
+1,PARA,496,Prinsip diet,e5-base,11,0.09090909090909091
+1,TPL,497,Syarat diet,e5-base,23,0.043478260869565216
+1,PARA,497,Syarat diet,e5-base,65,0.015384615384615385
+1,TPL,498,Skrining,e5-base,13,0.07692307692307693
+1,PARA,498,Skrining,e5-base,20,0.05
+1,TPL,499,Status gizi,e5-base,61,0.01639344262295082
+1,PARA,499,Status gizi,e5-base,8,0.125
+1,TPL,500,Biokimia,e5-base,6,0.16666666666666666
+1,PARA,500,Biokimia,e5-base,20,0.05
+1,TPL,501,PES,e5-base,6,0.16666666666666666
+1,PARA,501,PES,e5-base,3,0.3333333333333333
+1,TPL,502,Tujuan diet,e5-base,9,0.1111111111111111
+1,PARA,502,Tujuan diet,e5-base,3,0.3333333333333333
+1,TPL,503,Prinsip diet,e5-base,9,0.1111111111111111
+1,PARA,503,Prinsip diet,e5-base,15,0.06666666666666667
+1,TPL,504,Syarat diet,e5-base,4,0.25
+1,PARA,504,Syarat diet,e5-base,9,0.1111111111111111
+1,TPL,540,Skrining,e5-base,12,0.08333333333333333
+1,PARA,540,Skrining,e5-base,8,0.125
+1,TPL,541,Status gizi,e5-base,135,0.007407407407407408
+1,PARA,541,Status gizi,e5-base,129,0.007751937984496124
+1,TPL,542,Biokimia,e5-base,15,0.06666666666666667
+1,PARA,542,Biokimia,e5-base,5,0.2
+1,TPL,543,PES,e5-base,6,0.16666666666666666
+1,PARA,543,PES,e5-base,3,0.3333333333333333
+1,TPL,544,Tujuan diet,e5-base,8,0.125
+1,PARA,544,Tujuan diet,e5-base,15,0.06666666666666667
+1,TPL,545,Prinsip diet,e5-base,95,0.010526315789473684
+1,PARA,545,Prinsip diet,e5-base,61,0.01639344262295082
+1,TPL,546,Syarat diet,e5-base,1,1.0
+1,PARA,546,Syarat diet,e5-base,2,0.5
+1,TPL,575,Skrining,e5-base,3,0.3333333333333333
+1,PARA,575,Skrining,e5-base,3,0.3333333333333333
+1,TPL,576,Status gizi,e5-base,13,0.07692307692307693
+1,PARA,576,Status gizi,e5-base,4,0.25
+1,TPL,577,Biokimia,e5-base,59,0.01694915254237288
+1,PARA,577,Biokimia,e5-base,32,0.03125
+1,TPL,578,PES,e5-base,48,0.020833333333333332
+1,PARA,578,PES,e5-base,15,0.06666666666666667
+1,TPL,579,Tujuan diet,e5-base,1,1.0
+1,PARA,579,Tujuan diet,e5-base,4,0.25
+1,TPL,580,Prinsip diet,e5-base,2,0.5
+1,PARA,580,Prinsip diet,e5-base,3,0.3333333333333333
+1,TPL,581,Syarat diet,e5-base,4,0.25
+1,PARA,581,Syarat diet,e5-base,6,0.16666666666666666
+1,TPL,596,Skrining,e5-base,11,0.09090909090909091
+1,PARA,596,Skrining,e5-base,8,0.125
+1,TPL,597,Status gizi,e5-base,1,1.0
+1,PARA,597,Status gizi,e5-base,3,0.3333333333333333
+1,TPL,598,Biokimia,e5-base,3,0.3333333333333333
+1,PARA,598,Biokimia,e5-base,25,0.04
+1,TPL,599,PES,e5-base,21,0.047619047619047616
+1,PARA,599,PES,e5-base,1,1.0
+1,TPL,600,Tujuan diet,e5-base,8,0.125
+1,PARA,600,Tujuan diet,e5-base,3,0.3333333333333333
+1,TPL,601,Prinsip diet,e5-base,2,0.5
+1,PARA,601,Prinsip diet,e5-base,4,0.25
+1,TPL,602,Syarat diet,e5-base,6,0.16666666666666666
+1,PARA,602,Syarat diet,e5-base,4,0.25
+1,TPL,603,Pedoman,e5-base,7,0.14285714285714285
+1,PARA,603,Pedoman,e5-base,14,0.07142857142857142
+1,TPL,618,Skrining,e5-base,28,0.03571428571428571
+1,PARA,618,Skrining,e5-base,35,0.02857142857142857
+1,TPL,619,Status gizi,e5-base,25,0.04
+1,PARA,619,Status gizi,e5-base,18,0.05555555555555555
+1,TPL,620,Biokimia,e5-base,3,0.3333333333333333
+1,PARA,620,Biokimia,e5-base,2,0.5
+1,TPL,621,PES,e5-base,12,0.08333333333333333
+1,PARA,621,PES,e5-base,4,0.25
+1,TPL,622,Tujuan diet,e5-base,2,0.5
+1,PARA,622,Tujuan diet,e5-base,1,1.0
+1,TPL,623,Prinsip diet,e5-base,4,0.25
+1,PARA,623,Prinsip diet,e5-base,4,0.25
+1,TPL,624,Syarat diet,e5-base,12,0.08333333333333333
+1,PARA,624,Syarat diet,e5-base,3,0.3333333333333333
+1,TPL,632,Skrining,e5-base,8,0.125
+1,PARA,632,Skrining,e5-base,8,0.125
+1,TPL,633,Status gizi,e5-base,18,0.05555555555555555
+1,PARA,633,Status gizi,e5-base,20,0.05
+1,TPL,634,Biokimia,e5-base,18,0.05555555555555555
+1,PARA,634,Biokimia,e5-base,21,0.047619047619047616
+1,TPL,635,PES,e5-base,10,0.1
+1,PARA,635,PES,e5-base,7,0.14285714285714285
+1,TPL,636,Tujuan diet,e5-base,34,0.029411764705882353
+1,PARA,636,Tujuan diet,e5-base,32,0.03125
+1,TPL,637,Prinsip diet,e5-base,72,0.013888888888888888
+1,PARA,637,Prinsip diet,e5-base,51,0.0196078431372549
+1,TPL,638,Syarat diet,e5-base,64,0.015625
+1,PARA,638,Syarat diet,e5-base,71,0.014084507042253521
+1,TPL,639,Pedoman,e5-base,47,0.02127659574468085
+1,PARA,639,Pedoman,e5-base,56,0.017857142857142856
+1,TPL,656,Skrining,e5-base,1,1.0
+1,PARA,656,Skrining,e5-base,4,0.25
+1,TPL,657,Status gizi,e5-base,19,0.05263157894736842
+1,PARA,657,Status gizi,e5-base,15,0.06666666666666667
+1,TPL,658,Biokimia,e5-base,54,0.018518518518518517
+1,PARA,658,Biokimia,e5-base,10,0.1
+1,TPL,659,PES,e5-base,62,0.016129032258064516
+1,PARA,659,PES,e5-base,72,0.013888888888888888
+1,TPL,660,Tujuan diet,e5-base,1,1.0
+1,PARA,660,Tujuan diet,e5-base,21,0.047619047619047616
+1,TPL,661,Prinsip diet,e5-base,73,0.0136986301369863
+1,PARA,661,Prinsip diet,e5-base,68,0.014705882352941176
+1,TPL,662,Syarat diet,e5-base,2,0.5
+1,PARA,662,Syarat diet,e5-base,2,0.5
+1,TPL,663,Pedoman,e5-base,56,0.017857142857142856
+1,PARA,663,Pedoman,e5-base,65,0.015384615384615385
+1,TPL,687,Skrining,e5-base,49,0.02040816326530612
+1,PARA,687,Skrining,e5-base,70,0.014285714285714285
+1,TPL,688,Status gizi,e5-base,60,0.016666666666666666
+1,PARA,688,Status gizi,e5-base,63,0.015873015873015872
+1,TPL,689,Biokimia,e5-base,23,0.043478260869565216
+1,PARA,689,Biokimia,e5-base,26,0.038461538461538464
+1,TPL,690,PES,e5-base,9,0.1111111111111111
+1,PARA,690,PES,e5-base,3,0.3333333333333333
+1,TPL,691,Tujuan diet,e5-base,7,0.14285714285714285
+1,PARA,691,Tujuan diet,e5-base,10,0.1
+1,TPL,692,Prinsip diet,e5-base,1,1.0
+1,PARA,692,Prinsip diet,e5-base,1,1.0
+1,TPL,693,Syarat diet,e5-base,1,1.0
+1,PARA,693,Syarat diet,e5-base,1,1.0
+1,TPL,694,Pedoman,e5-base,15,0.06666666666666667
+1,PARA,694,Pedoman,e5-base,12,0.08333333333333333
+1,TPL,709,Skrining,e5-base,1,1.0
+1,PARA,709,Skrining,e5-base,1,1.0
+1,TPL,710,Status gizi,e5-base,14,0.07142857142857142
+1,PARA,710,Status gizi,e5-base,9,0.1111111111111111
+1,TPL,711,Biokimia,e5-base,6,0.16666666666666666
+1,PARA,711,Biokimia,e5-base,13,0.07692307692307693
+1,TPL,712,PES,e5-base,12,0.08333333333333333
+1,PARA,712,PES,e5-base,7,0.14285714285714285
+1,TPL,713,Tujuan diet,e5-base,3,0.3333333333333333
+1,PARA,713,Tujuan diet,e5-base,4,0.25
+1,TPL,714,Prinsip diet,e5-base,8,0.125
+1,PARA,714,Prinsip diet,e5-base,23,0.043478260869565216
+1,TPL,715,Syarat diet,e5-base,1,1.0
+1,PARA,715,Syarat diet,e5-base,1,1.0
+1,TPL,793,Skrining,e5-base,2,0.5
+1,PARA,793,Skrining,e5-base,6,0.16666666666666666
+1,TPL,794,Status gizi,e5-base,67,0.014925373134328358
+1,PARA,794,Status gizi,e5-base,51,0.0196078431372549
+1,TPL,795,Biokimia,e5-base,27,0.037037037037037035
+1,PARA,795,Biokimia,e5-base,14,0.07142857142857142
+1,TPL,796,PES,e5-base,1,1.0
+1,PARA,796,PES,e5-base,2,0.5
+1,TPL,797,Tujuan diet,e5-base,3,0.3333333333333333
+1,PARA,797,Tujuan diet,e5-base,15,0.06666666666666667
+1,TPL,798,Prinsip diet,e5-base,2,0.5
+1,PARA,798,Prinsip diet,e5-base,2,0.5
+1,TPL,799,Syarat diet,e5-base,28,0.03571428571428571
+1,PARA,799,Syarat diet,e5-base,5,0.2
+1,TPL,814,Skrining,e5-base,2,0.5
+1,PARA,814,Skrining,e5-base,1,1.0
+1,TPL,815,Status gizi,e5-base,56,0.017857142857142856
+1,PARA,815,Status gizi,e5-base,21,0.047619047619047616
+1,TPL,816,Biokimia,e5-base,1,1.0
+1,PARA,816,Biokimia,e5-base,1,1.0
+1,TPL,817,PES,e5-base,12,0.08333333333333333
+1,PARA,817,PES,e5-base,17,0.058823529411764705
+1,TPL,818,Tujuan diet,e5-base,1,1.0
+1,PARA,818,Tujuan diet,e5-base,3,0.3333333333333333
+1,TPL,819,Prinsip diet,e5-base,17,0.058823529411764705
+1,PARA,819,Prinsip diet,e5-base,17,0.058823529411764705
+1,TPL,820,Syarat diet,e5-base,8,0.125
+1,PARA,820,Syarat diet,e5-base,24,0.041666666666666664
+1,TPL,834,Skrining,e5-base,5,0.2
+1,PARA,834,Skrining,e5-base,7,0.14285714285714285
+1,TPL,835,Status gizi,e5-base,2,0.5
+1,PARA,835,Status gizi,e5-base,14,0.07142857142857142
+1,TPL,836,Biokimia,e5-base,41,0.024390243902439025
+1,PARA,836,Biokimia,e5-base,26,0.038461538461538464
+1,TPL,837,PES,e5-base,17,0.058823529411764705
+1,PARA,837,PES,e5-base,6,0.16666666666666666
+1,TPL,838,Tujuan diet,e5-base,1,1.0
+1,PARA,838,Tujuan diet,e5-base,1,1.0
+1,TPL,839,Prinsip diet,e5-base,11,0.09090909090909091
+1,PARA,839,Prinsip diet,e5-base,3,0.3333333333333333
+1,TPL,840,Syarat diet,e5-base,12,0.08333333333333333
+1,PARA,840,Syarat diet,e5-base,14,0.07142857142857142
+1,TPL,848,Skrining,e5-base,2,0.5
+1,PARA,848,Skrining,e5-base,2,0.5
+1,TPL,849,Status gizi,e5-base,2,0.5
+1,PARA,849,Status gizi,e5-base,1,1.0
+1,TPL,850,Biokimia,e5-base,29,0.034482758620689655
+1,PARA,850,Biokimia,e5-base,55,0.01818181818181818
+1,TPL,851,PES,e5-base,53,0.018867924528301886
+1,PARA,851,PES,e5-base,18,0.05555555555555555
+1,TPL,852,Tujuan diet,e5-base,1,1.0
+1,PARA,852,Tujuan diet,e5-base,6,0.16666666666666666
+1,TPL,853,Prinsip diet,e5-base,90,0.011111111111111112
+1,PARA,853,Prinsip diet,e5-base,79,0.012658227848101266
+1,TPL,854,Syarat diet,e5-base,3,0.3333333333333333
+1,PARA,854,Syarat diet,e5-base,3,0.3333333333333333
+2,TPL,7,Skrining,e5-base,1,1.0
+2,PARA,7,Skrining,e5-base,1,1.0
+2,TPL,8,Status gizi,e5-base,1,1.0
+2,PARA,8,Status gizi,e5-base,1,1.0
+2,TPL,9,Biokimia,e5-base,8,0.125
+2,PARA,9,Biokimia,e5-base,13,0.07692307692307693
+2,TPL,10,PES,e5-base,3,0.3333333333333333
+2,PARA,10,PES,e5-base,6,0.16666666666666666
+2,TPL,11,Tujuan diet,e5-base,10,0.1
+2,PARA,11,Tujuan diet,e5-base,3,0.3333333333333333
+2,TPL,12,Prinsip diet,e5-base,6,0.16666666666666666
+2,PARA,12,Prinsip diet,e5-base,1,1.0
+2,TPL,13,Syarat diet,e5-base,14,0.07142857142857142
+2,PARA,13,Syarat diet,e5-base,2,0.5
+2,TPL,28,Skrining,e5-base,2,0.5
+2,PARA,28,Skrining,e5-base,5,0.2
+2,TPL,29,Status gizi,e5-base,12,0.08333333333333333
+2,PARA,29,Status gizi,e5-base,13,0.07692307692307693
+2,TPL,30,Biokimia,e5-base,34,0.029411764705882353
+2,PARA,30,Biokimia,e5-base,30,0.03333333333333333
+2,TPL,31,PES,e5-base,1,1.0
+2,PARA,31,PES,e5-base,8,0.125
+2,TPL,32,Tujuan diet,e5-base,27,0.037037037037037035
+2,PARA,32,Tujuan diet,e5-base,14,0.07142857142857142
+2,TPL,33,Prinsip diet,e5-base,28,0.03571428571428571
+2,PARA,33,Prinsip diet,e5-base,29,0.034482758620689655
+2,TPL,34,Syarat diet,e5-base,29,0.034482758620689655
+2,PARA,34,Syarat diet,e5-base,39,0.02564102564102564
+2,TPL,42,Skrining,e5-base,5,0.2
+2,PARA,42,Skrining,e5-base,5,0.2
+2,TPL,43,Status gizi,e5-base,48,0.020833333333333332
+2,PARA,43,Status gizi,e5-base,43,0.023255813953488372
+2,TPL,44,Biokimia,e5-base,5,0.2
+2,PARA,44,Biokimia,e5-base,5,0.2
+2,TPL,45,PES,e5-base,1,1.0
+2,PARA,45,PES,e5-base,1,1.0
+2,TPL,46,Tujuan diet,e5-base,8,0.125
+2,PARA,46,Tujuan diet,e5-base,2,0.5
+2,TPL,47,Prinsip diet,e5-base,23,0.043478260869565216
+2,PARA,47,Prinsip diet,e5-base,7,0.14285714285714285
+2,TPL,48,Syarat diet,e5-base,48,0.020833333333333332
+2,PARA,48,Syarat diet,e5-base,61,0.01639344262295082
+2,TPL,104,Skrining,e5-base,5,0.2
+2,PARA,104,Skrining,e5-base,10,0.1
+2,TPL,105,Status gizi,e5-base,123,0.008130081300813009
+2,PARA,105,Status gizi,e5-base,124,0.008064516129032258
+2,TPL,106,Biokimia,e5-base,1,1.0
+2,PARA,106,Biokimia,e5-base,1,1.0
+2,TPL,107,PES,e5-base,1,1.0
+2,PARA,107,PES,e5-base,1,1.0
+2,TPL,108,Tujuan diet,e5-base,16,0.0625
+2,PARA,108,Tujuan diet,e5-base,10,0.1
+2,TPL,109,Prinsip diet,e5-base,1,1.0
+2,PARA,109,Prinsip diet,e5-base,5,0.2
+2,TPL,110,Syarat diet,e5-base,2,0.5
+2,PARA,110,Syarat diet,e5-base,44,0.022727272727272728
+2,TPL,118,Skrining,e5-base,8,0.125
+2,PARA,118,Skrining,e5-base,9,0.1111111111111111
+2,TPL,119,Status gizi,e5-base,91,0.01098901098901099
+2,PARA,119,Status gizi,e5-base,89,0.011235955056179775
+2,TPL,120,Biokimia,e5-base,41,0.024390243902439025
+2,PARA,120,Biokimia,e5-base,30,0.03333333333333333
+2,TPL,121,PES,e5-base,1,1.0
+2,PARA,121,PES,e5-base,1,1.0
+2,TPL,122,Tujuan diet,e5-base,1,1.0
+2,PARA,122,Tujuan diet,e5-base,1,1.0
+2,TPL,123,Prinsip diet,e5-base,3,0.3333333333333333
+2,PARA,123,Prinsip diet,e5-base,1,1.0
+2,TPL,124,Syarat diet,e5-base,9,0.1111111111111111
+2,PARA,124,Syarat diet,e5-base,10,0.1
+2,TPL,162,Skrining,e5-base,99,0.010101010101010102
+2,PARA,162,Skrining,e5-base,110,0.00909090909090909
+2,TPL,163,Status gizi,e5-base,11,0.09090909090909091
+2,PARA,163,Status gizi,e5-base,17,0.058823529411764705
+2,TPL,164,Biokimia,e5-base,11,0.09090909090909091
+2,PARA,164,Biokimia,e5-base,12,0.08333333333333333
+2,TPL,165,PES,e5-base,4,0.25
+2,PARA,165,PES,e5-base,2,0.5
+2,TPL,166,Tujuan diet,e5-base,1,1.0
+2,PARA,166,Tujuan diet,e5-base,1,1.0
+2,TPL,167,Prinsip diet,e5-base,1,1.0
+2,PARA,167,Prinsip diet,e5-base,6,0.16666666666666666
+2,TPL,168,Syarat diet,e5-base,2,0.5
+2,PARA,168,Syarat diet,e5-base,4,0.25
+2,TPL,184,Skrining,e5-base,2,0.5
+2,PARA,184,Skrining,e5-base,2,0.5
+2,TPL,185,Status gizi,e5-base,11,0.09090909090909091
+2,PARA,185,Status gizi,e5-base,2,0.5
+2,TPL,186,Biokimia,e5-base,22,0.045454545454545456
+2,PARA,186,Biokimia,e5-base,15,0.06666666666666667
+2,TPL,187,PES,e5-base,12,0.08333333333333333
+2,PARA,187,PES,e5-base,10,0.1
+2,TPL,188,Tujuan diet,e5-base,1,1.0
+2,PARA,188,Tujuan diet,e5-base,5,0.2
+2,TPL,189,Prinsip diet,e5-base,71,0.014084507042253521
+2,PARA,189,Prinsip diet,e5-base,29,0.034482758620689655
+2,TPL,190,Syarat diet,e5-base,1,1.0
+2,PARA,190,Syarat diet,e5-base,1,1.0
+2,TPL,213,Skrining,e5-base,3,0.3333333333333333
+2,PARA,213,Skrining,e5-base,3,0.3333333333333333
+2,TPL,214,Status gizi,e5-base,5,0.2
+2,PARA,214,Status gizi,e5-base,5,0.2
+2,TPL,215,Biokimia,e5-base,15,0.06666666666666667
+2,PARA,215,Biokimia,e5-base,33,0.030303030303030304
+2,TPL,216,PES,e5-base,4,0.25
+2,PARA,216,PES,e5-base,12,0.08333333333333333
+2,TPL,217,Tujuan diet,e5-base,4,0.25
+2,PARA,217,Tujuan diet,e5-base,3,0.3333333333333333
+2,TPL,218,Prinsip diet,e5-base,1,1.0
+2,PARA,218,Prinsip diet,e5-base,1,1.0
+2,TPL,219,Syarat diet,e5-base,2,0.5
+2,PARA,219,Syarat diet,e5-base,2,0.5
+2,TPL,236,Skrining,e5-base,3,0.3333333333333333
+2,PARA,236,Skrining,e5-base,3,0.3333333333333333
+2,TPL,237,Status gizi,e5-base,7,0.14285714285714285
+2,PARA,237,Status gizi,e5-base,1,1.0
+2,TPL,238,Biokimia,e5-base,8,0.125
+2,PARA,238,Biokimia,e5-base,4,0.25
+2,TPL,239,PES,e5-base,1,1.0
+2,PARA,239,PES,e5-base,13,0.07692307692307693
+2,TPL,240,Tujuan diet,e5-base,4,0.25
+2,PARA,240,Tujuan diet,e5-base,2,0.5
+2,TPL,241,Prinsip diet,e5-base,5,0.2
+2,PARA,241,Prinsip diet,e5-base,1,1.0
+2,TPL,242,Syarat diet,e5-base,13,0.07692307692307693
+2,PARA,242,Syarat diet,e5-base,19,0.05263157894736842
+2,TPL,272,Skrining,e5-base,2,0.5
+2,PARA,272,Skrining,e5-base,3,0.3333333333333333
+2,TPL,273,Status gizi,e5-base,20,0.05
+2,PARA,273,Status gizi,e5-base,38,0.02631578947368421
+2,TPL,274,Biokimia,e5-base,6,0.16666666666666666
+2,PARA,274,Biokimia,e5-base,3,0.3333333333333333
+2,TPL,275,PES,e5-base,7,0.14285714285714285
+2,PARA,275,PES,e5-base,4,0.25
+2,TPL,276,Tujuan diet,e5-base,47,0.02127659574468085
+2,PARA,276,Tujuan diet,e5-base,58,0.017241379310344827
+2,TPL,277,Prinsip diet,e5-base,13,0.07692307692307693
+2,PARA,277,Prinsip diet,e5-base,13,0.07692307692307693
+2,TPL,278,Syarat diet,e5-base,23,0.043478260869565216
+2,PARA,278,Syarat diet,e5-base,92,0.010869565217391304
+2,TPL,279,Skrining,e5-base,1,1.0
+2,PARA,279,Skrining,e5-base,1,1.0
+2,TPL,280,Status gizi,e5-base,22,0.045454545454545456
+2,PARA,280,Status gizi,e5-base,7,0.14285714285714285
+2,TPL,281,Biokimia,e5-base,60,0.016666666666666666
+2,PARA,281,Biokimia,e5-base,63,0.015873015873015872
+2,TPL,282,PES,e5-base,1,1.0
+2,PARA,282,PES,e5-base,10,0.1
+2,TPL,283,Tujuan diet,e5-base,6,0.16666666666666666
+2,PARA,283,Tujuan diet,e5-base,29,0.034482758620689655
+2,TPL,284,Prinsip diet,e5-base,8,0.125
+2,PARA,284,Prinsip diet,e5-base,5,0.2
+2,TPL,285,Syarat diet,e5-base,4,0.25
+2,PARA,285,Syarat diet,e5-base,22,0.045454545454545456
+2,TPL,388,Skrining,e5-base,2,0.5
+2,PARA,388,Skrining,e5-base,3,0.3333333333333333
+2,TPL,389,Status gizi,e5-base,50,0.02
+2,PARA,389,Status gizi,e5-base,53,0.018867924528301886
+2,TPL,390,Biokimia,e5-base,21,0.047619047619047616
+2,PARA,390,Biokimia,e5-base,17,0.058823529411764705
+2,TPL,391,PES,e5-base,41,0.024390243902439025
+2,PARA,391,PES,e5-base,14,0.07142857142857142
+2,TPL,392,Tujuan diet,e5-base,1,1.0
+2,PARA,392,Tujuan diet,e5-base,3,0.3333333333333333
+2,TPL,393,Prinsip diet,e5-base,2,0.5
+2,PARA,393,Prinsip diet,e5-base,1,1.0
+2,TPL,394,Syarat diet,e5-base,12,0.08333333333333333
+2,PARA,394,Syarat diet,e5-base,11,0.09090909090909091
+2,TPL,423,Skrining,e5-base,6,0.16666666666666666
+2,PARA,423,Skrining,e5-base,3,0.3333333333333333
+2,TPL,424,Status gizi,e5-base,6,0.16666666666666666
+2,PARA,424,Status gizi,e5-base,9,0.1111111111111111
+2,TPL,425,Biokimia,e5-base,12,0.08333333333333333
+2,PARA,425,Biokimia,e5-base,2,0.5
+2,TPL,426,PES,e5-base,3,0.3333333333333333
+2,PARA,426,PES,e5-base,5,0.2
+2,TPL,427,Tujuan diet,e5-base,1,1.0
+2,PARA,427,Tujuan diet,e5-base,3,0.3333333333333333
+2,TPL,428,Prinsip diet,e5-base,53,0.018867924528301886
+2,PARA,428,Prinsip diet,e5-base,31,0.03225806451612903
+2,TPL,429,Syarat diet,e5-base,1,1.0
+2,PARA,429,Syarat diet,e5-base,1,1.0
+2,TPL,430,Pedoman,e5-base,5,0.2
+2,PARA,430,Pedoman,e5-base,6,0.16666666666666666
+2,TPL,498,Skrining,e5-base,13,0.07692307692307693
+2,PARA,498,Skrining,e5-base,3,0.3333333333333333
+2,TPL,499,Status gizi,e5-base,61,0.01639344262295082
+2,PARA,499,Status gizi,e5-base,10,0.1
+2,TPL,500,Biokimia,e5-base,6,0.16666666666666666
+2,PARA,500,Biokimia,e5-base,3,0.3333333333333333
+2,TPL,501,PES,e5-base,6,0.16666666666666666
+2,PARA,501,PES,e5-base,3,0.3333333333333333
+2,TPL,502,Tujuan diet,e5-base,9,0.1111111111111111
+2,PARA,502,Tujuan diet,e5-base,3,0.3333333333333333
+2,TPL,503,Prinsip diet,e5-base,9,0.1111111111111111
+2,PARA,503,Prinsip diet,e5-base,7,0.14285714285714285
+2,TPL,504,Syarat diet,e5-base,4,0.25
+2,PARA,504,Syarat diet,e5-base,28,0.03571428571428571
+2,TPL,512,Skrining,e5-base,1,1.0
+2,PARA,512,Skrining,e5-base,4,0.25
+2,TPL,513,Status gizi,e5-base,16,0.0625
+2,PARA,513,Status gizi,e5-base,2,0.5
+2,TPL,514,Biokimia,e5-base,50,0.02
+2,PARA,514,Biokimia,e5-base,53,0.018867924528301886
+2,TPL,515,PES,e5-base,7,0.14285714285714285
+2,PARA,515,PES,e5-base,2,0.5
+2,TPL,516,Tujuan diet,e5-base,1,1.0
+2,PARA,516,Tujuan diet,e5-base,1,1.0
+2,TPL,517,Prinsip diet,e5-base,1,1.0
+2,PARA,517,Prinsip diet,e5-base,1,1.0
+2,TPL,518,Syarat diet,e5-base,6,0.16666666666666666
+2,PARA,518,Syarat diet,e5-base,23,0.043478260869565216
+2,TPL,519,Skrining,e5-base,1,1.0
+2,PARA,519,Skrining,e5-base,2,0.5
+2,TPL,520,Status gizi,e5-base,39,0.02564102564102564
+2,PARA,520,Status gizi,e5-base,3,0.3333333333333333
+2,TPL,521,Biokimia,e5-base,20,0.05
+2,PARA,521,Biokimia,e5-base,12,0.08333333333333333
+2,TPL,522,PES,e5-base,1,1.0
+2,PARA,522,PES,e5-base,2,0.5
+2,TPL,523,Tujuan diet,e5-base,1,1.0
+2,PARA,523,Tujuan diet,e5-base,1,1.0
+2,TPL,524,Prinsip diet,e5-base,26,0.038461538461538464
+2,PARA,524,Prinsip diet,e5-base,34,0.029411764705882353
+2,TPL,525,Syarat diet,e5-base,3,0.3333333333333333
+2,PARA,525,Syarat diet,e5-base,9,0.1111111111111111
+2,TPL,540,Skrining,e5-base,12,0.08333333333333333
+2,PARA,540,Skrining,e5-base,10,0.1
+2,TPL,541,Status gizi,e5-base,135,0.007407407407407408
+2,PARA,541,Status gizi,e5-base,136,0.007352941176470588
+2,TPL,542,Biokimia,e5-base,15,0.06666666666666667
+2,PARA,542,Biokimia,e5-base,8,0.125
+2,TPL,543,PES,e5-base,6,0.16666666666666666
+2,PARA,543,PES,e5-base,27,0.037037037037037035
+2,TPL,544,Tujuan diet,e5-base,8,0.125
+2,PARA,544,Tujuan diet,e5-base,11,0.09090909090909091
+2,TPL,545,Prinsip diet,e5-base,95,0.010526315789473684
+2,PARA,545,Prinsip diet,e5-base,61,0.01639344262295082
+2,TPL,546,Syarat diet,e5-base,1,1.0
+2,PARA,546,Syarat diet,e5-base,1,1.0
+2,TPL,640,Skrining,e5-base,47,0.02127659574468085
+2,PARA,640,Skrining,e5-base,15,0.06666666666666667
+2,TPL,641,Status gizi,e5-base,16,0.0625
+2,PARA,641,Status gizi,e5-base,21,0.047619047619047616
+2,TPL,642,Biokimia,e5-base,19,0.05263157894736842
+2,PARA,642,Biokimia,e5-base,22,0.045454545454545456
+2,TPL,643,PES,e5-base,1,1.0
+2,PARA,643,PES,e5-base,1,1.0
+2,TPL,644,Tujuan diet,e5-base,1,1.0
+2,PARA,644,Tujuan diet,e5-base,2,0.5
+2,TPL,645,Prinsip diet,e5-base,1,1.0
+2,PARA,645,Prinsip diet,e5-base,1,1.0
+2,TPL,646,Syarat diet,e5-base,2,0.5
+2,PARA,646,Syarat diet,e5-base,1,1.0
+2,TPL,647,Pedoman,e5-base,9,0.1111111111111111
+2,PARA,647,Pedoman,e5-base,4,0.25
+2,TPL,656,Skrining,e5-base,1,1.0
+2,PARA,656,Skrining,e5-base,1,1.0
+2,TPL,657,Status gizi,e5-base,19,0.05263157894736842
+2,PARA,657,Status gizi,e5-base,19,0.05263157894736842
+2,TPL,658,Biokimia,e5-base,54,0.018518518518518517
+2,PARA,658,Biokimia,e5-base,29,0.034482758620689655
+2,TPL,659,PES,e5-base,62,0.016129032258064516
+2,PARA,659,PES,e5-base,27,0.037037037037037035
+2,TPL,660,Tujuan diet,e5-base,1,1.0
+2,PARA,660,Tujuan diet,e5-base,1,1.0
+2,TPL,661,Prinsip diet,e5-base,73,0.0136986301369863
+2,PARA,661,Prinsip diet,e5-base,71,0.014084507042253521
+2,TPL,662,Syarat diet,e5-base,2,0.5
+2,PARA,662,Syarat diet,e5-base,9,0.1111111111111111
+2,TPL,663,Pedoman,e5-base,56,0.017857142857142856
+2,PARA,663,Pedoman,e5-base,36,0.027777777777777776
+2,TPL,695,Skrining,e5-base,4,0.25
+2,PARA,695,Skrining,e5-base,4,0.25
+2,TPL,696,Status gizi,e5-base,3,0.3333333333333333
+2,PARA,696,Status gizi,e5-base,3,0.3333333333333333
+2,TPL,697,Biokimia,e5-base,33,0.030303030303030304
+2,PARA,697,Biokimia,e5-base,8,0.125
+2,TPL,698,PES,e5-base,1,1.0
+2,PARA,698,PES,e5-base,4,0.25
+2,TPL,699,Tujuan diet,e5-base,1,1.0
+2,PARA,699,Tujuan diet,e5-base,1,1.0
+2,TPL,700,Prinsip diet,e5-base,1,1.0
+2,PARA,700,Prinsip diet,e5-base,1,1.0
+2,TPL,701,Syarat diet,e5-base,1,1.0
+2,PARA,701,Syarat diet,e5-base,1,1.0
+2,TPL,736,Skrining,e5-base,4,0.25
+2,PARA,736,Skrining,e5-base,4,0.25
+2,TPL,737,Status gizi,e5-base,5,0.2
+2,PARA,737,Status gizi,e5-base,9,0.1111111111111111
+2,TPL,738,Biokimia,e5-base,6,0.16666666666666666
+2,PARA,738,Biokimia,e5-base,9,0.1111111111111111
+2,TPL,739,PES,e5-base,5,0.2
+2,PARA,739,PES,e5-base,5,0.2
+2,TPL,740,Tujuan diet,e5-base,2,0.5
+2,PARA,740,Tujuan diet,e5-base,3,0.3333333333333333
+2,TPL,741,Prinsip diet,e5-base,69,0.014492753623188406
+2,PARA,741,Prinsip diet,e5-base,36,0.027777777777777776
+2,TPL,742,Syarat diet,e5-base,10,0.1
+2,PARA,742,Syarat diet,e5-base,14,0.07142857142857142
+2,TPL,757,Skrining,e5-base,3,0.3333333333333333
+2,PARA,757,Skrining,e5-base,11,0.09090909090909091
+2,TPL,758,Status gizi,e5-base,44,0.022727272727272728
+2,PARA,758,Status gizi,e5-base,43,0.023255813953488372
+2,TPL,759,Biokimia,e5-base,59,0.01694915254237288
+2,PARA,759,Biokimia,e5-base,12,0.08333333333333333
+2,TPL,760,PES,e5-base,8,0.125
+2,PARA,760,PES,e5-base,6,0.16666666666666666
+2,TPL,761,Tujuan diet,e5-base,1,1.0
+2,PARA,761,Tujuan diet,e5-base,1,1.0
+2,TPL,762,Prinsip diet,e5-base,6,0.16666666666666666
+2,PARA,762,Prinsip diet,e5-base,6,0.16666666666666666
+2,TPL,763,Syarat diet,e5-base,53,0.018867924528301886
+2,PARA,763,Syarat diet,e5-base,46,0.021739130434782608
+2,TPL,821,Skrining,e5-base,4,0.25
+2,PARA,821,Skrining,e5-base,3,0.3333333333333333
+2,TPL,822,Status gizi,e5-base,9,0.1111111111111111
+2,PARA,822,Status gizi,e5-base,20,0.05
+2,TPL,823,Biokimia,e5-base,57,0.017543859649122806
+2,PARA,823,Biokimia,e5-base,40,0.025
+2,TPL,824,PES,e5-base,3,0.3333333333333333
+2,PARA,824,PES,e5-base,18,0.05555555555555555
+2,TPL,825,Tujuan diet,e5-base,4,0.25
+2,PARA,825,Tujuan diet,e5-base,5,0.2
+2,TPL,826,Prinsip diet,e5-base,38,0.02631578947368421
+2,PARA,826,Prinsip diet,e5-base,48,0.020833333333333332
+2,TPL,827,Syarat diet,e5-base,42,0.023809523809523808
+2,PARA,827,Syarat diet,e5-base,39,0.02564102564102564
+2,TPL,848,Skrining,e5-base,2,0.5
+2,PARA,848,Skrining,e5-base,2,0.5
+2,TPL,849,Status gizi,e5-base,2,0.5
+2,PARA,849,Status gizi,e5-base,2,0.5
+2,TPL,850,Biokimia,e5-base,29,0.034482758620689655
+2,PARA,850,Biokimia,e5-base,55,0.01818181818181818
+2,TPL,851,PES,e5-base,53,0.018867924528301886
+2,PARA,851,PES,e5-base,44,0.022727272727272728
+2,TPL,852,Tujuan diet,e5-base,1,1.0
+2,PARA,852,Tujuan diet,e5-base,1,1.0
+2,TPL,853,Prinsip diet,e5-base,90,0.011111111111111112
+2,PARA,853,Prinsip diet,e5-base,105,0.009523809523809525
+2,TPL,854,Syarat diet,e5-base,3,0.3333333333333333
+2,PARA,854,Syarat diet,e5-base,11,0.09090909090909091
+3,TPL,14,Skrining,e5-base,4,0.25
+3,PARA,14,Skrining,e5-base,5,0.2
+3,TPL,15,Status gizi,e5-base,33,0.030303030303030304
+3,PARA,15,Status gizi,e5-base,46,0.021739130434782608
+3,TPL,16,Biokimia,e5-base,30,0.03333333333333333
+3,PARA,16,Biokimia,e5-base,25,0.04
+3,TPL,17,PES,e5-base,18,0.05555555555555555
+3,PARA,17,PES,e5-base,18,0.05555555555555555
+3,TPL,18,Tujuan diet,e5-base,4,0.25
+3,PARA,18,Tujuan diet,e5-base,4,0.25
+3,TPL,19,Prinsip diet,e5-base,110,0.00909090909090909
+3,PARA,19,Prinsip diet,e5-base,112,0.008928571428571428
+3,TPL,20,Syarat diet,e5-base,7,0.14285714285714285
+3,PARA,20,Syarat diet,e5-base,1,1.0
+3,TPL,28,Skrining,e5-base,2,0.5
+3,PARA,28,Skrining,e5-base,3,0.3333333333333333
+3,TPL,29,Status gizi,e5-base,12,0.08333333333333333
+3,PARA,29,Status gizi,e5-base,11,0.09090909090909091
+3,TPL,30,Biokimia,e5-base,34,0.029411764705882353
+3,PARA,30,Biokimia,e5-base,30,0.03333333333333333
+3,TPL,31,PES,e5-base,1,1.0
+3,PARA,31,PES,e5-base,6,0.16666666666666666
+3,TPL,32,Tujuan diet,e5-base,27,0.037037037037037035
+3,PARA,32,Tujuan diet,e5-base,23,0.043478260869565216
+3,TPL,33,Prinsip diet,e5-base,28,0.03571428571428571
+3,PARA,33,Prinsip diet,e5-base,29,0.034482758620689655
+3,TPL,34,Syarat diet,e5-base,29,0.034482758620689655
+3,PARA,34,Syarat diet,e5-base,39,0.02564102564102564
+3,TPL,35,Skrining,e5-base,6,0.16666666666666666
+3,PARA,35,Skrining,e5-base,7,0.14285714285714285
+3,TPL,36,Status gizi,e5-base,31,0.03225806451612903
+3,PARA,36,Status gizi,e5-base,3,0.3333333333333333
+3,TPL,37,Biokimia,e5-base,49,0.02040816326530612
+3,PARA,37,Biokimia,e5-base,13,0.07692307692307693
+3,TPL,38,PES,e5-base,2,0.5
+3,PARA,38,PES,e5-base,3,0.3333333333333333
+3,TPL,39,Tujuan diet,e5-base,3,0.3333333333333333
+3,PARA,39,Tujuan diet,e5-base,2,0.5
+3,TPL,40,Prinsip diet,e5-base,3,0.3333333333333333
+3,PARA,40,Prinsip diet,e5-base,6,0.16666666666666666
+3,TPL,41,Syarat diet,e5-base,79,0.012658227848101266
+3,PARA,41,Syarat diet,e5-base,78,0.01282051282051282
+3,TPL,70,Skrining,e5-base,18,0.05555555555555555
+3,PARA,70,Skrining,e5-base,12,0.08333333333333333
+3,TPL,71,Status gizi,e5-base,16,0.0625
+3,PARA,71,Status gizi,e5-base,3,0.3333333333333333
+3,TPL,72,Biokimia,e5-base,40,0.025
+3,PARA,72,Biokimia,e5-base,25,0.04
+3,TPL,73,PES,e5-base,9,0.1111111111111111
+3,PARA,73,PES,e5-base,6,0.16666666666666666
+3,TPL,74,Tujuan diet,e5-base,2,0.5
+3,PARA,74,Tujuan diet,e5-base,8,0.125
+3,TPL,75,Prinsip diet,e5-base,15,0.06666666666666667
+3,PARA,75,Prinsip diet,e5-base,29,0.034482758620689655
+3,TPL,76,Syarat diet,e5-base,2,0.5
+3,PARA,76,Syarat diet,e5-base,2,0.5
+3,TPL,125,Skrining,e5-base,7,0.14285714285714285
+3,PARA,125,Skrining,e5-base,12,0.08333333333333333
+3,TPL,126,Status gizi,e5-base,8,0.125
+3,PARA,126,Status gizi,e5-base,5,0.2
+3,TPL,127,Biokimia,e5-base,9,0.1111111111111111
+3,PARA,127,Biokimia,e5-base,2,0.5
+3,TPL,128,PES,e5-base,5,0.2
+3,PARA,128,PES,e5-base,19,0.05263157894736842
+3,TPL,129,Tujuan diet,e5-base,1,1.0
+3,PARA,129,Tujuan diet,e5-base,2,0.5
+3,TPL,130,Prinsip diet,e5-base,3,0.3333333333333333
+3,PARA,130,Prinsip diet,e5-base,7,0.14285714285714285
+3,TPL,131,Syarat diet,e5-base,3,0.3333333333333333
+3,PARA,131,Syarat diet,e5-base,16,0.0625
+3,TPL,162,Skrining,e5-base,99,0.010101010101010102
+3,PARA,162,Skrining,e5-base,98,0.01020408163265306
+3,TPL,163,Status gizi,e5-base,11,0.09090909090909091
+3,PARA,163,Status gizi,e5-base,23,0.043478260869565216
+3,TPL,164,Biokimia,e5-base,11,0.09090909090909091
+3,PARA,164,Biokimia,e5-base,6,0.16666666666666666
+3,TPL,165,PES,e5-base,4,0.25
+3,PARA,165,PES,e5-base,2,0.5
+3,TPL,166,Tujuan diet,e5-base,1,1.0
+3,PARA,166,Tujuan diet,e5-base,1,1.0
+3,TPL,167,Prinsip diet,e5-base,1,1.0
+3,PARA,167,Prinsip diet,e5-base,20,0.05
+3,TPL,168,Syarat diet,e5-base,2,0.5
+3,PARA,168,Syarat diet,e5-base,5,0.2
+3,TPL,206,Skrining,e5-base,7,0.14285714285714285
+3,PARA,206,Skrining,e5-base,7,0.14285714285714285
+3,TPL,207,Status gizi,e5-base,13,0.07692307692307693
+3,PARA,207,Status gizi,e5-base,25,0.04
+3,TPL,208,Biokimia,e5-base,1,1.0
+3,PARA,208,Biokimia,e5-base,5,0.2
+3,TPL,209,PES,e5-base,1,1.0
+3,PARA,209,PES,e5-base,1,1.0
+3,TPL,210,Tujuan diet,e5-base,6,0.16666666666666666
+3,PARA,210,Tujuan diet,e5-base,6,0.16666666666666666
+3,TPL,211,Prinsip diet,e5-base,16,0.0625
+3,PARA,211,Prinsip diet,e5-base,34,0.029411764705882353
+3,TPL,212,Syarat diet,e5-base,4,0.25
+3,PARA,212,Syarat diet,e5-base,3,0.3333333333333333
+3,TPL,236,Skrining,e5-base,3,0.3333333333333333
+3,PARA,236,Skrining,e5-base,2,0.5
+3,TPL,237,Status gizi,e5-base,7,0.14285714285714285
+3,PARA,237,Status gizi,e5-base,2,0.5
+3,TPL,238,Biokimia,e5-base,8,0.125
+3,PARA,238,Biokimia,e5-base,8,0.125
+3,TPL,239,PES,e5-base,1,1.0
+3,PARA,239,PES,e5-base,10,0.1
+3,TPL,240,Tujuan diet,e5-base,4,0.25
+3,PARA,240,Tujuan diet,e5-base,2,0.5
+3,TPL,241,Prinsip diet,e5-base,5,0.2
+3,PARA,241,Prinsip diet,e5-base,3,0.3333333333333333
+3,TPL,242,Syarat diet,e5-base,13,0.07692307692307693
+3,PARA,242,Syarat diet,e5-base,21,0.047619047619047616
+3,TPL,279,Skrining,e5-base,1,1.0
+3,PARA,279,Skrining,e5-base,1,1.0
+3,TPL,280,Status gizi,e5-base,22,0.045454545454545456
+3,PARA,280,Status gizi,e5-base,15,0.06666666666666667
+3,TPL,281,Biokimia,e5-base,60,0.016666666666666666
+3,PARA,281,Biokimia,e5-base,45,0.022222222222222223
+3,TPL,282,PES,e5-base,1,1.0
+3,PARA,282,PES,e5-base,20,0.05
+3,TPL,283,Tujuan diet,e5-base,6,0.16666666666666666
+3,PARA,283,Tujuan diet,e5-base,31,0.03225806451612903
+3,TPL,284,Prinsip diet,e5-base,8,0.125
+3,PARA,284,Prinsip diet,e5-base,5,0.2
+3,TPL,285,Syarat diet,e5-base,4,0.25
+3,PARA,285,Syarat diet,e5-base,5,0.2
+3,TPL,286,Skrining,e5-base,7,0.14285714285714285
+3,PARA,286,Skrining,e5-base,3,0.3333333333333333
+3,TPL,287,Status gizi,e5-base,2,0.5
+3,PARA,287,Status gizi,e5-base,4,0.25
+3,TPL,288,Biokimia,e5-base,16,0.0625
+3,PARA,288,Biokimia,e5-base,36,0.027777777777777776
+3,TPL,289,PES,e5-base,27,0.037037037037037035
+3,PARA,289,PES,e5-base,17,0.058823529411764705
+3,TPL,290,Tujuan diet,e5-base,9,0.1111111111111111
+3,PARA,290,Tujuan diet,e5-base,10,0.1
+3,TPL,291,Prinsip diet,e5-base,18,0.05555555555555555
+3,PARA,291,Prinsip diet,e5-base,24,0.041666666666666664
+3,TPL,292,Syarat diet,e5-base,35,0.02857142857142857
+3,PARA,292,Syarat diet,e5-base,41,0.024390243902439025
+3,TPL,438,Skrining,e5-base,3,0.3333333333333333
+3,PARA,438,Skrining,e5-base,4,0.25
+3,TPL,439,Status gizi,e5-base,9,0.1111111111111111
+3,PARA,439,Status gizi,e5-base,23,0.043478260869565216
+3,TPL,440,Biokimia,e5-base,28,0.03571428571428571
+3,PARA,440,Biokimia,e5-base,54,0.018518518518518517
+3,TPL,441,PES,e5-base,17,0.058823529411764705
+3,PARA,441,PES,e5-base,23,0.043478260869565216
+3,TPL,442,Tujuan diet,e5-base,4,0.25
+3,PARA,442,Tujuan diet,e5-base,10,0.1
+3,TPL,443,Prinsip diet,e5-base,9,0.1111111111111111
+3,PARA,443,Prinsip diet,e5-base,3,0.3333333333333333
+3,TPL,444,Syarat diet,e5-base,3,0.3333333333333333
+3,PARA,444,Syarat diet,e5-base,12,0.08333333333333333
+3,TPL,519,Skrining,e5-base,1,1.0
+3,PARA,519,Skrining,e5-base,2,0.5
+3,TPL,520,Status gizi,e5-base,39,0.02564102564102564
+3,PARA,520,Status gizi,e5-base,3,0.3333333333333333
+3,TPL,521,Biokimia,e5-base,20,0.05
+3,PARA,521,Biokimia,e5-base,15,0.06666666666666667
+3,TPL,522,PES,e5-base,1,1.0
+3,PARA,522,PES,e5-base,1,1.0
+3,TPL,523,Tujuan diet,e5-base,1,1.0
+3,PARA,523,Tujuan diet,e5-base,2,0.5
+3,TPL,524,Prinsip diet,e5-base,26,0.038461538461538464
+3,PARA,524,Prinsip diet,e5-base,44,0.022727272727272728
+3,TPL,525,Syarat diet,e5-base,3,0.3333333333333333
+3,PARA,525,Syarat diet,e5-base,3,0.3333333333333333
+3,TPL,526,Skrining,e5-base,13,0.07692307692307693
+3,PARA,526,Skrining,e5-base,30,0.03333333333333333
+3,TPL,527,Status gizi,e5-base,16,0.0625
+3,PARA,527,Status gizi,e5-base,56,0.017857142857142856
+3,TPL,528,Biokimia,e5-base,146,0.00684931506849315
+3,PARA,528,Biokimia,e5-base,154,0.006493506493506494
+3,TPL,529,PES,e5-base,3,0.3333333333333333
+3,PARA,529,PES,e5-base,12,0.08333333333333333
+3,TPL,530,Tujuan diet,e5-base,1,1.0
+3,PARA,530,Tujuan diet,e5-base,2,0.5
+3,TPL,531,Prinsip diet,e5-base,6,0.16666666666666666
+3,PARA,531,Prinsip diet,e5-base,28,0.03571428571428571
+3,TPL,532,Syarat diet,e5-base,5,0.2
+3,PARA,532,Syarat diet,e5-base,3,0.3333333333333333
+3,TPL,554,Skrining,e5-base,4,0.25
+3,PARA,554,Skrining,e5-base,8,0.125
+3,TPL,555,Status gizi,e5-base,72,0.013888888888888888
+3,PARA,555,Status gizi,e5-base,65,0.015384615384615385
+3,TPL,556,Biokimia,e5-base,20,0.05
+3,PARA,556,Biokimia,e5-base,24,0.041666666666666664
+3,TPL,557,PES,e5-base,22,0.045454545454545456
+3,PARA,557,PES,e5-base,19,0.05263157894736842
+3,TPL,558,Tujuan diet,e5-base,8,0.125
+3,PARA,558,Tujuan diet,e5-base,1,1.0
+3,TPL,559,Prinsip diet,e5-base,42,0.023809523809523808
+3,PARA,559,Prinsip diet,e5-base,84,0.011904761904761904
+3,TPL,560,Syarat diet,e5-base,17,0.058823529411764705
+3,PARA,560,Syarat diet,e5-base,37,0.02702702702702703
+3,TPL,582,Skrining,e5-base,5,0.2
+3,PARA,582,Skrining,e5-base,3,0.3333333333333333
+3,TPL,583,Status gizi,e5-base,34,0.029411764705882353
+3,PARA,583,Status gizi,e5-base,31,0.03225806451612903
+3,TPL,584,Biokimia,e5-base,12,0.08333333333333333
+3,PARA,584,Biokimia,e5-base,25,0.04
+3,TPL,585,PES,e5-base,3,0.3333333333333333
+3,PARA,585,PES,e5-base,18,0.05555555555555555
+3,TPL,586,Tujuan diet,e5-base,1,1.0
+3,PARA,586,Tujuan diet,e5-base,5,0.2
+3,TPL,587,Prinsip diet,e5-base,1,1.0
+3,PARA,587,Prinsip diet,e5-base,1,1.0
+3,TPL,588,Syarat diet,e5-base,42,0.023809523809523808
+3,PARA,588,Syarat diet,e5-base,65,0.015384615384615385
+3,TPL,625,Skrining,e5-base,1,1.0
+3,PARA,625,Skrining,e5-base,2,0.5
+3,TPL,626,Status gizi,e5-base,8,0.125
+3,PARA,626,Status gizi,e5-base,4,0.25
+3,TPL,627,Biokimia,e5-base,20,0.05
+3,PARA,627,Biokimia,e5-base,10,0.1
+3,TPL,628,PES,e5-base,31,0.03225806451612903
+3,PARA,628,PES,e5-base,5,0.2
+3,TPL,629,Tujuan diet,e5-base,1,1.0
+3,PARA,629,Tujuan diet,e5-base,2,0.5
+3,TPL,630,Prinsip diet,e5-base,7,0.14285714285714285
+3,PARA,630,Prinsip diet,e5-base,19,0.05263157894736842
+3,TPL,631,Syarat diet,e5-base,47,0.02127659574468085
+3,PARA,631,Syarat diet,e5-base,42,0.023809523809523808
+3,TPL,672,Skrining,e5-base,2,0.5
+3,PARA,672,Skrining,e5-base,1,1.0
+3,TPL,673,Status gizi,e5-base,10,0.1
+3,PARA,673,Status gizi,e5-base,3,0.3333333333333333
+3,TPL,674,Biokimia,e5-base,14,0.07142857142857142
+3,PARA,674,Biokimia,e5-base,27,0.037037037037037035
+3,TPL,675,PES,e5-base,8,0.125
+3,PARA,675,PES,e5-base,9,0.1111111111111111
+3,TPL,676,Tujuan diet,e5-base,3,0.3333333333333333
+3,PARA,676,Tujuan diet,e5-base,14,0.07142857142857142
+3,TPL,677,Prinsip diet,e5-base,1,1.0
+3,PARA,677,Prinsip diet,e5-base,3,0.3333333333333333
+3,TPL,678,Syarat diet,e5-base,10,0.1
+3,PARA,678,Syarat diet,e5-base,11,0.09090909090909091
+3,TPL,687,Skrining,e5-base,49,0.02040816326530612
+3,PARA,687,Skrining,e5-base,62,0.016129032258064516
+3,TPL,688,Status gizi,e5-base,60,0.016666666666666666
+3,PARA,688,Status gizi,e5-base,69,0.014492753623188406
+3,TPL,689,Biokimia,e5-base,23,0.043478260869565216
+3,PARA,689,Biokimia,e5-base,57,0.017543859649122806
+3,TPL,690,PES,e5-base,9,0.1111111111111111
+3,PARA,690,PES,e5-base,4,0.25
+3,TPL,691,Tujuan diet,e5-base,7,0.14285714285714285
+3,PARA,691,Tujuan diet,e5-base,14,0.07142857142857142
+3,TPL,692,Prinsip diet,e5-base,1,1.0
+3,PARA,692,Prinsip diet,e5-base,2,0.5
+3,TPL,693,Syarat diet,e5-base,1,1.0
+3,PARA,693,Syarat diet,e5-base,2,0.5
+3,TPL,694,Pedoman,e5-base,15,0.06666666666666667
+3,PARA,694,Pedoman,e5-base,13,0.07692307692307693
+3,TPL,730,Skrining,e5-base,1,1.0
+3,PARA,730,Skrining,e5-base,2,0.5
+3,TPL,731,Status gizi,e5-base,7,0.14285714285714285
+3,PARA,731,Status gizi,e5-base,9,0.1111111111111111
+3,TPL,732,PES,e5-base,3,0.3333333333333333
+3,PARA,732,PES,e5-base,2,0.5
+3,TPL,733,Tujuan diet,e5-base,5,0.2
+3,PARA,733,Tujuan diet,e5-base,13,0.07692307692307693
+3,TPL,734,Prinsip diet,e5-base,2,0.5
+3,PARA,734,Prinsip diet,e5-base,11,0.09090909090909091
+3,TPL,735,Syarat diet,e5-base,3,0.3333333333333333
+3,PARA,735,Syarat diet,e5-base,1,1.0
+3,TPL,743,Skrining,e5-base,6,0.16666666666666666
+3,PARA,743,Skrining,e5-base,2,0.5
+3,TPL,744,Status gizi,e5-base,30,0.03333333333333333
+3,PARA,744,Status gizi,e5-base,23,0.043478260869565216
+3,TPL,745,Biokimia,e5-base,137,0.0072992700729927005
+3,PARA,745,Biokimia,e5-base,164,0.006097560975609756
+3,TPL,746,PES,e5-base,3,0.3333333333333333
+3,PARA,746,PES,e5-base,2,0.5
+3,TPL,747,Tujuan diet,e5-base,5,0.2
+3,PARA,747,Tujuan diet,e5-base,32,0.03125
+3,TPL,748,Prinsip diet,e5-base,5,0.2
+3,PARA,748,Prinsip diet,e5-base,38,0.02631578947368421
+3,TPL,749,Syarat diet,e5-base,59,0.01694915254237288
+3,PARA,749,Syarat diet,e5-base,85,0.011764705882352941
+3,TPL,834,Skrining,e5-base,5,0.2
+3,PARA,834,Skrining,e5-base,10,0.1
+3,TPL,835,Status gizi,e5-base,2,0.5
+3,PARA,835,Status gizi,e5-base,16,0.0625
+3,TPL,836,Biokimia,e5-base,41,0.024390243902439025
+3,PARA,836,Biokimia,e5-base,20,0.05
+3,TPL,837,PES,e5-base,17,0.058823529411764705
+3,PARA,837,PES,e5-base,22,0.045454545454545456
+3,TPL,838,Tujuan diet,e5-base,1,1.0
+3,PARA,838,Tujuan diet,e5-base,1,1.0
+3,TPL,839,Prinsip diet,e5-base,11,0.09090909090909091
+3,PARA,839,Prinsip diet,e5-base,3,0.3333333333333333
+3,TPL,840,Syarat diet,e5-base,12,0.08333333333333333
+3,PARA,840,Syarat diet,e5-base,15,0.06666666666666667
+3,TPL,855,Skrining,e5-base,3,0.3333333333333333
+3,PARA,855,Skrining,e5-base,1,1.0
+3,TPL,856,Status gizi,e5-base,15,0.06666666666666667
+3,PARA,856,Status gizi,e5-base,9,0.1111111111111111
+3,TPL,857,Biokimia,e5-base,11,0.09090909090909091
+3,PARA,857,Biokimia,e5-base,48,0.020833333333333332
+3,TPL,858,PES,e5-base,19,0.05263157894736842
+3,PARA,858,PES,e5-base,27,0.037037037037037035
+3,TPL,859,Tujuan diet,e5-base,1,1.0
+3,PARA,859,Tujuan diet,e5-base,1,1.0
+3,TPL,860,Prinsip diet,e5-base,3,0.3333333333333333
+3,PARA,860,Prinsip diet,e5-base,2,0.5
+3,TPL,861,Syarat diet,e5-base,4,0.25
+3,PARA,861,Syarat diet,e5-base,4,0.25
+3,TPL,869,Skrining,e5-base,4,0.25
+3,PARA,869,Skrining,e5-base,5,0.2
+3,TPL,870,Status gizi,e5-base,60,0.016666666666666666
+3,PARA,870,Status gizi,e5-base,71,0.014084507042253521
+3,TPL,871,Biokimia,e5-base,1,1.0
+3,PARA,871,Biokimia,e5-base,1,1.0
+3,TPL,872,PES,e5-base,23,0.043478260869565216
+3,PARA,872,PES,e5-base,24,0.041666666666666664
+3,TPL,873,Tujuan diet,e5-base,15,0.06666666666666667
+3,PARA,873,Tujuan diet,e5-base,17,0.058823529411764705
+3,TPL,874,Prinsip diet,e5-base,15,0.06666666666666667
+3,PARA,874,Prinsip diet,e5-base,3,0.3333333333333333
+3,TPL,875,Syarat diet,e5-base,1,1.0
+3,PARA,875,Syarat diet,e5-base,2,0.5
+3,TPL,897,Skrining,e5-base,9,0.1111111111111111
+3,PARA,897,Skrining,e5-base,18,0.05555555555555555
+3,TPL,898,Status gizi,e5-base,25,0.04
+3,PARA,898,Status gizi,e5-base,23,0.043478260869565216
+3,TPL,899,Biokimia,e5-base,31,0.03225806451612903
+3,PARA,899,Biokimia,e5-base,3,0.3333333333333333
+3,TPL,900,PES,e5-base,7,0.14285714285714285
+3,PARA,900,PES,e5-base,49,0.02040816326530612
+3,TPL,901,Tujuan diet,e5-base,20,0.05
+3,PARA,901,Tujuan diet,e5-base,13,0.07692307692307693
+3,TPL,902,Prinsip diet,e5-base,37,0.02702702702702703
+3,PARA,902,Prinsip diet,e5-base,58,0.017241379310344827
+3,TPL,903,Syarat diet,e5-base,1,1.0
+3,PARA,903,Syarat diet,e5-base,1,1.0
+1,TPL,14,Skrining,e5-large,15,0.06666666666666667
+1,PARA,14,Skrining,e5-large,11,0.09090909090909091
+1,TPL,15,Status gizi,e5-large,31,0.03225806451612903
+1,PARA,15,Status gizi,e5-large,17,0.058823529411764705
+1,TPL,16,Biokimia,e5-large,43,0.023255813953488372
+1,PARA,16,Biokimia,e5-large,37,0.02702702702702703
+1,TPL,17,PES,e5-large,15,0.06666666666666667
+1,PARA,17,PES,e5-large,8,0.125
+1,TPL,18,Tujuan diet,e5-large,19,0.05263157894736842
+1,PARA,18,Tujuan diet,e5-large,2,0.5
+1,TPL,19,Prinsip diet,e5-large,133,0.007518796992481203
+1,PARA,19,Prinsip diet,e5-large,134,0.007462686567164179
+1,TPL,20,Syarat diet,e5-large,45,0.022222222222222223
+1,PARA,20,Syarat diet,e5-large,35,0.02857142857142857
+1,TPL,21,Skrining,e5-large,86,0.011627906976744186
+1,PARA,21,Skrining,e5-large,94,0.010638297872340425
+1,TPL,22,Status gizi,e5-large,28,0.03571428571428571
+1,PARA,22,Status gizi,e5-large,5,0.2
+1,TPL,23,Biokimia,e5-large,34,0.029411764705882353
+1,PARA,23,Biokimia,e5-large,60,0.016666666666666666
+1,TPL,24,PES,e5-large,7,0.14285714285714285
+1,PARA,24,PES,e5-large,5,0.2
+1,TPL,25,Tujuan diet,e5-large,2,0.5
+1,PARA,25,Tujuan diet,e5-large,2,0.5
+1,TPL,26,Prinsip diet,e5-large,7,0.14285714285714285
+1,PARA,26,Prinsip diet,e5-large,9,0.1111111111111111
+1,TPL,27,Syarat diet,e5-large,1,1.0
+1,PARA,27,Syarat diet,e5-large,9,0.1111111111111111
+1,TPL,63,Skrining,e5-large,3,0.3333333333333333
+1,PARA,63,Skrining,e5-large,4,0.25
+1,TPL,64,Status gizi,e5-large,31,0.03225806451612903
+1,PARA,64,Status gizi,e5-large,33,0.030303030303030304
+1,TPL,65,Biokimia,e5-large,4,0.25
+1,PARA,65,Biokimia,e5-large,21,0.047619047619047616
+1,TPL,66,PES,e5-large,14,0.07142857142857142
+1,PARA,66,PES,e5-large,1,1.0
+1,TPL,67,Tujuan diet,e5-large,2,0.5
+1,PARA,67,Tujuan diet,e5-large,2,0.5
+1,TPL,68,Prinsip diet,e5-large,4,0.25
+1,PARA,68,Prinsip diet,e5-large,1,1.0
+1,TPL,69,Syarat diet,e5-large,1,1.0
+1,PARA,69,Syarat diet,e5-large,1,1.0
+1,TPL,104,Skrining,e5-large,2,0.5
+1,PARA,104,Skrining,e5-large,8,0.125
+1,TPL,105,Status gizi,e5-large,112,0.008928571428571428
+1,PARA,105,Status gizi,e5-large,123,0.008130081300813009
+1,TPL,106,Biokimia,e5-large,1,1.0
+1,PARA,106,Biokimia,e5-large,1,1.0
+1,TPL,107,PES,e5-large,3,0.3333333333333333
+1,PARA,107,PES,e5-large,1,1.0
+1,TPL,108,Tujuan diet,e5-large,29,0.034482758620689655
+1,PARA,108,Tujuan diet,e5-large,39,0.02564102564102564
+1,TPL,109,Prinsip diet,e5-large,8,0.125
+1,PARA,109,Prinsip diet,e5-large,15,0.06666666666666667
+1,TPL,110,Syarat diet,e5-large,5,0.2
+1,PARA,110,Syarat diet,e5-large,1,1.0
+1,TPL,118,Skrining,e5-large,7,0.14285714285714285
+1,PARA,118,Skrining,e5-large,6,0.16666666666666666
+1,TPL,119,Status gizi,e5-large,107,0.009345794392523364
+1,PARA,119,Status gizi,e5-large,100,0.01
+1,TPL,120,Biokimia,e5-large,6,0.16666666666666666
+1,PARA,120,Biokimia,e5-large,3,0.3333333333333333
+1,TPL,121,PES,e5-large,6,0.16666666666666666
+1,PARA,121,PES,e5-large,1,1.0
+1,TPL,122,Tujuan diet,e5-large,1,1.0
+1,PARA,122,Tujuan diet,e5-large,4,0.25
+1,TPL,123,Prinsip diet,e5-large,1,1.0
+1,PARA,123,Prinsip diet,e5-large,1,1.0
+1,TPL,124,Syarat diet,e5-large,18,0.05555555555555555
+1,PARA,124,Syarat diet,e5-large,5,0.2
+1,TPL,176,Skrining,e5-large,3,0.3333333333333333
+1,PARA,176,Skrining,e5-large,4,0.25
+1,TPL,177,Status gizi,e5-large,96,0.010416666666666666
+1,PARA,177,Status gizi,e5-large,47,0.02127659574468085
+1,TPL,178,Biokimia,e5-large,49,0.02040816326530612
+1,PARA,178,Biokimia,e5-large,25,0.04
+1,TPL,179,PES,e5-large,8,0.125
+1,PARA,179,PES,e5-large,14,0.07142857142857142
+1,TPL,180,Tujuan diet,e5-large,2,0.5
+1,PARA,180,Tujuan diet,e5-large,1,1.0
+1,TPL,181,Prinsip diet,e5-large,1,1.0
+1,PARA,181,Prinsip diet,e5-large,3,0.3333333333333333
+1,TPL,182,Syarat diet,e5-large,45,0.022222222222222223
+1,PARA,182,Syarat diet,e5-large,47,0.02127659574468085
+1,TPL,183,Pedoman,e5-large,25,0.04
+1,PARA,183,Pedoman,e5-large,30,0.03333333333333333
+1,TPL,198,Skrining,e5-large,2,0.5
+1,PARA,198,Skrining,e5-large,3,0.3333333333333333
+1,TPL,199,Status gizi,e5-large,16,0.0625
+1,PARA,199,Status gizi,e5-large,26,0.038461538461538464
+1,TPL,200,Biokimia,e5-large,25,0.04
+1,PARA,200,Biokimia,e5-large,23,0.043478260869565216
+1,TPL,201,PES,e5-large,28,0.03571428571428571
+1,PARA,201,PES,e5-large,1,1.0
+1,TPL,202,Tujuan diet,e5-large,4,0.25
+1,PARA,202,Tujuan diet,e5-large,1,1.0
+1,TPL,203,Prinsip diet,e5-large,4,0.25
+1,PARA,203,Prinsip diet,e5-large,8,0.125
+1,TPL,204,Syarat diet,e5-large,7,0.14285714285714285
+1,PARA,204,Syarat diet,e5-large,6,0.16666666666666666
+1,TPL,205,Pedoman,e5-large,11,0.09090909090909091
+1,PARA,205,Pedoman,e5-large,4,0.25
+1,TPL,213,Skrining,e5-large,2,0.5
+1,PARA,213,Skrining,e5-large,3,0.3333333333333333
+1,TPL,214,Status gizi,e5-large,16,0.0625
+1,PARA,214,Status gizi,e5-large,6,0.16666666666666666
+1,TPL,215,Biokimia,e5-large,29,0.034482758620689655
+1,PARA,215,Biokimia,e5-large,18,0.05555555555555555
+1,TPL,216,PES,e5-large,23,0.043478260869565216
+1,PARA,216,PES,e5-large,8,0.125
+1,TPL,217,Tujuan diet,e5-large,2,0.5
+1,PARA,217,Tujuan diet,e5-large,3,0.3333333333333333
+1,TPL,218,Prinsip diet,e5-large,1,1.0
+1,PARA,218,Prinsip diet,e5-large,1,1.0
+1,TPL,219,Syarat diet,e5-large,3,0.3333333333333333
+1,PARA,219,Syarat diet,e5-large,3,0.3333333333333333
+1,TPL,300,Skrining,e5-large,3,0.3333333333333333
+1,PARA,300,Skrining,e5-large,6,0.16666666666666666
+1,TPL,301,Status gizi,e5-large,47,0.02127659574468085
+1,PARA,301,Status gizi,e5-large,53,0.018867924528301886
+1,TPL,302,Biokimia,e5-large,55,0.01818181818181818
+1,PARA,302,Biokimia,e5-large,41,0.024390243902439025
+1,TPL,303,PES,e5-large,7,0.14285714285714285
+1,PARA,303,PES,e5-large,17,0.058823529411764705
+1,TPL,304,Tujuan diet,e5-large,3,0.3333333333333333
+1,PARA,304,Tujuan diet,e5-large,22,0.045454545454545456
+1,TPL,305,Prinsip diet,e5-large,1,1.0
+1,PARA,305,Prinsip diet,e5-large,4,0.25
+1,TPL,306,Syarat diet,e5-large,55,0.01818181818181818
+1,PARA,306,Syarat diet,e5-large,13,0.07692307692307693
+1,TPL,438,Skrining,e5-large,3,0.3333333333333333
+1,PARA,438,Skrining,e5-large,1,1.0
+1,TPL,439,Status gizi,e5-large,16,0.0625
+1,PARA,439,Status gizi,e5-large,18,0.05555555555555555
+1,TPL,440,Biokimia,e5-large,6,0.16666666666666666
+1,PARA,440,Biokimia,e5-large,3,0.3333333333333333
+1,TPL,441,PES,e5-large,25,0.04
+1,PARA,441,PES,e5-large,15,0.06666666666666667
+1,TPL,442,Tujuan diet,e5-large,3,0.3333333333333333
+1,PARA,442,Tujuan diet,e5-large,5,0.2
+1,TPL,443,Prinsip diet,e5-large,14,0.07142857142857142
+1,PARA,443,Prinsip diet,e5-large,18,0.05555555555555555
+1,TPL,444,Syarat diet,e5-large,3,0.3333333333333333
+1,PARA,444,Syarat diet,e5-large,4,0.25
+1,TPL,491,Skrining,e5-large,2,0.5
+1,PARA,491,Skrining,e5-large,1,1.0
+1,TPL,492,Status gizi,e5-large,25,0.04
+1,PARA,492,Status gizi,e5-large,46,0.021739130434782608
+1,TPL,493,Biokimia,e5-large,10,0.1
+1,PARA,493,Biokimia,e5-large,15,0.06666666666666667
+1,TPL,494,PES,e5-large,20,0.05
+1,PARA,494,PES,e5-large,1,1.0
+1,TPL,495,Tujuan diet,e5-large,15,0.06666666666666667
+1,PARA,495,Tujuan diet,e5-large,3,0.3333333333333333
+1,TPL,496,Prinsip diet,e5-large,4,0.25
+1,PARA,496,Prinsip diet,e5-large,1,1.0
+1,TPL,497,Syarat diet,e5-large,14,0.07142857142857142
+1,PARA,497,Syarat diet,e5-large,113,0.008849557522123894
+1,TPL,498,Skrining,e5-large,2,0.5
+1,PARA,498,Skrining,e5-large,7,0.14285714285714285
+1,TPL,499,Status gizi,e5-large,15,0.06666666666666667
+1,PARA,499,Status gizi,e5-large,3,0.3333333333333333
+1,TPL,500,Biokimia,e5-large,11,0.09090909090909091
+1,PARA,500,Biokimia,e5-large,7,0.14285714285714285
+1,TPL,501,PES,e5-large,21,0.047619047619047616
+1,PARA,501,PES,e5-large,1,1.0
+1,TPL,502,Tujuan diet,e5-large,2,0.5
+1,PARA,502,Tujuan diet,e5-large,1,1.0
+1,TPL,503,Prinsip diet,e5-large,6,0.16666666666666666
+1,PARA,503,Prinsip diet,e5-large,8,0.125
+1,TPL,504,Syarat diet,e5-large,1,1.0
+1,PARA,504,Syarat diet,e5-large,2,0.5
+1,TPL,540,Skrining,e5-large,23,0.043478260869565216
+1,PARA,540,Skrining,e5-large,22,0.045454545454545456
+1,TPL,541,Status gizi,e5-large,131,0.007633587786259542
+1,PARA,541,Status gizi,e5-large,131,0.007633587786259542
+1,TPL,542,Biokimia,e5-large,18,0.05555555555555555
+1,PARA,542,Biokimia,e5-large,7,0.14285714285714285
+1,TPL,543,PES,e5-large,11,0.09090909090909091
+1,PARA,543,PES,e5-large,6,0.16666666666666666
+1,TPL,544,Tujuan diet,e5-large,24,0.041666666666666664
+1,PARA,544,Tujuan diet,e5-large,27,0.037037037037037035
+1,TPL,545,Prinsip diet,e5-large,92,0.010869565217391304
+1,PARA,545,Prinsip diet,e5-large,72,0.013888888888888888
+1,TPL,546,Syarat diet,e5-large,2,0.5
+1,PARA,546,Syarat diet,e5-large,1,1.0
+1,TPL,575,Skrining,e5-large,5,0.2
+1,PARA,575,Skrining,e5-large,3,0.3333333333333333
+1,TPL,576,Status gizi,e5-large,11,0.09090909090909091
+1,PARA,576,Status gizi,e5-large,1,1.0
+1,TPL,577,Biokimia,e5-large,49,0.02040816326530612
+1,PARA,577,Biokimia,e5-large,23,0.043478260869565216
+1,TPL,578,PES,e5-large,36,0.027777777777777776
+1,PARA,578,PES,e5-large,4,0.25
+1,TPL,579,Tujuan diet,e5-large,2,0.5
+1,PARA,579,Tujuan diet,e5-large,6,0.16666666666666666
+1,TPL,580,Prinsip diet,e5-large,9,0.1111111111111111
+1,PARA,580,Prinsip diet,e5-large,3,0.3333333333333333
+1,TPL,581,Syarat diet,e5-large,2,0.5
+1,PARA,581,Syarat diet,e5-large,3,0.3333333333333333
+1,TPL,596,Skrining,e5-large,29,0.034482758620689655
+1,PARA,596,Skrining,e5-large,34,0.029411764705882353
+1,TPL,597,Status gizi,e5-large,5,0.2
+1,PARA,597,Status gizi,e5-large,1,1.0
+1,TPL,598,Biokimia,e5-large,4,0.25
+1,PARA,598,Biokimia,e5-large,7,0.14285714285714285
+1,TPL,599,PES,e5-large,38,0.02631578947368421
+1,PARA,599,PES,e5-large,13,0.07692307692307693
+1,TPL,600,Tujuan diet,e5-large,2,0.5
+1,PARA,600,Tujuan diet,e5-large,3,0.3333333333333333
+1,TPL,601,Prinsip diet,e5-large,13,0.07692307692307693
+1,PARA,601,Prinsip diet,e5-large,13,0.07692307692307693
+1,TPL,602,Syarat diet,e5-large,2,0.5
+1,PARA,602,Syarat diet,e5-large,1,1.0
+1,TPL,603,Pedoman,e5-large,8,0.125
+1,PARA,603,Pedoman,e5-large,9,0.1111111111111111
+1,TPL,618,Skrining,e5-large,18,0.05555555555555555
+1,PARA,618,Skrining,e5-large,21,0.047619047619047616
+1,TPL,619,Status gizi,e5-large,18,0.05555555555555555
+1,PARA,619,Status gizi,e5-large,9,0.1111111111111111
+1,TPL,620,Biokimia,e5-large,6,0.16666666666666666
+1,PARA,620,Biokimia,e5-large,3,0.3333333333333333
+1,TPL,621,PES,e5-large,7,0.14285714285714285
+1,PARA,621,PES,e5-large,3,0.3333333333333333
+1,TPL,622,Tujuan diet,e5-large,5,0.2
+1,PARA,622,Tujuan diet,e5-large,3,0.3333333333333333
+1,TPL,623,Prinsip diet,e5-large,3,0.3333333333333333
+1,PARA,623,Prinsip diet,e5-large,4,0.25
+1,TPL,624,Syarat diet,e5-large,2,0.5
+1,PARA,624,Syarat diet,e5-large,1,1.0
+1,TPL,632,Skrining,e5-large,16,0.0625
+1,PARA,632,Skrining,e5-large,17,0.058823529411764705
+1,TPL,633,Status gizi,e5-large,34,0.029411764705882353
+1,PARA,633,Status gizi,e5-large,34,0.029411764705882353
+1,TPL,634,Biokimia,e5-large,6,0.16666666666666666
+1,PARA,634,Biokimia,e5-large,21,0.047619047619047616
+1,TPL,635,PES,e5-large,34,0.029411764705882353
+1,PARA,635,PES,e5-large,35,0.02857142857142857
+1,TPL,636,Tujuan diet,e5-large,63,0.015873015873015872
+1,PARA,636,Tujuan diet,e5-large,54,0.018518518518518517
+1,TPL,637,Prinsip diet,e5-large,96,0.010416666666666666
+1,PARA,637,Prinsip diet,e5-large,71,0.014084507042253521
+1,TPL,638,Syarat diet,e5-large,64,0.015625
+1,PARA,638,Syarat diet,e5-large,59,0.01694915254237288
+1,TPL,639,Pedoman,e5-large,57,0.017543859649122806
+1,PARA,639,Pedoman,e5-large,67,0.014925373134328358
+1,TPL,656,Skrining,e5-large,1,1.0
+1,PARA,656,Skrining,e5-large,1,1.0
+1,TPL,657,Status gizi,e5-large,39,0.02564102564102564
+1,PARA,657,Status gizi,e5-large,52,0.019230769230769232
+1,TPL,658,Biokimia,e5-large,3,0.3333333333333333
+1,PARA,658,Biokimia,e5-large,1,1.0
+1,TPL,659,PES,e5-large,69,0.014492753623188406
+1,PARA,659,PES,e5-large,72,0.013888888888888888
+1,TPL,660,Tujuan diet,e5-large,1,1.0
+1,PARA,660,Tujuan diet,e5-large,15,0.06666666666666667
+1,TPL,661,Prinsip diet,e5-large,45,0.022222222222222223
+1,PARA,661,Prinsip diet,e5-large,50,0.02
+1,TPL,662,Syarat diet,e5-large,1,1.0
+1,PARA,662,Syarat diet,e5-large,1,1.0
+1,TPL,663,Pedoman,e5-large,75,0.013333333333333334
+1,PARA,663,Pedoman,e5-large,47,0.02127659574468085
+1,TPL,687,Skrining,e5-large,26,0.038461538461538464
+1,PARA,687,Skrining,e5-large,66,0.015151515151515152
+1,TPL,688,Status gizi,e5-large,54,0.018518518518518517
+1,PARA,688,Status gizi,e5-large,46,0.021739130434782608
+1,TPL,689,Biokimia,e5-large,22,0.045454545454545456
+1,PARA,689,Biokimia,e5-large,16,0.0625
+1,TPL,690,PES,e5-large,25,0.04
+1,PARA,690,PES,e5-large,5,0.2
+1,TPL,691,Tujuan diet,e5-large,10,0.1
+1,PARA,691,Tujuan diet,e5-large,5,0.2
+1,TPL,692,Prinsip diet,e5-large,2,0.5
+1,PARA,692,Prinsip diet,e5-large,1,1.0
+1,TPL,693,Syarat diet,e5-large,1,1.0
+1,PARA,693,Syarat diet,e5-large,1,1.0
+1,TPL,694,Pedoman,e5-large,48,0.020833333333333332
+1,PARA,694,Pedoman,e5-large,46,0.021739130434782608
+1,TPL,709,Skrining,e5-large,3,0.3333333333333333
+1,PARA,709,Skrining,e5-large,1,1.0
+1,TPL,710,Status gizi,e5-large,18,0.05555555555555555
+1,PARA,710,Status gizi,e5-large,8,0.125
+1,TPL,711,Biokimia,e5-large,2,0.5
+1,PARA,711,Biokimia,e5-large,3,0.3333333333333333
+1,TPL,712,PES,e5-large,11,0.09090909090909091
+1,PARA,712,PES,e5-large,13,0.07692307692307693
+1,TPL,713,Tujuan diet,e5-large,3,0.3333333333333333
+1,PARA,713,Tujuan diet,e5-large,2,0.5
+1,TPL,714,Prinsip diet,e5-large,4,0.25
+1,PARA,714,Prinsip diet,e5-large,15,0.06666666666666667
+1,TPL,715,Syarat diet,e5-large,5,0.2
+1,PARA,715,Syarat diet,e5-large,6,0.16666666666666666
+1,TPL,793,Skrining,e5-large,1,1.0
+1,PARA,793,Skrining,e5-large,3,0.3333333333333333
+1,TPL,794,Status gizi,e5-large,59,0.01694915254237288
+1,PARA,794,Status gizi,e5-large,60,0.016666666666666666
+1,TPL,795,Biokimia,e5-large,7,0.14285714285714285
+1,PARA,795,Biokimia,e5-large,8,0.125
+1,TPL,796,PES,e5-large,7,0.14285714285714285
+1,PARA,796,PES,e5-large,6,0.16666666666666666
+1,TPL,797,Tujuan diet,e5-large,2,0.5
+1,PARA,797,Tujuan diet,e5-large,10,0.1
+1,TPL,798,Prinsip diet,e5-large,18,0.05555555555555555
+1,PARA,798,Prinsip diet,e5-large,17,0.058823529411764705
+1,TPL,799,Syarat diet,e5-large,2,0.5
+1,PARA,799,Syarat diet,e5-large,2,0.5
+1,TPL,814,Skrining,e5-large,1,1.0
+1,PARA,814,Skrining,e5-large,1,1.0
+1,TPL,815,Status gizi,e5-large,61,0.01639344262295082
+1,PARA,815,Status gizi,e5-large,14,0.07142857142857142
+1,TPL,816,Biokimia,e5-large,1,1.0
+1,PARA,816,Biokimia,e5-large,1,1.0
+1,TPL,817,PES,e5-large,29,0.034482758620689655
+1,PARA,817,PES,e5-large,15,0.06666666666666667
+1,TPL,818,Tujuan diet,e5-large,2,0.5
+1,PARA,818,Tujuan diet,e5-large,4,0.25
+1,TPL,819,Prinsip diet,e5-large,10,0.1
+1,PARA,819,Prinsip diet,e5-large,16,0.0625
+1,TPL,820,Syarat diet,e5-large,26,0.038461538461538464
+1,PARA,820,Syarat diet,e5-large,29,0.034482758620689655
+1,TPL,834,Skrining,e5-large,4,0.25
+1,PARA,834,Skrining,e5-large,5,0.2
+1,TPL,835,Status gizi,e5-large,6,0.16666666666666666
+1,PARA,835,Status gizi,e5-large,25,0.04
+1,TPL,836,Biokimia,e5-large,15,0.06666666666666667
+1,PARA,836,Biokimia,e5-large,14,0.07142857142857142
+1,TPL,837,PES,e5-large,35,0.02857142857142857
+1,PARA,837,PES,e5-large,4,0.25
+1,TPL,838,Tujuan diet,e5-large,1,1.0
+1,PARA,838,Tujuan diet,e5-large,2,0.5
+1,TPL,839,Prinsip diet,e5-large,39,0.02564102564102564
+1,PARA,839,Prinsip diet,e5-large,15,0.06666666666666667
+1,TPL,840,Syarat diet,e5-large,10,0.1
+1,PARA,840,Syarat diet,e5-large,6,0.16666666666666666
+1,TPL,848,Skrining,e5-large,1,1.0
+1,PARA,848,Skrining,e5-large,3,0.3333333333333333
+1,TPL,849,Status gizi,e5-large,11,0.09090909090909091
+1,PARA,849,Status gizi,e5-large,8,0.125
+1,TPL,850,Biokimia,e5-large,8,0.125
+1,PARA,850,Biokimia,e5-large,3,0.3333333333333333
+1,TPL,851,PES,e5-large,20,0.05
+1,PARA,851,PES,e5-large,5,0.2
+1,TPL,852,Tujuan diet,e5-large,6,0.16666666666666666
+1,PARA,852,Tujuan diet,e5-large,9,0.1111111111111111
+1,TPL,853,Prinsip diet,e5-large,82,0.012195121951219513
+1,PARA,853,Prinsip diet,e5-large,101,0.009900990099009901
+1,TPL,854,Syarat diet,e5-large,3,0.3333333333333333
+1,PARA,854,Syarat diet,e5-large,4,0.25
+2,TPL,7,Skrining,e5-large,1,1.0
+2,PARA,7,Skrining,e5-large,1,1.0
+2,TPL,8,Status gizi,e5-large,7,0.14285714285714285
+2,PARA,8,Status gizi,e5-large,1,1.0
+2,TPL,9,Biokimia,e5-large,7,0.14285714285714285
+2,PARA,9,Biokimia,e5-large,8,0.125
+2,TPL,10,PES,e5-large,7,0.14285714285714285
+2,PARA,10,PES,e5-large,1,1.0
+2,TPL,11,Tujuan diet,e5-large,22,0.045454545454545456
+2,PARA,11,Tujuan diet,e5-large,7,0.14285714285714285
+2,TPL,12,Prinsip diet,e5-large,6,0.16666666666666666
+2,PARA,12,Prinsip diet,e5-large,1,1.0
+2,TPL,13,Syarat diet,e5-large,8,0.125
+2,PARA,13,Syarat diet,e5-large,3,0.3333333333333333
+2,TPL,28,Skrining,e5-large,3,0.3333333333333333
+2,PARA,28,Skrining,e5-large,2,0.5
+2,TPL,29,Status gizi,e5-large,13,0.07692307692307693
+2,PARA,29,Status gizi,e5-large,14,0.07142857142857142
+2,TPL,30,Biokimia,e5-large,39,0.02564102564102564
+2,PARA,30,Biokimia,e5-large,28,0.03571428571428571
+2,TPL,31,PES,e5-large,3,0.3333333333333333
+2,PARA,31,PES,e5-large,7,0.14285714285714285
+2,TPL,32,Tujuan diet,e5-large,34,0.029411764705882353
+2,PARA,32,Tujuan diet,e5-large,8,0.125
+2,TPL,33,Prinsip diet,e5-large,24,0.041666666666666664
+2,PARA,33,Prinsip diet,e5-large,32,0.03125
+2,TPL,34,Syarat diet,e5-large,33,0.030303030303030304
+2,PARA,34,Syarat diet,e5-large,39,0.02564102564102564
+2,TPL,42,Skrining,e5-large,3,0.3333333333333333
+2,PARA,42,Skrining,e5-large,4,0.25
+2,TPL,43,Status gizi,e5-large,31,0.03225806451612903
+2,PARA,43,Status gizi,e5-large,33,0.030303030303030304
+2,TPL,44,Biokimia,e5-large,5,0.2
+2,PARA,44,Biokimia,e5-large,1,1.0
+2,TPL,45,PES,e5-large,2,0.5
+2,PARA,45,PES,e5-large,1,1.0
+2,TPL,46,Tujuan diet,e5-large,4,0.25
+2,PARA,46,Tujuan diet,e5-large,2,0.5
+2,TPL,47,Prinsip diet,e5-large,4,0.25
+2,PARA,47,Prinsip diet,e5-large,9,0.1111111111111111
+2,TPL,48,Syarat diet,e5-large,37,0.02702702702702703
+2,PARA,48,Syarat diet,e5-large,27,0.037037037037037035
+2,TPL,104,Skrining,e5-large,2,0.5
+2,PARA,104,Skrining,e5-large,3,0.3333333333333333
+2,TPL,105,Status gizi,e5-large,112,0.008928571428571428
+2,PARA,105,Status gizi,e5-large,80,0.0125
+2,TPL,106,Biokimia,e5-large,1,1.0
+2,PARA,106,Biokimia,e5-large,1,1.0
+2,TPL,107,PES,e5-large,3,0.3333333333333333
+2,PARA,107,PES,e5-large,1,1.0
+2,TPL,108,Tujuan diet,e5-large,29,0.034482758620689655
+2,PARA,108,Tujuan diet,e5-large,34,0.029411764705882353
+2,TPL,109,Prinsip diet,e5-large,8,0.125
+2,PARA,109,Prinsip diet,e5-large,11,0.09090909090909091
+2,TPL,110,Syarat diet,e5-large,5,0.2
+2,PARA,110,Syarat diet,e5-large,78,0.01282051282051282
+2,TPL,118,Skrining,e5-large,7,0.14285714285714285
+2,PARA,118,Skrining,e5-large,6,0.16666666666666666
+2,TPL,119,Status gizi,e5-large,107,0.009345794392523364
+2,PARA,119,Status gizi,e5-large,100,0.01
+2,TPL,120,Biokimia,e5-large,6,0.16666666666666666
+2,PARA,120,Biokimia,e5-large,27,0.037037037037037035
+2,TPL,121,PES,e5-large,6,0.16666666666666666
+2,PARA,121,PES,e5-large,1,1.0
+2,TPL,122,Tujuan diet,e5-large,1,1.0
+2,PARA,122,Tujuan diet,e5-large,4,0.25
+2,TPL,123,Prinsip diet,e5-large,1,1.0
+2,PARA,123,Prinsip diet,e5-large,1,1.0
+2,TPL,124,Syarat diet,e5-large,18,0.05555555555555555
+2,PARA,124,Syarat diet,e5-large,15,0.06666666666666667
+2,TPL,162,Skrining,e5-large,75,0.013333333333333334
+2,PARA,162,Skrining,e5-large,83,0.012048192771084338
+2,TPL,163,Status gizi,e5-large,21,0.047619047619047616
+2,PARA,163,Status gizi,e5-large,21,0.047619047619047616
+2,TPL,164,Biokimia,e5-large,16,0.0625
+2,PARA,164,Biokimia,e5-large,25,0.04
+2,TPL,165,PES,e5-large,4,0.25
+2,PARA,165,PES,e5-large,2,0.5
+2,TPL,166,Tujuan diet,e5-large,1,1.0
+2,PARA,166,Tujuan diet,e5-large,1,1.0
+2,TPL,167,Prinsip diet,e5-large,2,0.5
+2,PARA,167,Prinsip diet,e5-large,1,1.0
+2,TPL,168,Syarat diet,e5-large,4,0.25
+2,PARA,168,Syarat diet,e5-large,3,0.3333333333333333
+2,TPL,184,Skrining,e5-large,2,0.5
+2,PARA,184,Skrining,e5-large,2,0.5
+2,TPL,185,Status gizi,e5-large,18,0.05555555555555555
+2,PARA,185,Status gizi,e5-large,7,0.14285714285714285
+2,TPL,186,Biokimia,e5-large,22,0.045454545454545456
+2,PARA,186,Biokimia,e5-large,23,0.043478260869565216
+2,TPL,187,PES,e5-large,12,0.08333333333333333
+2,PARA,187,PES,e5-large,12,0.08333333333333333
+2,TPL,188,Tujuan diet,e5-large,1,1.0
+2,PARA,188,Tujuan diet,e5-large,5,0.2
+2,TPL,189,Prinsip diet,e5-large,77,0.012987012987012988
+2,PARA,189,Prinsip diet,e5-large,71,0.014084507042253521
+2,TPL,190,Syarat diet,e5-large,1,1.0
+2,PARA,190,Syarat diet,e5-large,1,1.0
+2,TPL,213,Skrining,e5-large,2,0.5
+2,PARA,213,Skrining,e5-large,2,0.5
+2,TPL,214,Status gizi,e5-large,16,0.0625
+2,PARA,214,Status gizi,e5-large,12,0.08333333333333333
+2,TPL,215,Biokimia,e5-large,29,0.034482758620689655
+2,PARA,215,Biokimia,e5-large,20,0.05
+2,TPL,216,PES,e5-large,23,0.043478260869565216
+2,PARA,216,PES,e5-large,14,0.07142857142857142
+2,TPL,217,Tujuan diet,e5-large,2,0.5
+2,PARA,217,Tujuan diet,e5-large,5,0.2
+2,TPL,218,Prinsip diet,e5-large,1,1.0
+2,PARA,218,Prinsip diet,e5-large,1,1.0
+2,TPL,219,Syarat diet,e5-large,3,0.3333333333333333
+2,PARA,219,Syarat diet,e5-large,3,0.3333333333333333
+2,TPL,236,Skrining,e5-large,2,0.5
+2,PARA,236,Skrining,e5-large,2,0.5
+2,TPL,237,Status gizi,e5-large,28,0.03571428571428571
+2,PARA,237,Status gizi,e5-large,9,0.1111111111111111
+2,TPL,238,Biokimia,e5-large,10,0.1
+2,PARA,238,Biokimia,e5-large,9,0.1111111111111111
+2,TPL,239,PES,e5-large,3,0.3333333333333333
+2,PARA,239,PES,e5-large,3,0.3333333333333333
+2,TPL,240,Tujuan diet,e5-large,7,0.14285714285714285
+2,PARA,240,Tujuan diet,e5-large,4,0.25
+2,TPL,241,Prinsip diet,e5-large,8,0.125
+2,PARA,241,Prinsip diet,e5-large,2,0.5
+2,TPL,242,Syarat diet,e5-large,23,0.043478260869565216
+2,PARA,242,Syarat diet,e5-large,22,0.045454545454545456
+2,TPL,272,Skrining,e5-large,1,1.0
+2,PARA,272,Skrining,e5-large,1,1.0
+2,TPL,273,Status gizi,e5-large,13,0.07692307692307693
+2,PARA,273,Status gizi,e5-large,13,0.07692307692307693
+2,TPL,274,Biokimia,e5-large,6,0.16666666666666666
+2,PARA,274,Biokimia,e5-large,8,0.125
+2,TPL,275,PES,e5-large,3,0.3333333333333333
+2,PARA,275,PES,e5-large,1,1.0
+2,TPL,276,Tujuan diet,e5-large,37,0.02702702702702703
+2,PARA,276,Tujuan diet,e5-large,41,0.024390243902439025
+2,TPL,277,Prinsip diet,e5-large,29,0.034482758620689655
+2,PARA,277,Prinsip diet,e5-large,7,0.14285714285714285
+2,TPL,278,Syarat diet,e5-large,33,0.030303030303030304
+2,PARA,278,Syarat diet,e5-large,129,0.007751937984496124
+2,TPL,279,Skrining,e5-large,1,1.0
+2,PARA,279,Skrining,e5-large,1,1.0
+2,TPL,280,Status gizi,e5-large,18,0.05555555555555555
+2,PARA,280,Status gizi,e5-large,3,0.3333333333333333
+2,TPL,281,Biokimia,e5-large,68,0.014705882352941176
+2,PARA,281,Biokimia,e5-large,66,0.015151515151515152
+2,TPL,282,PES,e5-large,2,0.5
+2,PARA,282,PES,e5-large,11,0.09090909090909091
+2,TPL,283,Tujuan diet,e5-large,7,0.14285714285714285
+2,PARA,283,Tujuan diet,e5-large,18,0.05555555555555555
+2,TPL,284,Prinsip diet,e5-large,17,0.058823529411764705
+2,PARA,284,Prinsip diet,e5-large,10,0.1
+2,TPL,285,Syarat diet,e5-large,5,0.2
+2,PARA,285,Syarat diet,e5-large,37,0.02702702702702703
+2,TPL,388,Skrining,e5-large,2,0.5
+2,PARA,388,Skrining,e5-large,2,0.5
+2,TPL,389,Status gizi,e5-large,70,0.014285714285714285
+2,PARA,389,Status gizi,e5-large,80,0.0125
+2,TPL,390,Biokimia,e5-large,6,0.16666666666666666
+2,PARA,390,Biokimia,e5-large,1,1.0
+2,TPL,391,PES,e5-large,60,0.016666666666666666
+2,PARA,391,PES,e5-large,35,0.02857142857142857
+2,TPL,392,Tujuan diet,e5-large,1,1.0
+2,PARA,392,Tujuan diet,e5-large,2,0.5
+2,TPL,393,Prinsip diet,e5-large,2,0.5
+2,PARA,393,Prinsip diet,e5-large,3,0.3333333333333333
+2,TPL,394,Syarat diet,e5-large,7,0.14285714285714285
+2,PARA,394,Syarat diet,e5-large,10,0.1
+2,TPL,423,Skrining,e5-large,6,0.16666666666666666
+2,PARA,423,Skrining,e5-large,3,0.3333333333333333
+2,TPL,424,Status gizi,e5-large,22,0.045454545454545456
+2,PARA,424,Status gizi,e5-large,18,0.05555555555555555
+2,TPL,425,Biokimia,e5-large,13,0.07692307692307693
+2,PARA,425,Biokimia,e5-large,6,0.16666666666666666
+2,TPL,426,PES,e5-large,9,0.1111111111111111
+2,PARA,426,PES,e5-large,13,0.07692307692307693
+2,TPL,427,Tujuan diet,e5-large,2,0.5
+2,PARA,427,Tujuan diet,e5-large,12,0.08333333333333333
+2,TPL,428,Prinsip diet,e5-large,51,0.0196078431372549
+2,PARA,428,Prinsip diet,e5-large,61,0.01639344262295082
+2,TPL,429,Syarat diet,e5-large,1,1.0
+2,PARA,429,Syarat diet,e5-large,1,1.0
+2,TPL,430,Pedoman,e5-large,26,0.038461538461538464
+2,PARA,430,Pedoman,e5-large,27,0.037037037037037035
+2,TPL,498,Skrining,e5-large,2,0.5
+2,PARA,498,Skrining,e5-large,1,1.0
+2,TPL,499,Status gizi,e5-large,15,0.06666666666666667
+2,PARA,499,Status gizi,e5-large,7,0.14285714285714285
+2,TPL,500,Biokimia,e5-large,11,0.09090909090909091
+2,PARA,500,Biokimia,e5-large,5,0.2
+2,TPL,501,PES,e5-large,21,0.047619047619047616
+2,PARA,501,PES,e5-large,1,1.0
+2,TPL,502,Tujuan diet,e5-large,2,0.5
+2,PARA,502,Tujuan diet,e5-large,1,1.0
+2,TPL,503,Prinsip diet,e5-large,6,0.16666666666666666
+2,PARA,503,Prinsip diet,e5-large,7,0.14285714285714285
+2,TPL,504,Syarat diet,e5-large,1,1.0
+2,PARA,504,Syarat diet,e5-large,12,0.08333333333333333
+2,TPL,512,Skrining,e5-large,1,1.0
+2,PARA,512,Skrining,e5-large,1,1.0
+2,TPL,513,Status gizi,e5-large,14,0.07142857142857142
+2,PARA,513,Status gizi,e5-large,1,1.0
+2,TPL,514,Biokimia,e5-large,61,0.01639344262295082
+2,PARA,514,Biokimia,e5-large,40,0.025
+2,TPL,515,PES,e5-large,27,0.037037037037037035
+2,PARA,515,PES,e5-large,10,0.1
+2,TPL,516,Tujuan diet,e5-large,1,1.0
+2,PARA,516,Tujuan diet,e5-large,5,0.2
+2,TPL,517,Prinsip diet,e5-large,1,1.0
+2,PARA,517,Prinsip diet,e5-large,1,1.0
+2,TPL,518,Syarat diet,e5-large,3,0.3333333333333333
+2,PARA,518,Syarat diet,e5-large,45,0.022222222222222223
+2,TPL,519,Skrining,e5-large,1,1.0
+2,PARA,519,Skrining,e5-large,2,0.5
+2,TPL,520,Status gizi,e5-large,26,0.038461538461538464
+2,PARA,520,Status gizi,e5-large,3,0.3333333333333333
+2,TPL,521,Biokimia,e5-large,34,0.029411764705882353
+2,PARA,521,Biokimia,e5-large,13,0.07692307692307693
+2,TPL,522,PES,e5-large,4,0.25
+2,PARA,522,PES,e5-large,6,0.16666666666666666
+2,TPL,523,Tujuan diet,e5-large,8,0.125
+2,PARA,523,Tujuan diet,e5-large,6,0.16666666666666666
+2,TPL,524,Prinsip diet,e5-large,33,0.030303030303030304
+2,PARA,524,Prinsip diet,e5-large,39,0.02564102564102564
+2,TPL,525,Syarat diet,e5-large,6,0.16666666666666666
+2,PARA,525,Syarat diet,e5-large,11,0.09090909090909091
+2,TPL,540,Skrining,e5-large,23,0.043478260869565216
+2,PARA,540,Skrining,e5-large,21,0.047619047619047616
+2,TPL,541,Status gizi,e5-large,131,0.007633587786259542
+2,PARA,541,Status gizi,e5-large,133,0.007518796992481203
+2,TPL,542,Biokimia,e5-large,18,0.05555555555555555
+2,PARA,542,Biokimia,e5-large,4,0.25
+2,TPL,543,PES,e5-large,11,0.09090909090909091
+2,PARA,543,PES,e5-large,16,0.0625
+2,TPL,544,Tujuan diet,e5-large,24,0.041666666666666664
+2,PARA,544,Tujuan diet,e5-large,23,0.043478260869565216
+2,TPL,545,Prinsip diet,e5-large,92,0.010869565217391304
+2,PARA,545,Prinsip diet,e5-large,72,0.013888888888888888
+2,TPL,546,Syarat diet,e5-large,2,0.5
+2,PARA,546,Syarat diet,e5-large,1,1.0
+2,TPL,640,Skrining,e5-large,14,0.07142857142857142
+2,PARA,640,Skrining,e5-large,11,0.09090909090909091
+2,TPL,641,Status gizi,e5-large,21,0.047619047619047616
+2,PARA,641,Status gizi,e5-large,25,0.04
+2,TPL,642,Biokimia,e5-large,18,0.05555555555555555
+2,PARA,642,Biokimia,e5-large,33,0.030303030303030304
+2,TPL,643,PES,e5-large,1,1.0
+2,PARA,643,PES,e5-large,1,1.0
+2,TPL,644,Tujuan diet,e5-large,8,0.125
+2,PARA,644,Tujuan diet,e5-large,1,1.0
+2,TPL,645,Prinsip diet,e5-large,25,0.04
+2,PARA,645,Prinsip diet,e5-large,27,0.037037037037037035
+2,TPL,646,Syarat diet,e5-large,25,0.04
+2,PARA,646,Syarat diet,e5-large,6,0.16666666666666666
+2,TPL,647,Pedoman,e5-large,27,0.037037037037037035
+2,PARA,647,Pedoman,e5-large,10,0.1
+2,TPL,656,Skrining,e5-large,1,1.0
+2,PARA,656,Skrining,e5-large,1,1.0
+2,TPL,657,Status gizi,e5-large,39,0.02564102564102564
+2,PARA,657,Status gizi,e5-large,43,0.023255813953488372
+2,TPL,658,Biokimia,e5-large,3,0.3333333333333333
+2,PARA,658,Biokimia,e5-large,1,1.0
+2,TPL,659,PES,e5-large,69,0.014492753623188406
+2,PARA,659,PES,e5-large,49,0.02040816326530612
+2,TPL,660,Tujuan diet,e5-large,1,1.0
+2,PARA,660,Tujuan diet,e5-large,1,1.0
+2,TPL,661,Prinsip diet,e5-large,45,0.022222222222222223
+2,PARA,661,Prinsip diet,e5-large,35,0.02857142857142857
+2,TPL,662,Syarat diet,e5-large,1,1.0
+2,PARA,662,Syarat diet,e5-large,4,0.25
+2,TPL,663,Pedoman,e5-large,75,0.013333333333333334
+2,PARA,663,Pedoman,e5-large,43,0.023255813953488372
+2,TPL,695,Skrining,e5-large,6,0.16666666666666666
+2,PARA,695,Skrining,e5-large,3,0.3333333333333333
+2,TPL,696,Status gizi,e5-large,29,0.034482758620689655
+2,PARA,696,Status gizi,e5-large,25,0.04
+2,TPL,697,Biokimia,e5-large,12,0.08333333333333333
+2,PARA,697,Biokimia,e5-large,8,0.125
+2,TPL,698,PES,e5-large,6,0.16666666666666666
+2,PARA,698,PES,e5-large,6,0.16666666666666666
+2,TPL,699,Tujuan diet,e5-large,1,1.0
+2,PARA,699,Tujuan diet,e5-large,1,1.0
+2,TPL,700,Prinsip diet,e5-large,1,1.0
+2,PARA,700,Prinsip diet,e5-large,1,1.0
+2,TPL,701,Syarat diet,e5-large,1,1.0
+2,PARA,701,Syarat diet,e5-large,1,1.0
+2,TPL,736,Skrining,e5-large,5,0.2
+2,PARA,736,Skrining,e5-large,5,0.2
+2,TPL,737,Status gizi,e5-large,11,0.09090909090909091
+2,PARA,737,Status gizi,e5-large,7,0.14285714285714285
+2,TPL,738,Biokimia,e5-large,6,0.16666666666666666
+2,PARA,738,Biokimia,e5-large,13,0.07692307692307693
+2,TPL,739,PES,e5-large,11,0.09090909090909091
+2,PARA,739,PES,e5-large,10,0.1
+2,TPL,740,Tujuan diet,e5-large,3,0.3333333333333333
+2,PARA,740,Tujuan diet,e5-large,5,0.2
+2,TPL,741,Prinsip diet,e5-large,65,0.015384615384615385
+2,PARA,741,Prinsip diet,e5-large,27,0.037037037037037035
+2,TPL,742,Syarat diet,e5-large,12,0.08333333333333333
+2,PARA,742,Syarat diet,e5-large,16,0.0625
+2,TPL,757,Skrining,e5-large,1,1.0
+2,PARA,757,Skrining,e5-large,1,1.0
+2,TPL,758,Status gizi,e5-large,92,0.010869565217391304
+2,PARA,758,Status gizi,e5-large,89,0.011235955056179775
+2,TPL,759,Biokimia,e5-large,27,0.037037037037037035
+2,PARA,759,Biokimia,e5-large,8,0.125
+2,TPL,760,PES,e5-large,14,0.07142857142857142
+2,PARA,760,PES,e5-large,10,0.1
+2,TPL,761,Tujuan diet,e5-large,4,0.25
+2,PARA,761,Tujuan diet,e5-large,1,1.0
+2,TPL,762,Prinsip diet,e5-large,11,0.09090909090909091
+2,PARA,762,Prinsip diet,e5-large,14,0.07142857142857142
+2,TPL,763,Syarat diet,e5-large,32,0.03125
+2,PARA,763,Syarat diet,e5-large,21,0.047619047619047616
+2,TPL,821,Skrining,e5-large,1,1.0
+2,PARA,821,Skrining,e5-large,1,1.0
+2,TPL,822,Status gizi,e5-large,8,0.125
+2,PARA,822,Status gizi,e5-large,5,0.2
+2,TPL,823,Biokimia,e5-large,28,0.03571428571428571
+2,PARA,823,Biokimia,e5-large,14,0.07142857142857142
+2,TPL,824,PES,e5-large,21,0.047619047619047616
+2,PARA,824,PES,e5-large,20,0.05
+2,TPL,825,Tujuan diet,e5-large,5,0.2
+2,PARA,825,Tujuan diet,e5-large,4,0.25
+2,TPL,826,Prinsip diet,e5-large,40,0.025
+2,PARA,826,Prinsip diet,e5-large,56,0.017857142857142856
+2,TPL,827,Syarat diet,e5-large,30,0.03333333333333333
+2,PARA,827,Syarat diet,e5-large,35,0.02857142857142857
+2,TPL,848,Skrining,e5-large,1,1.0
+2,PARA,848,Skrining,e5-large,1,1.0
+2,TPL,849,Status gizi,e5-large,11,0.09090909090909091
+2,PARA,849,Status gizi,e5-large,2,0.5
+2,TPL,850,Biokimia,e5-large,8,0.125
+2,PARA,850,Biokimia,e5-large,3,0.3333333333333333
+2,TPL,851,PES,e5-large,20,0.05
+2,PARA,851,PES,e5-large,11,0.09090909090909091
+2,TPL,852,Tujuan diet,e5-large,6,0.16666666666666666
+2,PARA,852,Tujuan diet,e5-large,1,1.0
+2,TPL,853,Prinsip diet,e5-large,82,0.012195121951219513
+2,PARA,853,Prinsip diet,e5-large,94,0.010638297872340425
+2,TPL,854,Syarat diet,e5-large,3,0.3333333333333333
+2,PARA,854,Syarat diet,e5-large,19,0.05263157894736842
+3,TPL,14,Skrining,e5-large,15,0.06666666666666667
+3,PARA,14,Skrining,e5-large,16,0.0625
+3,TPL,15,Status gizi,e5-large,31,0.03225806451612903
+3,PARA,15,Status gizi,e5-large,38,0.02631578947368421
+3,TPL,16,Biokimia,e5-large,43,0.023255813953488372
+3,PARA,16,Biokimia,e5-large,48,0.020833333333333332
+3,TPL,17,PES,e5-large,15,0.06666666666666667
+3,PARA,17,PES,e5-large,8,0.125
+3,TPL,18,Tujuan diet,e5-large,19,0.05263157894736842
+3,PARA,18,Tujuan diet,e5-large,8,0.125
+3,TPL,19,Prinsip diet,e5-large,133,0.007518796992481203
+3,PARA,19,Prinsip diet,e5-large,131,0.007633587786259542
+3,TPL,20,Syarat diet,e5-large,45,0.022222222222222223
+3,PARA,20,Syarat diet,e5-large,29,0.034482758620689655
+3,TPL,28,Skrining,e5-large,3,0.3333333333333333
+3,PARA,28,Skrining,e5-large,3,0.3333333333333333
+3,TPL,29,Status gizi,e5-large,13,0.07692307692307693
+3,PARA,29,Status gizi,e5-large,16,0.0625
+3,TPL,30,Biokimia,e5-large,39,0.02564102564102564
+3,PARA,30,Biokimia,e5-large,28,0.03571428571428571
+3,TPL,31,PES,e5-large,3,0.3333333333333333
+3,PARA,31,PES,e5-large,19,0.05263157894736842
+3,TPL,32,Tujuan diet,e5-large,34,0.029411764705882353
+3,PARA,32,Tujuan diet,e5-large,22,0.045454545454545456
+3,TPL,33,Prinsip diet,e5-large,24,0.041666666666666664
+3,PARA,33,Prinsip diet,e5-large,24,0.041666666666666664
+3,TPL,34,Syarat diet,e5-large,33,0.030303030303030304
+3,PARA,34,Syarat diet,e5-large,39,0.02564102564102564
+3,TPL,35,Skrining,e5-large,4,0.25
+3,PARA,35,Skrining,e5-large,5,0.2
+3,TPL,36,Status gizi,e5-large,10,0.1
+3,PARA,36,Status gizi,e5-large,2,0.5
+3,TPL,37,Biokimia,e5-large,60,0.016666666666666666
+3,PARA,37,Biokimia,e5-large,12,0.08333333333333333
+3,TPL,38,PES,e5-large,12,0.08333333333333333
+3,PARA,38,PES,e5-large,3,0.3333333333333333
+3,TPL,39,Tujuan diet,e5-large,3,0.3333333333333333
+3,PARA,39,Tujuan diet,e5-large,3,0.3333333333333333
+3,TPL,40,Prinsip diet,e5-large,9,0.1111111111111111
+3,PARA,40,Prinsip diet,e5-large,5,0.2
+3,TPL,41,Syarat diet,e5-large,108,0.009259259259259259
+3,PARA,41,Syarat diet,e5-large,106,0.009433962264150943
+3,TPL,70,Skrining,e5-large,13,0.07692307692307693
+3,PARA,70,Skrining,e5-large,24,0.041666666666666664
+3,TPL,71,Status gizi,e5-large,22,0.045454545454545456
+3,PARA,71,Status gizi,e5-large,5,0.2
+3,TPL,72,Biokimia,e5-large,11,0.09090909090909091
+3,PARA,72,Biokimia,e5-large,20,0.05
+3,TPL,73,PES,e5-large,8,0.125
+3,PARA,73,PES,e5-large,4,0.25
+3,TPL,74,Tujuan diet,e5-large,1,1.0
+3,PARA,74,Tujuan diet,e5-large,3,0.3333333333333333
+3,TPL,75,Prinsip diet,e5-large,13,0.07692307692307693
+3,PARA,75,Prinsip diet,e5-large,24,0.041666666666666664
+3,TPL,76,Syarat diet,e5-large,4,0.25
+3,PARA,76,Syarat diet,e5-large,5,0.2
+3,TPL,125,Skrining,e5-large,8,0.125
+3,PARA,125,Skrining,e5-large,13,0.07692307692307693
+3,TPL,126,Status gizi,e5-large,14,0.07142857142857142
+3,PARA,126,Status gizi,e5-large,4,0.25
+3,TPL,127,Biokimia,e5-large,9,0.1111111111111111
+3,PARA,127,Biokimia,e5-large,6,0.16666666666666666
+3,TPL,128,PES,e5-large,2,0.5
+3,PARA,128,PES,e5-large,11,0.09090909090909091
+3,TPL,129,Tujuan diet,e5-large,7,0.14285714285714285
+3,PARA,129,Tujuan diet,e5-large,12,0.08333333333333333
+3,TPL,130,Prinsip diet,e5-large,19,0.05263157894736842
+3,PARA,130,Prinsip diet,e5-large,36,0.027777777777777776
+3,TPL,131,Syarat diet,e5-large,15,0.06666666666666667
+3,PARA,131,Syarat diet,e5-large,43,0.023255813953488372
+3,TPL,162,Skrining,e5-large,75,0.013333333333333334
+3,PARA,162,Skrining,e5-large,52,0.019230769230769232
+3,TPL,163,Status gizi,e5-large,21,0.047619047619047616
+3,PARA,163,Status gizi,e5-large,24,0.041666666666666664
+3,TPL,164,Biokimia,e5-large,16,0.0625
+3,PARA,164,Biokimia,e5-large,13,0.07692307692307693
+3,TPL,165,PES,e5-large,4,0.25
+3,PARA,165,PES,e5-large,2,0.5
+3,TPL,166,Tujuan diet,e5-large,1,1.0
+3,PARA,166,Tujuan diet,e5-large,1,1.0
+3,TPL,167,Prinsip diet,e5-large,2,0.5
+3,PARA,167,Prinsip diet,e5-large,11,0.09090909090909091
+3,TPL,168,Syarat diet,e5-large,4,0.25
+3,PARA,168,Syarat diet,e5-large,3,0.3333333333333333
+3,TPL,206,Skrining,e5-large,11,0.09090909090909091
+3,PARA,206,Skrining,e5-large,10,0.1
+3,TPL,207,Status gizi,e5-large,11,0.09090909090909091
+3,PARA,207,Status gizi,e5-large,25,0.04
+3,TPL,208,Biokimia,e5-large,8,0.125
+3,PARA,208,Biokimia,e5-large,33,0.030303030303030304
+3,TPL,209,PES,e5-large,14,0.07142857142857142
+3,PARA,209,PES,e5-large,2,0.5
+3,TPL,210,Tujuan diet,e5-large,16,0.0625
+3,PARA,210,Tujuan diet,e5-large,7,0.14285714285714285
+3,TPL,211,Prinsip diet,e5-large,22,0.045454545454545456
+3,PARA,211,Prinsip diet,e5-large,26,0.038461538461538464
+3,TPL,212,Syarat diet,e5-large,4,0.25
+3,PARA,212,Syarat diet,e5-large,4,0.25
+3,TPL,236,Skrining,e5-large,2,0.5
+3,PARA,236,Skrining,e5-large,2,0.5
+3,TPL,237,Status gizi,e5-large,28,0.03571428571428571
+3,PARA,237,Status gizi,e5-large,6,0.16666666666666666
+3,TPL,238,Biokimia,e5-large,10,0.1
+3,PARA,238,Biokimia,e5-large,7,0.14285714285714285
+3,TPL,239,PES,e5-large,3,0.3333333333333333
+3,PARA,239,PES,e5-large,5,0.2
+3,TPL,240,Tujuan diet,e5-large,7,0.14285714285714285
+3,PARA,240,Tujuan diet,e5-large,2,0.5
+3,TPL,241,Prinsip diet,e5-large,8,0.125
+3,PARA,241,Prinsip diet,e5-large,8,0.125
+3,TPL,242,Syarat diet,e5-large,23,0.043478260869565216
+3,PARA,242,Syarat diet,e5-large,15,0.06666666666666667
+3,TPL,279,Skrining,e5-large,1,1.0
+3,PARA,279,Skrining,e5-large,1,1.0
+3,TPL,280,Status gizi,e5-large,18,0.05555555555555555
+3,PARA,280,Status gizi,e5-large,11,0.09090909090909091
+3,TPL,281,Biokimia,e5-large,68,0.014705882352941176
+3,PARA,281,Biokimia,e5-large,51,0.0196078431372549
+3,TPL,282,PES,e5-large,2,0.5
+3,PARA,282,PES,e5-large,21,0.047619047619047616
+3,TPL,283,Tujuan diet,e5-large,7,0.14285714285714285
+3,PARA,283,Tujuan diet,e5-large,24,0.041666666666666664
+3,TPL,284,Prinsip diet,e5-large,17,0.058823529411764705
+3,PARA,284,Prinsip diet,e5-large,17,0.058823529411764705
+3,TPL,285,Syarat diet,e5-large,5,0.2
+3,PARA,285,Syarat diet,e5-large,13,0.07692307692307693
+3,TPL,286,Skrining,e5-large,7,0.14285714285714285
+3,PARA,286,Skrining,e5-large,1,1.0
+3,TPL,287,Status gizi,e5-large,6,0.16666666666666666
+3,PARA,287,Status gizi,e5-large,4,0.25
+3,TPL,288,Biokimia,e5-large,11,0.09090909090909091
+3,PARA,288,Biokimia,e5-large,19,0.05263157894736842
+3,TPL,289,PES,e5-large,21,0.047619047619047616
+3,PARA,289,PES,e5-large,14,0.07142857142857142
+3,TPL,290,Tujuan diet,e5-large,7,0.14285714285714285
+3,PARA,290,Tujuan diet,e5-large,10,0.1
+3,TPL,291,Prinsip diet,e5-large,6,0.16666666666666666
+3,PARA,291,Prinsip diet,e5-large,15,0.06666666666666667
+3,TPL,292,Syarat diet,e5-large,46,0.021739130434782608
+3,PARA,292,Syarat diet,e5-large,46,0.021739130434782608
+3,TPL,438,Skrining,e5-large,3,0.3333333333333333
+3,PARA,438,Skrining,e5-large,2,0.5
+3,TPL,439,Status gizi,e5-large,16,0.0625
+3,PARA,439,Status gizi,e5-large,18,0.05555555555555555
+3,TPL,440,Biokimia,e5-large,6,0.16666666666666666
+3,PARA,440,Biokimia,e5-large,15,0.06666666666666667
+3,TPL,441,PES,e5-large,25,0.04
+3,PARA,441,PES,e5-large,45,0.022222222222222223
+3,TPL,442,Tujuan diet,e5-large,3,0.3333333333333333
+3,PARA,442,Tujuan diet,e5-large,17,0.058823529411764705
+3,TPL,443,Prinsip diet,e5-large,14,0.07142857142857142
+3,PARA,443,Prinsip diet,e5-large,3,0.3333333333333333
+3,TPL,444,Syarat diet,e5-large,3,0.3333333333333333
+3,PARA,444,Syarat diet,e5-large,13,0.07692307692307693
+3,TPL,519,Skrining,e5-large,1,1.0
+3,PARA,519,Skrining,e5-large,3,0.3333333333333333
+3,TPL,520,Status gizi,e5-large,26,0.038461538461538464
+3,PARA,520,Status gizi,e5-large,3,0.3333333333333333
+3,TPL,521,Biokimia,e5-large,34,0.029411764705882353
+3,PARA,521,Biokimia,e5-large,11,0.09090909090909091
+3,TPL,522,PES,e5-large,4,0.25
+3,PARA,522,PES,e5-large,2,0.5
+3,TPL,523,Tujuan diet,e5-large,8,0.125
+3,PARA,523,Tujuan diet,e5-large,16,0.0625
+3,TPL,524,Prinsip diet,e5-large,33,0.030303030303030304
+3,PARA,524,Prinsip diet,e5-large,29,0.034482758620689655
+3,TPL,525,Syarat diet,e5-large,6,0.16666666666666666
+3,PARA,525,Syarat diet,e5-large,4,0.25
+3,TPL,526,Skrining,e5-large,23,0.043478260869565216
+3,PARA,526,Skrining,e5-large,22,0.045454545454545456
+3,TPL,527,Status gizi,e5-large,48,0.020833333333333332
+3,PARA,527,Status gizi,e5-large,70,0.014285714285714285
+3,TPL,528,Biokimia,e5-large,82,0.012195121951219513
+3,PARA,528,Biokimia,e5-large,112,0.008928571428571428
+3,TPL,529,PES,e5-large,15,0.06666666666666667
+3,PARA,529,PES,e5-large,13,0.07692307692307693
+3,TPL,530,Tujuan diet,e5-large,1,1.0
+3,PARA,530,Tujuan diet,e5-large,3,0.3333333333333333
+3,TPL,531,Prinsip diet,e5-large,20,0.05
+3,PARA,531,Prinsip diet,e5-large,104,0.009615384615384616
+3,TPL,532,Syarat diet,e5-large,1,1.0
+3,PARA,532,Syarat diet,e5-large,1,1.0
+3,TPL,554,Skrining,e5-large,1,1.0
+3,PARA,554,Skrining,e5-large,1,1.0
+3,TPL,555,Status gizi,e5-large,16,0.0625
+3,PARA,555,Status gizi,e5-large,17,0.058823529411764705
+3,TPL,556,Biokimia,e5-large,45,0.022222222222222223
+3,PARA,556,Biokimia,e5-large,14,0.07142857142857142
+3,TPL,557,PES,e5-large,42,0.023809523809523808
+3,PARA,557,PES,e5-large,24,0.041666666666666664
+3,TPL,558,Tujuan diet,e5-large,4,0.25
+3,PARA,558,Tujuan diet,e5-large,1,1.0
+3,TPL,559,Prinsip diet,e5-large,26,0.038461538461538464
+3,PARA,559,Prinsip diet,e5-large,104,0.009615384615384616
+3,TPL,560,Syarat diet,e5-large,13,0.07692307692307693
+3,PARA,560,Syarat diet,e5-large,20,0.05
+3,TPL,582,Skrining,e5-large,3,0.3333333333333333
+3,PARA,582,Skrining,e5-large,3,0.3333333333333333
+3,TPL,583,Status gizi,e5-large,22,0.045454545454545456
+3,PARA,583,Status gizi,e5-large,26,0.038461538461538464
+3,TPL,584,Biokimia,e5-large,5,0.2
+3,PARA,584,Biokimia,e5-large,6,0.16666666666666666
+3,TPL,585,PES,e5-large,6,0.16666666666666666
+3,PARA,585,PES,e5-large,4,0.25
+3,TPL,586,Tujuan diet,e5-large,1,1.0
+3,PARA,586,Tujuan diet,e5-large,4,0.25
+3,TPL,587,Prinsip diet,e5-large,1,1.0
+3,PARA,587,Prinsip diet,e5-large,1,1.0
+3,TPL,588,Syarat diet,e5-large,51,0.0196078431372549
+3,PARA,588,Syarat diet,e5-large,112,0.008928571428571428
+3,TPL,625,Skrining,e5-large,1,1.0
+3,PARA,625,Skrining,e5-large,4,0.25
+3,TPL,626,Status gizi,e5-large,1,1.0
+3,PARA,626,Status gizi,e5-large,1,1.0
+3,TPL,627,Biokimia,e5-large,9,0.1111111111111111
+3,PARA,627,Biokimia,e5-large,9,0.1111111111111111
+3,TPL,628,PES,e5-large,27,0.037037037037037035
+3,PARA,628,PES,e5-large,4,0.25
+3,TPL,629,Tujuan diet,e5-large,5,0.2
+3,PARA,629,Tujuan diet,e5-large,3,0.3333333333333333
+3,TPL,630,Prinsip diet,e5-large,23,0.043478260869565216
+3,PARA,630,Prinsip diet,e5-large,30,0.03333333333333333
+3,TPL,631,Syarat diet,e5-large,21,0.047619047619047616
+3,PARA,631,Syarat diet,e5-large,10,0.1
+3,TPL,672,Skrining,e5-large,4,0.25
+3,PARA,672,Skrining,e5-large,2,0.5
+3,TPL,673,Status gizi,e5-large,9,0.1111111111111111
+3,PARA,673,Status gizi,e5-large,3,0.3333333333333333
+3,TPL,674,Biokimia,e5-large,9,0.1111111111111111
+3,PARA,674,Biokimia,e5-large,26,0.038461538461538464
+3,TPL,675,PES,e5-large,5,0.2
+3,PARA,675,PES,e5-large,3,0.3333333333333333
+3,TPL,676,Tujuan diet,e5-large,12,0.08333333333333333
+3,PARA,676,Tujuan diet,e5-large,27,0.037037037037037035
+3,TPL,677,Prinsip diet,e5-large,4,0.25
+3,PARA,677,Prinsip diet,e5-large,4,0.25
+3,TPL,678,Syarat diet,e5-large,2,0.5
+3,PARA,678,Syarat diet,e5-large,2,0.5
+3,TPL,687,Skrining,e5-large,26,0.038461538461538464
+3,PARA,687,Skrining,e5-large,36,0.027777777777777776
+3,TPL,688,Status gizi,e5-large,54,0.018518518518518517
+3,PARA,688,Status gizi,e5-large,65,0.015384615384615385
+3,TPL,689,Biokimia,e5-large,22,0.045454545454545456
+3,PARA,689,Biokimia,e5-large,21,0.047619047619047616
+3,TPL,690,PES,e5-large,25,0.04
+3,PARA,690,PES,e5-large,12,0.08333333333333333
+3,TPL,691,Tujuan diet,e5-large,10,0.1
+3,PARA,691,Tujuan diet,e5-large,7,0.14285714285714285
+3,TPL,692,Prinsip diet,e5-large,2,0.5
+3,PARA,692,Prinsip diet,e5-large,3,0.3333333333333333
+3,TPL,693,Syarat diet,e5-large,1,1.0
+3,PARA,693,Syarat diet,e5-large,1,1.0
+3,TPL,694,Pedoman,e5-large,48,0.020833333333333332
+3,PARA,694,Pedoman,e5-large,41,0.024390243902439025
+3,TPL,730,Skrining,e5-large,2,0.5
+3,PARA,730,Skrining,e5-large,2,0.5
+3,TPL,731,Status gizi,e5-large,18,0.05555555555555555
+3,PARA,731,Status gizi,e5-large,11,0.09090909090909091
+3,TPL,732,PES,e5-large,16,0.0625
+3,PARA,732,PES,e5-large,6,0.16666666666666666
+3,TPL,733,Tujuan diet,e5-large,14,0.07142857142857142
+3,PARA,733,Tujuan diet,e5-large,23,0.043478260869565216
+3,TPL,734,Prinsip diet,e5-large,2,0.5
+3,PARA,734,Prinsip diet,e5-large,4,0.25
+3,TPL,735,Syarat diet,e5-large,2,0.5
+3,PARA,735,Syarat diet,e5-large,2,0.5
+3,TPL,743,Skrining,e5-large,2,0.5
+3,PARA,743,Skrining,e5-large,3,0.3333333333333333
+3,TPL,744,Status gizi,e5-large,51,0.0196078431372549
+3,PARA,744,Status gizi,e5-large,33,0.030303030303030304
+3,TPL,745,Biokimia,e5-large,39,0.02564102564102564
+3,PARA,745,Biokimia,e5-large,128,0.0078125
+3,TPL,746,PES,e5-large,8,0.125
+3,PARA,746,PES,e5-large,2,0.5
+3,TPL,747,Tujuan diet,e5-large,12,0.08333333333333333
+3,PARA,747,Tujuan diet,e5-large,5,0.2
+3,TPL,748,Prinsip diet,e5-large,9,0.1111111111111111
+3,PARA,748,Prinsip diet,e5-large,59,0.01694915254237288
+3,TPL,749,Syarat diet,e5-large,3,0.3333333333333333
+3,PARA,749,Syarat diet,e5-large,4,0.25
+3,TPL,834,Skrining,e5-large,4,0.25
+3,PARA,834,Skrining,e5-large,3,0.3333333333333333
+3,TPL,835,Status gizi,e5-large,6,0.16666666666666666
+3,PARA,835,Status gizi,e5-large,17,0.058823529411764705
+3,TPL,836,Biokimia,e5-large,15,0.06666666666666667
+3,PARA,836,Biokimia,e5-large,18,0.05555555555555555
+3,TPL,837,PES,e5-large,35,0.02857142857142857
+3,PARA,837,PES,e5-large,30,0.03333333333333333
+3,TPL,838,Tujuan diet,e5-large,1,1.0
+3,PARA,838,Tujuan diet,e5-large,1,1.0
+3,TPL,839,Prinsip diet,e5-large,39,0.02564102564102564
+3,PARA,839,Prinsip diet,e5-large,41,0.024390243902439025
+3,TPL,840,Syarat diet,e5-large,10,0.1
+3,PARA,840,Syarat diet,e5-large,9,0.1111111111111111
+3,TPL,855,Skrining,e5-large,2,0.5
+3,PARA,855,Skrining,e5-large,1,1.0
+3,TPL,856,Status gizi,e5-large,24,0.041666666666666664
+3,PARA,856,Status gizi,e5-large,3,0.3333333333333333
+3,TPL,857,Biokimia,e5-large,22,0.045454545454545456
+3,PARA,857,Biokimia,e5-large,41,0.024390243902439025
+3,TPL,858,PES,e5-large,14,0.07142857142857142
+3,PARA,858,PES,e5-large,22,0.045454545454545456
+3,TPL,859,Tujuan diet,e5-large,1,1.0
+3,PARA,859,Tujuan diet,e5-large,2,0.5
+3,TPL,860,Prinsip diet,e5-large,2,0.5
+3,PARA,860,Prinsip diet,e5-large,1,1.0
+3,TPL,861,Syarat diet,e5-large,5,0.2
+3,PARA,861,Syarat diet,e5-large,3,0.3333333333333333
+3,TPL,869,Skrining,e5-large,3,0.3333333333333333
+3,PARA,869,Skrining,e5-large,4,0.25
+3,TPL,870,Status gizi,e5-large,67,0.014925373134328358
+3,PARA,870,Status gizi,e5-large,68,0.014705882352941176
+3,TPL,871,Biokimia,e5-large,1,1.0
+3,PARA,871,Biokimia,e5-large,1,1.0
+3,TPL,872,PES,e5-large,23,0.043478260869565216
+3,PARA,872,PES,e5-large,4,0.25
+3,TPL,873,Tujuan diet,e5-large,15,0.06666666666666667
+3,PARA,873,Tujuan diet,e5-large,17,0.058823529411764705
+3,TPL,874,Prinsip diet,e5-large,4,0.25
+3,PARA,874,Prinsip diet,e5-large,2,0.5
+3,TPL,875,Syarat diet,e5-large,1,1.0
+3,PARA,875,Syarat diet,e5-large,2,0.5
+3,TPL,897,Skrining,e5-large,2,0.5
+3,PARA,897,Skrining,e5-large,1,1.0
+3,TPL,898,Status gizi,e5-large,30,0.03333333333333333
+3,PARA,898,Status gizi,e5-large,20,0.05
+3,TPL,899,Biokimia,e5-large,5,0.2
+3,PARA,899,Biokimia,e5-large,1,1.0
+3,TPL,900,PES,e5-large,39,0.02564102564102564
+3,PARA,900,PES,e5-large,90,0.011111111111111112
+3,TPL,901,Tujuan diet,e5-large,23,0.043478260869565216
+3,PARA,901,Tujuan diet,e5-large,30,0.03333333333333333
+3,TPL,902,Prinsip diet,e5-large,12,0.08333333333333333
+3,PARA,902,Prinsip diet,e5-large,11,0.09090909090909091
+3,TPL,903,Syarat diet,e5-large,1,1.0
+3,PARA,903,Syarat diet,e5-large,1,1.0
+1,TPL,14,Skrining,bge-m3,6,0.16666666666666666
+1,PARA,14,Skrining,bge-m3,4,0.25
+1,TPL,15,Status gizi,bge-m3,44,0.022727272727272728
+1,PARA,15,Status gizi,bge-m3,11,0.09090909090909091
+1,TPL,16,Biokimia,bge-m3,36,0.027777777777777776
+1,PARA,16,Biokimia,bge-m3,8,0.125
+1,TPL,17,PES,bge-m3,16,0.0625
+1,PARA,17,PES,bge-m3,14,0.07142857142857142
+1,TPL,18,Tujuan diet,bge-m3,2,0.5
+1,PARA,18,Tujuan diet,bge-m3,2,0.5
+1,TPL,19,Prinsip diet,bge-m3,102,0.00980392156862745
+1,PARA,19,Prinsip diet,bge-m3,108,0.009259259259259259
+1,TPL,20,Syarat diet,bge-m3,89,0.011235955056179775
+1,PARA,20,Syarat diet,bge-m3,65,0.015384615384615385
+1,TPL,21,Skrining,bge-m3,66,0.015151515151515152
+1,PARA,21,Skrining,bge-m3,70,0.014285714285714285
+1,TPL,22,Status gizi,bge-m3,2,0.5
+1,PARA,22,Status gizi,bge-m3,2,0.5
+1,TPL,23,Biokimia,bge-m3,39,0.02564102564102564
+1,PARA,23,Biokimia,bge-m3,52,0.019230769230769232
+1,TPL,24,PES,bge-m3,5,0.2
+1,PARA,24,PES,bge-m3,9,0.1111111111111111
+1,TPL,25,Tujuan diet,bge-m3,1,1.0
+1,PARA,25,Tujuan diet,bge-m3,1,1.0
+1,TPL,26,Prinsip diet,bge-m3,19,0.05263157894736842
+1,PARA,26,Prinsip diet,bge-m3,6,0.16666666666666666
+1,TPL,27,Syarat diet,bge-m3,2,0.5
+1,PARA,27,Syarat diet,bge-m3,1,1.0
+1,TPL,63,Skrining,bge-m3,4,0.25
+1,PARA,63,Skrining,bge-m3,3,0.3333333333333333
+1,TPL,64,Status gizi,bge-m3,38,0.02631578947368421
+1,PARA,64,Status gizi,bge-m3,45,0.022222222222222223
+1,TPL,65,Biokimia,bge-m3,5,0.2
+1,PARA,65,Biokimia,bge-m3,45,0.022222222222222223
+1,TPL,66,PES,bge-m3,3,0.3333333333333333
+1,PARA,66,PES,bge-m3,1,1.0
+1,TPL,67,Tujuan diet,bge-m3,4,0.25
+1,PARA,67,Tujuan diet,bge-m3,4,0.25
+1,TPL,68,Prinsip diet,bge-m3,3,0.3333333333333333
+1,PARA,68,Prinsip diet,bge-m3,2,0.5
+1,TPL,69,Syarat diet,bge-m3,13,0.07692307692307693
+1,PARA,69,Syarat diet,bge-m3,2,0.5
+1,TPL,104,Skrining,bge-m3,3,0.3333333333333333
+1,PARA,104,Skrining,bge-m3,7,0.14285714285714285
+1,TPL,105,Status gizi,bge-m3,119,0.008403361344537815
+1,PARA,105,Status gizi,bge-m3,130,0.007692307692307693
+1,TPL,106,Biokimia,bge-m3,1,1.0
+1,PARA,106,Biokimia,bge-m3,1,1.0
+1,TPL,107,PES,bge-m3,2,0.5
+1,PARA,107,PES,bge-m3,1,1.0
+1,TPL,108,Tujuan diet,bge-m3,8,0.125
+1,PARA,108,Tujuan diet,bge-m3,11,0.09090909090909091
+1,TPL,109,Prinsip diet,bge-m3,25,0.04
+1,PARA,109,Prinsip diet,bge-m3,44,0.022727272727272728
+1,TPL,110,Syarat diet,bge-m3,35,0.02857142857142857
+1,PARA,110,Syarat diet,bge-m3,9,0.1111111111111111
+1,TPL,118,Skrining,bge-m3,6,0.16666666666666666
+1,PARA,118,Skrining,bge-m3,6,0.16666666666666666
+1,TPL,119,Status gizi,bge-m3,61,0.01639344262295082
+1,PARA,119,Status gizi,bge-m3,59,0.01694915254237288
+1,TPL,120,Biokimia,bge-m3,35,0.02857142857142857
+1,PARA,120,Biokimia,bge-m3,13,0.07692307692307693
+1,TPL,121,PES,bge-m3,3,0.3333333333333333
+1,PARA,121,PES,bge-m3,4,0.25
+1,TPL,122,Tujuan diet,bge-m3,2,0.5
+1,PARA,122,Tujuan diet,bge-m3,2,0.5
+1,TPL,123,Prinsip diet,bge-m3,3,0.3333333333333333
+1,PARA,123,Prinsip diet,bge-m3,1,1.0
+1,TPL,124,Syarat diet,bge-m3,20,0.05
+1,PARA,124,Syarat diet,bge-m3,5,0.2
+1,TPL,176,Skrining,bge-m3,1,1.0
+1,PARA,176,Skrining,bge-m3,1,1.0
+1,TPL,177,Status gizi,bge-m3,101,0.009900990099009901
+1,PARA,177,Status gizi,bge-m3,81,0.012345679012345678
+1,TPL,178,Biokimia,bge-m3,60,0.016666666666666666
+1,PARA,178,Biokimia,bge-m3,32,0.03125
+1,TPL,179,PES,bge-m3,4,0.25
+1,PARA,179,PES,bge-m3,10,0.1
+1,TPL,180,Tujuan diet,bge-m3,5,0.2
+1,PARA,180,Tujuan diet,bge-m3,1,1.0
+1,TPL,181,Prinsip diet,bge-m3,4,0.25
+1,PARA,181,Prinsip diet,bge-m3,7,0.14285714285714285
+1,TPL,182,Syarat diet,bge-m3,57,0.017543859649122806
+1,PARA,182,Syarat diet,bge-m3,62,0.016129032258064516
+1,TPL,183,Pedoman,bge-m3,36,0.027777777777777776
+1,PARA,183,Pedoman,bge-m3,26,0.038461538461538464
+1,TPL,198,Skrining,bge-m3,2,0.5
+1,PARA,198,Skrining,bge-m3,2,0.5
+1,TPL,199,Status gizi,bge-m3,1,1.0
+1,PARA,199,Status gizi,bge-m3,4,0.25
+1,TPL,200,Biokimia,bge-m3,32,0.03125
+1,PARA,200,Biokimia,bge-m3,24,0.041666666666666664
+1,TPL,201,PES,bge-m3,21,0.047619047619047616
+1,PARA,201,PES,bge-m3,1,1.0
+1,TPL,202,Tujuan diet,bge-m3,9,0.1111111111111111
+1,PARA,202,Tujuan diet,bge-m3,1,1.0
+1,TPL,203,Prinsip diet,bge-m3,8,0.125
+1,PARA,203,Prinsip diet,bge-m3,12,0.08333333333333333
+1,TPL,204,Syarat diet,bge-m3,8,0.125
+1,PARA,204,Syarat diet,bge-m3,1,1.0
+1,TPL,205,Pedoman,bge-m3,10,0.1
+1,PARA,205,Pedoman,bge-m3,1,1.0
+1,TPL,213,Skrining,bge-m3,2,0.5
+1,PARA,213,Skrining,bge-m3,7,0.14285714285714285
+1,TPL,214,Status gizi,bge-m3,3,0.3333333333333333
+1,PARA,214,Status gizi,bge-m3,2,0.5
+1,TPL,215,Biokimia,bge-m3,45,0.022222222222222223
+1,PARA,215,Biokimia,bge-m3,34,0.029411764705882353
+1,TPL,216,PES,bge-m3,6,0.16666666666666666
+1,PARA,216,PES,bge-m3,6,0.16666666666666666
+1,TPL,217,Tujuan diet,bge-m3,4,0.25
+1,PARA,217,Tujuan diet,bge-m3,2,0.5
+1,TPL,218,Prinsip diet,bge-m3,5,0.2
+1,PARA,218,Prinsip diet,bge-m3,14,0.07142857142857142
+1,TPL,219,Syarat diet,bge-m3,6,0.16666666666666666
+1,PARA,219,Syarat diet,bge-m3,5,0.2
+1,TPL,300,Skrining,bge-m3,3,0.3333333333333333
+1,PARA,300,Skrining,bge-m3,1,1.0
+1,TPL,301,Status gizi,bge-m3,20,0.05
+1,PARA,301,Status gizi,bge-m3,42,0.023809523809523808
+1,TPL,302,Biokimia,bge-m3,33,0.030303030303030304
+1,PARA,302,Biokimia,bge-m3,35,0.02857142857142857
+1,TPL,303,PES,bge-m3,5,0.2
+1,PARA,303,PES,bge-m3,11,0.09090909090909091
+1,TPL,304,Tujuan diet,bge-m3,1,1.0
+1,PARA,304,Tujuan diet,bge-m3,3,0.3333333333333333
+1,TPL,305,Prinsip diet,bge-m3,14,0.07142857142857142
+1,PARA,305,Prinsip diet,bge-m3,2,0.5
+1,TPL,306,Syarat diet,bge-m3,49,0.02040816326530612
+1,PARA,306,Syarat diet,bge-m3,56,0.017857142857142856
+1,TPL,438,Skrining,bge-m3,3,0.3333333333333333
+1,PARA,438,Skrining,bge-m3,3,0.3333333333333333
+1,TPL,439,Status gizi,bge-m3,3,0.3333333333333333
+1,PARA,439,Status gizi,bge-m3,7,0.14285714285714285
+1,TPL,440,Biokimia,bge-m3,30,0.03333333333333333
+1,PARA,440,Biokimia,bge-m3,9,0.1111111111111111
+1,TPL,441,PES,bge-m3,4,0.25
+1,PARA,441,PES,bge-m3,6,0.16666666666666666
+1,TPL,442,Tujuan diet,bge-m3,2,0.5
+1,PARA,442,Tujuan diet,bge-m3,3,0.3333333333333333
+1,TPL,443,Prinsip diet,bge-m3,7,0.14285714285714285
+1,PARA,443,Prinsip diet,bge-m3,8,0.125
+1,TPL,444,Syarat diet,bge-m3,1,1.0
+1,PARA,444,Syarat diet,bge-m3,2,0.5
+1,TPL,491,Skrining,bge-m3,7,0.14285714285714285
+1,PARA,491,Skrining,bge-m3,4,0.25
+1,TPL,492,Status gizi,bge-m3,30,0.03333333333333333
+1,PARA,492,Status gizi,bge-m3,54,0.018518518518518517
+1,TPL,493,Biokimia,bge-m3,17,0.058823529411764705
+1,PARA,493,Biokimia,bge-m3,17,0.058823529411764705
+1,TPL,494,PES,bge-m3,4,0.25
+1,PARA,494,PES,bge-m3,2,0.5
+1,TPL,495,Tujuan diet,bge-m3,1,1.0
+1,PARA,495,Tujuan diet,bge-m3,2,0.5
+1,TPL,496,Prinsip diet,bge-m3,19,0.05263157894736842
+1,PARA,496,Prinsip diet,bge-m3,16,0.0625
+1,TPL,497,Syarat diet,bge-m3,10,0.1
+1,PARA,497,Syarat diet,bge-m3,31,0.03225806451612903
+1,TPL,498,Skrining,bge-m3,8,0.125
+1,PARA,498,Skrining,bge-m3,8,0.125
+1,TPL,499,Status gizi,bge-m3,51,0.0196078431372549
+1,PARA,499,Status gizi,bge-m3,14,0.07142857142857142
+1,TPL,500,Biokimia,bge-m3,2,0.5
+1,PARA,500,Biokimia,bge-m3,1,1.0
+1,TPL,501,PES,bge-m3,8,0.125
+1,PARA,501,PES,bge-m3,10,0.1
+1,TPL,502,Tujuan diet,bge-m3,5,0.2
+1,PARA,502,Tujuan diet,bge-m3,2,0.5
+1,TPL,503,Prinsip diet,bge-m3,32,0.03125
+1,PARA,503,Prinsip diet,bge-m3,14,0.07142857142857142
+1,TPL,504,Syarat diet,bge-m3,15,0.06666666666666667
+1,PARA,504,Syarat diet,bge-m3,17,0.058823529411764705
+1,TPL,540,Skrining,bge-m3,12,0.08333333333333333
+1,PARA,540,Skrining,bge-m3,11,0.09090909090909091
+1,TPL,541,Status gizi,bge-m3,118,0.00847457627118644
+1,PARA,541,Status gizi,bge-m3,127,0.007874015748031496
+1,TPL,542,Biokimia,bge-m3,48,0.020833333333333332
+1,PARA,542,Biokimia,bge-m3,4,0.25
+1,TPL,543,PES,bge-m3,9,0.1111111111111111
+1,PARA,543,PES,bge-m3,7,0.14285714285714285
+1,TPL,544,Tujuan diet,bge-m3,4,0.25
+1,PARA,544,Tujuan diet,bge-m3,9,0.1111111111111111
+1,TPL,545,Prinsip diet,bge-m3,87,0.011494252873563218
+1,PARA,545,Prinsip diet,bge-m3,112,0.008928571428571428
+1,TPL,546,Syarat diet,bge-m3,12,0.08333333333333333
+1,PARA,546,Syarat diet,bge-m3,20,0.05
+1,TPL,575,Skrining,bge-m3,5,0.2
+1,PARA,575,Skrining,bge-m3,3,0.3333333333333333
+1,TPL,576,Status gizi,bge-m3,21,0.047619047619047616
+1,PARA,576,Status gizi,bge-m3,7,0.14285714285714285
+1,TPL,577,Biokimia,bge-m3,54,0.018518518518518517
+1,PARA,577,Biokimia,bge-m3,30,0.03333333333333333
+1,TPL,578,PES,bge-m3,46,0.021739130434782608
+1,PARA,578,PES,bge-m3,7,0.14285714285714285
+1,TPL,579,Tujuan diet,bge-m3,4,0.25
+1,PARA,579,Tujuan diet,bge-m3,3,0.3333333333333333
+1,TPL,580,Prinsip diet,bge-m3,1,1.0
+1,PARA,580,Prinsip diet,bge-m3,2,0.5
+1,TPL,581,Syarat diet,bge-m3,36,0.027777777777777776
+1,PARA,581,Syarat diet,bge-m3,32,0.03125
+1,TPL,596,Skrining,bge-m3,14,0.07142857142857142
+1,PARA,596,Skrining,bge-m3,42,0.023809523809523808
+1,TPL,597,Status gizi,bge-m3,1,1.0
+1,PARA,597,Status gizi,bge-m3,1,1.0
+1,TPL,598,Biokimia,bge-m3,9,0.1111111111111111
+1,PARA,598,Biokimia,bge-m3,22,0.045454545454545456
+1,TPL,599,PES,bge-m3,12,0.08333333333333333
+1,PARA,599,PES,bge-m3,3,0.3333333333333333
+1,TPL,600,Tujuan diet,bge-m3,13,0.07692307692307693
+1,PARA,600,Tujuan diet,bge-m3,7,0.14285714285714285
+1,TPL,601,Prinsip diet,bge-m3,4,0.25
+1,PARA,601,Prinsip diet,bge-m3,11,0.09090909090909091
+1,TPL,602,Syarat diet,bge-m3,26,0.038461538461538464
+1,PARA,602,Syarat diet,bge-m3,11,0.09090909090909091
+1,TPL,603,Pedoman,bge-m3,2,0.5
+1,PARA,603,Pedoman,bge-m3,2,0.5
+1,TPL,618,Skrining,bge-m3,7,0.14285714285714285
+1,PARA,618,Skrining,bge-m3,15,0.06666666666666667
+1,TPL,619,Status gizi,bge-m3,6,0.16666666666666666
+1,PARA,619,Status gizi,bge-m3,7,0.14285714285714285
+1,TPL,620,Biokimia,bge-m3,7,0.14285714285714285
+1,PARA,620,Biokimia,bge-m3,6,0.16666666666666666
+1,TPL,621,PES,bge-m3,8,0.125
+1,PARA,621,PES,bge-m3,6,0.16666666666666666
+1,TPL,622,Tujuan diet,bge-m3,8,0.125
+1,PARA,622,Tujuan diet,bge-m3,1,1.0
+1,TPL,623,Prinsip diet,bge-m3,1,1.0
+1,PARA,623,Prinsip diet,bge-m3,1,1.0
+1,TPL,624,Syarat diet,bge-m3,33,0.030303030303030304
+1,PARA,624,Syarat diet,bge-m3,32,0.03125
+1,TPL,632,Skrining,bge-m3,5,0.2
+1,PARA,632,Skrining,bge-m3,5,0.2
+1,TPL,633,Status gizi,bge-m3,11,0.09090909090909091
+1,PARA,633,Status gizi,bge-m3,13,0.07692307692307693
+1,TPL,634,Biokimia,bge-m3,34,0.029411764705882353
+1,PARA,634,Biokimia,bge-m3,14,0.07142857142857142
+1,TPL,635,PES,bge-m3,2,0.5
+1,PARA,635,PES,bge-m3,3,0.3333333333333333
+1,TPL,636,Tujuan diet,bge-m3,49,0.02040816326530612
+1,PARA,636,Tujuan diet,bge-m3,32,0.03125
+1,TPL,637,Prinsip diet,bge-m3,60,0.016666666666666666
+1,PARA,637,Prinsip diet,bge-m3,55,0.01818181818181818
+1,TPL,638,Syarat diet,bge-m3,61,0.01639344262295082
+1,PARA,638,Syarat diet,bge-m3,64,0.015625
+1,TPL,639,Pedoman,bge-m3,44,0.022727272727272728
+1,PARA,639,Pedoman,bge-m3,49,0.02040816326530612
+1,TPL,656,Skrining,bge-m3,1,1.0
+1,PARA,656,Skrining,bge-m3,4,0.25
+1,TPL,657,Status gizi,bge-m3,5,0.2
+1,PARA,657,Status gizi,bge-m3,23,0.043478260869565216
+1,TPL,658,Biokimia,bge-m3,1,1.0
+1,PARA,658,Biokimia,bge-m3,1,1.0
+1,TPL,659,PES,bge-m3,41,0.024390243902439025
+1,PARA,659,PES,bge-m3,45,0.022222222222222223
+1,TPL,660,Tujuan diet,bge-m3,1,1.0
+1,PARA,660,Tujuan diet,bge-m3,4,0.25
+1,TPL,661,Prinsip diet,bge-m3,79,0.012658227848101266
+1,PARA,661,Prinsip diet,bge-m3,83,0.012048192771084338
+1,TPL,662,Syarat diet,bge-m3,1,1.0
+1,PARA,662,Syarat diet,bge-m3,1,1.0
+1,TPL,663,Pedoman,bge-m3,58,0.017241379310344827
+1,PARA,663,Pedoman,bge-m3,23,0.043478260869565216
+1,TPL,687,Skrining,bge-m3,8,0.125
+1,PARA,687,Skrining,bge-m3,9,0.1111111111111111
+1,TPL,688,Status gizi,bge-m3,42,0.023809523809523808
+1,PARA,688,Status gizi,bge-m3,30,0.03333333333333333
+1,TPL,689,Biokimia,bge-m3,12,0.08333333333333333
+1,PARA,689,Biokimia,bge-m3,2,0.5
+1,TPL,690,PES,bge-m3,16,0.0625
+1,PARA,690,PES,bge-m3,7,0.14285714285714285
+1,TPL,691,Tujuan diet,bge-m3,9,0.1111111111111111
+1,PARA,691,Tujuan diet,bge-m3,8,0.125
+1,TPL,692,Prinsip diet,bge-m3,4,0.25
+1,PARA,692,Prinsip diet,bge-m3,1,1.0
+1,TPL,693,Syarat diet,bge-m3,13,0.07692307692307693
+1,PARA,693,Syarat diet,bge-m3,7,0.14285714285714285
+1,TPL,694,Pedoman,bge-m3,36,0.027777777777777776
+1,PARA,694,Pedoman,bge-m3,38,0.02631578947368421
+1,TPL,709,Skrining,bge-m3,1,1.0
+1,PARA,709,Skrining,bge-m3,1,1.0
+1,TPL,710,Status gizi,bge-m3,1,1.0
+1,PARA,710,Status gizi,bge-m3,4,0.25
+1,TPL,711,Biokimia,bge-m3,8,0.125
+1,PARA,711,Biokimia,bge-m3,7,0.14285714285714285
+1,TPL,712,PES,bge-m3,25,0.04
+1,PARA,712,PES,bge-m3,25,0.04
+1,TPL,713,Tujuan diet,bge-m3,16,0.0625
+1,PARA,713,Tujuan diet,bge-m3,5,0.2
+1,TPL,714,Prinsip diet,bge-m3,19,0.05263157894736842
+1,PARA,714,Prinsip diet,bge-m3,43,0.023255813953488372
+1,TPL,715,Syarat diet,bge-m3,10,0.1
+1,PARA,715,Syarat diet,bge-m3,6,0.16666666666666666
+1,TPL,793,Skrining,bge-m3,1,1.0
+1,PARA,793,Skrining,bge-m3,2,0.5
+1,TPL,794,Status gizi,bge-m3,98,0.01020408163265306
+1,PARA,794,Status gizi,bge-m3,93,0.010752688172043012
+1,TPL,795,Biokimia,bge-m3,68,0.014705882352941176
+1,PARA,795,Biokimia,bge-m3,53,0.018867924528301886
+1,TPL,796,PES,bge-m3,7,0.14285714285714285
+1,PARA,796,PES,bge-m3,5,0.2
+1,TPL,797,Tujuan diet,bge-m3,1,1.0
+1,PARA,797,Tujuan diet,bge-m3,3,0.3333333333333333
+1,TPL,798,Prinsip diet,bge-m3,24,0.041666666666666664
+1,PARA,798,Prinsip diet,bge-m3,12,0.08333333333333333
+1,TPL,799,Syarat diet,bge-m3,24,0.041666666666666664
+1,PARA,799,Syarat diet,bge-m3,12,0.08333333333333333
+1,TPL,814,Skrining,bge-m3,3,0.3333333333333333
+1,PARA,814,Skrining,bge-m3,1,1.0
+1,TPL,815,Status gizi,bge-m3,42,0.023809523809523808
+1,PARA,815,Status gizi,bge-m3,20,0.05
+1,TPL,816,Biokimia,bge-m3,3,0.3333333333333333
+1,PARA,816,Biokimia,bge-m3,1,1.0
+1,TPL,817,PES,bge-m3,6,0.16666666666666666
+1,PARA,817,PES,bge-m3,2,0.5
+1,TPL,818,Tujuan diet,bge-m3,1,1.0
+1,PARA,818,Tujuan diet,bge-m3,1,1.0
+1,TPL,819,Prinsip diet,bge-m3,28,0.03571428571428571
+1,PARA,819,Prinsip diet,bge-m3,16,0.0625
+1,TPL,820,Syarat diet,bge-m3,40,0.025
+1,PARA,820,Syarat diet,bge-m3,43,0.023255813953488372
+1,TPL,834,Skrining,bge-m3,5,0.2
+1,PARA,834,Skrining,bge-m3,4,0.25
+1,TPL,835,Status gizi,bge-m3,9,0.1111111111111111
+1,PARA,835,Status gizi,bge-m3,24,0.041666666666666664
+1,TPL,836,Biokimia,bge-m3,28,0.03571428571428571
+1,PARA,836,Biokimia,bge-m3,37,0.02702702702702703
+1,TPL,837,PES,bge-m3,28,0.03571428571428571
+1,PARA,837,PES,bge-m3,2,0.5
+1,TPL,838,Tujuan diet,bge-m3,1,1.0
+1,PARA,838,Tujuan diet,bge-m3,1,1.0
+1,TPL,839,Prinsip diet,bge-m3,38,0.02631578947368421
+1,PARA,839,Prinsip diet,bge-m3,8,0.125
+1,TPL,840,Syarat diet,bge-m3,11,0.09090909090909091
+1,PARA,840,Syarat diet,bge-m3,3,0.3333333333333333
+1,TPL,848,Skrining,bge-m3,2,0.5
+1,PARA,848,Skrining,bge-m3,2,0.5
+1,TPL,849,Status gizi,bge-m3,1,1.0
+1,PARA,849,Status gizi,bge-m3,1,1.0
+1,TPL,850,Biokimia,bge-m3,34,0.029411764705882353
+1,PARA,850,Biokimia,bge-m3,8,0.125
+1,TPL,851,PES,bge-m3,20,0.05
+1,PARA,851,PES,bge-m3,12,0.08333333333333333
+1,TPL,852,Tujuan diet,bge-m3,8,0.125
+1,PARA,852,Tujuan diet,bge-m3,4,0.25
+1,TPL,853,Prinsip diet,bge-m3,119,0.008403361344537815
+1,PARA,853,Prinsip diet,bge-m3,118,0.00847457627118644
+1,TPL,854,Syarat diet,bge-m3,28,0.03571428571428571
+1,PARA,854,Syarat diet,bge-m3,17,0.058823529411764705
+2,TPL,7,Skrining,bge-m3,1,1.0
+2,PARA,7,Skrining,bge-m3,1,1.0
+2,TPL,8,Status gizi,bge-m3,3,0.3333333333333333
+2,PARA,8,Status gizi,bge-m3,1,1.0
+2,TPL,9,Biokimia,bge-m3,6,0.16666666666666666
+2,PARA,9,Biokimia,bge-m3,10,0.1
+2,TPL,10,PES,bge-m3,7,0.14285714285714285
+2,PARA,10,PES,bge-m3,2,0.5
+2,TPL,11,Tujuan diet,bge-m3,10,0.1
+2,PARA,11,Tujuan diet,bge-m3,3,0.3333333333333333
+2,TPL,12,Prinsip diet,bge-m3,4,0.25
+2,PARA,12,Prinsip diet,bge-m3,1,1.0
+2,TPL,13,Syarat diet,bge-m3,36,0.027777777777777776
+2,PARA,13,Syarat diet,bge-m3,10,0.1
+2,TPL,28,Skrining,bge-m3,2,0.5
+2,PARA,28,Skrining,bge-m3,1,1.0
+2,TPL,29,Status gizi,bge-m3,13,0.07692307692307693
+2,PARA,29,Status gizi,bge-m3,8,0.125
+2,TPL,30,Biokimia,bge-m3,34,0.029411764705882353
+2,PARA,30,Biokimia,bge-m3,19,0.05263157894736842
+2,TPL,31,PES,bge-m3,3,0.3333333333333333
+2,PARA,31,PES,bge-m3,6,0.16666666666666666
+2,TPL,32,Tujuan diet,bge-m3,27,0.037037037037037035
+2,PARA,32,Tujuan diet,bge-m3,8,0.125
+2,TPL,33,Prinsip diet,bge-m3,39,0.02564102564102564
+2,PARA,33,Prinsip diet,bge-m3,34,0.029411764705882353
+2,TPL,34,Syarat diet,bge-m3,28,0.03571428571428571
+2,PARA,34,Syarat diet,bge-m3,32,0.03125
+2,TPL,42,Skrining,bge-m3,3,0.3333333333333333
+2,PARA,42,Skrining,bge-m3,4,0.25
+2,TPL,43,Status gizi,bge-m3,4,0.25
+2,PARA,43,Status gizi,bge-m3,19,0.05263157894736842
+2,TPL,44,Biokimia,bge-m3,4,0.25
+2,PARA,44,Biokimia,bge-m3,5,0.2
+2,TPL,45,PES,bge-m3,3,0.3333333333333333
+2,PARA,45,PES,bge-m3,1,1.0
+2,TPL,46,Tujuan diet,bge-m3,3,0.3333333333333333
+2,PARA,46,Tujuan diet,bge-m3,3,0.3333333333333333
+2,TPL,47,Prinsip diet,bge-m3,21,0.047619047619047616
+2,PARA,47,Prinsip diet,bge-m3,5,0.2
+2,TPL,48,Syarat diet,bge-m3,41,0.024390243902439025
+2,PARA,48,Syarat diet,bge-m3,39,0.02564102564102564
+2,TPL,104,Skrining,bge-m3,3,0.3333333333333333
+2,PARA,104,Skrining,bge-m3,3,0.3333333333333333
+2,TPL,105,Status gizi,bge-m3,119,0.008403361344537815
+2,PARA,105,Status gizi,bge-m3,70,0.014285714285714285
+2,TPL,106,Biokimia,bge-m3,1,1.0
+2,PARA,106,Biokimia,bge-m3,1,1.0
+2,TPL,107,PES,bge-m3,2,0.5
+2,PARA,107,PES,bge-m3,1,1.0
+2,TPL,108,Tujuan diet,bge-m3,8,0.125
+2,PARA,108,Tujuan diet,bge-m3,2,0.5
+2,TPL,109,Prinsip diet,bge-m3,25,0.04
+2,PARA,109,Prinsip diet,bge-m3,7,0.14285714285714285
+2,TPL,110,Syarat diet,bge-m3,35,0.02857142857142857
+2,PARA,110,Syarat diet,bge-m3,72,0.013888888888888888
+2,TPL,118,Skrining,bge-m3,6,0.16666666666666666
+2,PARA,118,Skrining,bge-m3,6,0.16666666666666666
+2,TPL,119,Status gizi,bge-m3,61,0.01639344262295082
+2,PARA,119,Status gizi,bge-m3,59,0.01694915254237288
+2,TPL,120,Biokimia,bge-m3,35,0.02857142857142857
+2,PARA,120,Biokimia,bge-m3,20,0.05
+2,TPL,121,PES,bge-m3,3,0.3333333333333333
+2,PARA,121,PES,bge-m3,1,1.0
+2,TPL,122,Tujuan diet,bge-m3,2,0.5
+2,PARA,122,Tujuan diet,bge-m3,2,0.5
+2,TPL,123,Prinsip diet,bge-m3,3,0.3333333333333333
+2,PARA,123,Prinsip diet,bge-m3,1,1.0
+2,TPL,124,Syarat diet,bge-m3,20,0.05
+2,PARA,124,Syarat diet,bge-m3,24,0.041666666666666664
+2,TPL,162,Skrining,bge-m3,22,0.045454545454545456
+2,PARA,162,Skrining,bge-m3,29,0.034482758620689655
+2,TPL,163,Status gizi,bge-m3,1,1.0
+2,PARA,163,Status gizi,bge-m3,5,0.2
+2,TPL,164,Biokimia,bge-m3,32,0.03125
+2,PARA,164,Biokimia,bge-m3,29,0.034482758620689655
+2,TPL,165,PES,bge-m3,7,0.14285714285714285
+2,PARA,165,PES,bge-m3,4,0.25
+2,TPL,166,Tujuan diet,bge-m3,2,0.5
+2,PARA,166,Tujuan diet,bge-m3,1,1.0
+2,TPL,167,Prinsip diet,bge-m3,25,0.04
+2,PARA,167,Prinsip diet,bge-m3,6,0.16666666666666666
+2,TPL,168,Syarat diet,bge-m3,5,0.2
+2,PARA,168,Syarat diet,bge-m3,5,0.2
+2,TPL,184,Skrining,bge-m3,2,0.5
+2,PARA,184,Skrining,bge-m3,3,0.3333333333333333
+2,TPL,185,Status gizi,bge-m3,1,1.0
+2,PARA,185,Status gizi,bge-m3,2,0.5
+2,TPL,186,Biokimia,bge-m3,24,0.041666666666666664
+2,PARA,186,Biokimia,bge-m3,26,0.038461538461538464
+2,TPL,187,PES,bge-m3,5,0.2
+2,PARA,187,PES,bge-m3,7,0.14285714285714285
+2,TPL,188,Tujuan diet,bge-m3,1,1.0
+2,PARA,188,Tujuan diet,bge-m3,2,0.5
+2,TPL,189,Prinsip diet,bge-m3,85,0.011764705882352941
+2,PARA,189,Prinsip diet,bge-m3,51,0.0196078431372549
+2,TPL,190,Syarat diet,bge-m3,1,1.0
+2,PARA,190,Syarat diet,bge-m3,1,1.0
+2,TPL,213,Skrining,bge-m3,2,0.5
+2,PARA,213,Skrining,bge-m3,2,0.5
+2,TPL,214,Status gizi,bge-m3,3,0.3333333333333333
+2,PARA,214,Status gizi,bge-m3,2,0.5
+2,TPL,215,Biokimia,bge-m3,45,0.022222222222222223
+2,PARA,215,Biokimia,bge-m3,19,0.05263157894736842
+2,TPL,216,PES,bge-m3,6,0.16666666666666666
+2,PARA,216,PES,bge-m3,7,0.14285714285714285
+2,TPL,217,Tujuan diet,bge-m3,4,0.25
+2,PARA,217,Tujuan diet,bge-m3,2,0.5
+2,TPL,218,Prinsip diet,bge-m3,5,0.2
+2,PARA,218,Prinsip diet,bge-m3,2,0.5
+2,TPL,219,Syarat diet,bge-m3,6,0.16666666666666666
+2,PARA,219,Syarat diet,bge-m3,5,0.2
+2,TPL,236,Skrining,bge-m3,1,1.0
+2,PARA,236,Skrining,bge-m3,3,0.3333333333333333
+2,TPL,237,Status gizi,bge-m3,29,0.034482758620689655
+2,PARA,237,Status gizi,bge-m3,11,0.09090909090909091
+2,TPL,238,Biokimia,bge-m3,15,0.06666666666666667
+2,PARA,238,Biokimia,bge-m3,17,0.058823529411764705
+2,TPL,239,PES,bge-m3,2,0.5
+2,PARA,239,PES,bge-m3,4,0.25
+2,TPL,240,Tujuan diet,bge-m3,2,0.5
+2,PARA,240,Tujuan diet,bge-m3,1,1.0
+2,TPL,241,Prinsip diet,bge-m3,1,1.0
+2,PARA,241,Prinsip diet,bge-m3,1,1.0
+2,TPL,242,Syarat diet,bge-m3,61,0.01639344262295082
+2,PARA,242,Syarat diet,bge-m3,61,0.01639344262295082
+2,TPL,272,Skrining,bge-m3,3,0.3333333333333333
+2,PARA,272,Skrining,bge-m3,3,0.3333333333333333
+2,TPL,273,Status gizi,bge-m3,30,0.03333333333333333
+2,PARA,273,Status gizi,bge-m3,27,0.037037037037037035
+2,TPL,274,Biokimia,bge-m3,5,0.2
+2,PARA,274,Biokimia,bge-m3,9,0.1111111111111111
+2,TPL,275,PES,bge-m3,7,0.14285714285714285
+2,PARA,275,PES,bge-m3,1,1.0
+2,TPL,276,Tujuan diet,bge-m3,41,0.024390243902439025
+2,PARA,276,Tujuan diet,bge-m3,54,0.018518518518518517
+2,TPL,277,Prinsip diet,bge-m3,20,0.05
+2,PARA,277,Prinsip diet,bge-m3,12,0.08333333333333333
+2,TPL,278,Syarat diet,bge-m3,54,0.018518518518518517
+2,PARA,278,Syarat diet,bge-m3,101,0.009900990099009901
+2,TPL,279,Skrining,bge-m3,1,1.0
+2,PARA,279,Skrining,bge-m3,1,1.0
+2,TPL,280,Status gizi,bge-m3,20,0.05
+2,PARA,280,Status gizi,bge-m3,12,0.08333333333333333
+2,TPL,281,Biokimia,bge-m3,58,0.017241379310344827
+2,PARA,281,Biokimia,bge-m3,65,0.015384615384615385
+2,TPL,282,PES,bge-m3,4,0.25
+2,PARA,282,PES,bge-m3,3,0.3333333333333333
+2,TPL,283,Tujuan diet,bge-m3,5,0.2
+2,PARA,283,Tujuan diet,bge-m3,18,0.05555555555555555
+2,TPL,284,Prinsip diet,bge-m3,5,0.2
+2,PARA,284,Prinsip diet,bge-m3,5,0.2
+2,TPL,285,Syarat diet,bge-m3,2,0.5
+2,PARA,285,Syarat diet,bge-m3,11,0.09090909090909091
+2,TPL,388,Skrining,bge-m3,2,0.5
+2,PARA,388,Skrining,bge-m3,2,0.5
+2,TPL,389,Status gizi,bge-m3,62,0.016129032258064516
+2,PARA,389,Status gizi,bge-m3,82,0.012195121951219513
+2,TPL,390,Biokimia,bge-m3,17,0.058823529411764705
+2,PARA,390,Biokimia,bge-m3,10,0.1
+2,TPL,391,PES,bge-m3,66,0.015151515151515152
+2,PARA,391,PES,bge-m3,55,0.01818181818181818
+2,TPL,392,Tujuan diet,bge-m3,1,1.0
+2,PARA,392,Tujuan diet,bge-m3,1,1.0
+2,TPL,393,Prinsip diet,bge-m3,1,1.0
+2,PARA,393,Prinsip diet,bge-m3,1,1.0
+2,TPL,394,Syarat diet,bge-m3,61,0.01639344262295082
+2,PARA,394,Syarat diet,bge-m3,42,0.023809523809523808
+2,TPL,423,Skrining,bge-m3,6,0.16666666666666666
+2,PARA,423,Skrining,bge-m3,3,0.3333333333333333
+2,TPL,424,Status gizi,bge-m3,1,1.0
+2,PARA,424,Status gizi,bge-m3,3,0.3333333333333333
+2,TPL,425,Biokimia,bge-m3,30,0.03333333333333333
+2,PARA,425,Biokimia,bge-m3,27,0.037037037037037035
+2,TPL,426,PES,bge-m3,2,0.5
+2,PARA,426,PES,bge-m3,2,0.5
+2,TPL,427,Tujuan diet,bge-m3,5,0.2
+2,PARA,427,Tujuan diet,bge-m3,4,0.25
+2,TPL,428,Prinsip diet,bge-m3,58,0.017241379310344827
+2,PARA,428,Prinsip diet,bge-m3,59,0.01694915254237288
+2,TPL,429,Syarat diet,bge-m3,10,0.1
+2,PARA,429,Syarat diet,bge-m3,5,0.2
+2,TPL,430,Pedoman,bge-m3,28,0.03571428571428571
+2,PARA,430,Pedoman,bge-m3,39,0.02564102564102564
+2,TPL,498,Skrining,bge-m3,8,0.125
+2,PARA,498,Skrining,bge-m3,3,0.3333333333333333
+2,TPL,499,Status gizi,bge-m3,51,0.0196078431372549
+2,PARA,499,Status gizi,bge-m3,16,0.0625
+2,TPL,500,Biokimia,bge-m3,2,0.5
+2,PARA,500,Biokimia,bge-m3,1,1.0
+2,TPL,501,PES,bge-m3,8,0.125
+2,PARA,501,PES,bge-m3,10,0.1
+2,TPL,502,Tujuan diet,bge-m3,5,0.2
+2,PARA,502,Tujuan diet,bge-m3,2,0.5
+2,TPL,503,Prinsip diet,bge-m3,32,0.03125
+2,PARA,503,Prinsip diet,bge-m3,30,0.03333333333333333
+2,TPL,504,Syarat diet,bge-m3,15,0.06666666666666667
+2,PARA,504,Syarat diet,bge-m3,15,0.06666666666666667
+2,TPL,512,Skrining,bge-m3,1,1.0
+2,PARA,512,Skrining,bge-m3,1,1.0
+2,TPL,513,Status gizi,bge-m3,5,0.2
+2,PARA,513,Status gizi,bge-m3,1,1.0
+2,TPL,514,Biokimia,bge-m3,65,0.015384615384615385
+2,PARA,514,Biokimia,bge-m3,34,0.029411764705882353
+2,TPL,515,PES,bge-m3,15,0.06666666666666667
+2,PARA,515,PES,bge-m3,5,0.2
+2,TPL,516,Tujuan diet,bge-m3,1,1.0
+2,PARA,516,Tujuan diet,bge-m3,6,0.16666666666666666
+2,TPL,517,Prinsip diet,bge-m3,1,1.0
+2,PARA,517,Prinsip diet,bge-m3,1,1.0
+2,TPL,518,Syarat diet,bge-m3,8,0.125
+2,PARA,518,Syarat diet,bge-m3,41,0.024390243902439025
+2,TPL,519,Skrining,bge-m3,3,0.3333333333333333
+2,PARA,519,Skrining,bge-m3,2,0.5
+2,TPL,520,Status gizi,bge-m3,8,0.125
+2,PARA,520,Status gizi,bge-m3,3,0.3333333333333333
+2,TPL,521,Biokimia,bge-m3,21,0.047619047619047616
+2,PARA,521,Biokimia,bge-m3,5,0.2
+2,TPL,522,PES,bge-m3,14,0.07142857142857142
+2,PARA,522,PES,bge-m3,12,0.08333333333333333
+2,TPL,523,Tujuan diet,bge-m3,6,0.16666666666666666
+2,PARA,523,Tujuan diet,bge-m3,1,1.0
+2,TPL,524,Prinsip diet,bge-m3,28,0.03571428571428571
+2,PARA,524,Prinsip diet,bge-m3,38,0.02631578947368421
+2,TPL,525,Syarat diet,bge-m3,23,0.043478260869565216
+2,PARA,525,Syarat diet,bge-m3,29,0.034482758620689655
+2,TPL,540,Skrining,bge-m3,12,0.08333333333333333
+2,PARA,540,Skrining,bge-m3,13,0.07692307692307693
+2,TPL,541,Status gizi,bge-m3,118,0.00847457627118644
+2,PARA,541,Status gizi,bge-m3,118,0.00847457627118644
+2,TPL,542,Biokimia,bge-m3,48,0.020833333333333332
+2,PARA,542,Biokimia,bge-m3,14,0.07142857142857142
+2,TPL,543,PES,bge-m3,9,0.1111111111111111
+2,PARA,543,PES,bge-m3,25,0.04
+2,TPL,544,Tujuan diet,bge-m3,4,0.25
+2,PARA,544,Tujuan diet,bge-m3,7,0.14285714285714285
+2,TPL,545,Prinsip diet,bge-m3,87,0.011494252873563218
+2,PARA,545,Prinsip diet,bge-m3,112,0.008928571428571428
+2,TPL,546,Syarat diet,bge-m3,12,0.08333333333333333
+2,PARA,546,Syarat diet,bge-m3,1,1.0
+2,TPL,640,Skrining,bge-m3,11,0.09090909090909091
+2,PARA,640,Skrining,bge-m3,7,0.14285714285714285
+2,TPL,641,Status gizi,bge-m3,14,0.07142857142857142
+2,PARA,641,Status gizi,bge-m3,24,0.041666666666666664
+2,TPL,642,Biokimia,bge-m3,17,0.058823529411764705
+2,PARA,642,Biokimia,bge-m3,17,0.058823529411764705
+2,TPL,643,PES,bge-m3,3,0.3333333333333333
+2,PARA,643,PES,bge-m3,2,0.5
+2,TPL,644,Tujuan diet,bge-m3,7,0.14285714285714285
+2,PARA,644,Tujuan diet,bge-m3,2,0.5
+2,TPL,645,Prinsip diet,bge-m3,12,0.08333333333333333
+2,PARA,645,Prinsip diet,bge-m3,6,0.16666666666666666
+2,TPL,646,Syarat diet,bge-m3,12,0.08333333333333333
+2,PARA,646,Syarat diet,bge-m3,1,1.0
+2,TPL,647,Pedoman,bge-m3,27,0.037037037037037035
+2,PARA,647,Pedoman,bge-m3,21,0.047619047619047616
+2,TPL,656,Skrining,bge-m3,1,1.0
+2,PARA,656,Skrining,bge-m3,1,1.0
+2,TPL,657,Status gizi,bge-m3,5,0.2
+2,PARA,657,Status gizi,bge-m3,19,0.05263157894736842
+2,TPL,658,Biokimia,bge-m3,1,1.0
+2,PARA,658,Biokimia,bge-m3,6,0.16666666666666666
+2,TPL,659,PES,bge-m3,41,0.024390243902439025
+2,PARA,659,PES,bge-m3,18,0.05555555555555555
+2,TPL,660,Tujuan diet,bge-m3,1,1.0
+2,PARA,660,Tujuan diet,bge-m3,1,1.0
+2,TPL,661,Prinsip diet,bge-m3,79,0.012658227848101266
+2,PARA,661,Prinsip diet,bge-m3,65,0.015384615384615385
+2,TPL,662,Syarat diet,bge-m3,1,1.0
+2,PARA,662,Syarat diet,bge-m3,8,0.125
+2,TPL,663,Pedoman,bge-m3,58,0.017241379310344827
+2,PARA,663,Pedoman,bge-m3,18,0.05555555555555555
+2,TPL,695,Skrining,bge-m3,4,0.25
+2,PARA,695,Skrining,bge-m3,3,0.3333333333333333
+2,TPL,696,Status gizi,bge-m3,1,1.0
+2,PARA,696,Status gizi,bge-m3,8,0.125
+2,TPL,697,Biokimia,bge-m3,16,0.0625
+2,PARA,697,Biokimia,bge-m3,5,0.2
+2,TPL,698,PES,bge-m3,2,0.5
+2,PARA,698,PES,bge-m3,2,0.5
+2,TPL,699,Tujuan diet,bge-m3,1,1.0
+2,PARA,699,Tujuan diet,bge-m3,1,1.0
+2,TPL,700,Prinsip diet,bge-m3,1,1.0
+2,PARA,700,Prinsip diet,bge-m3,1,1.0
+2,TPL,701,Syarat diet,bge-m3,1,1.0
+2,PARA,701,Syarat diet,bge-m3,1,1.0
+2,TPL,736,Skrining,bge-m3,2,0.5
+2,PARA,736,Skrining,bge-m3,1,1.0
+2,TPL,737,Status gizi,bge-m3,4,0.25
+2,PARA,737,Status gizi,bge-m3,10,0.1
+2,TPL,738,Biokimia,bge-m3,11,0.09090909090909091
+2,PARA,738,Biokimia,bge-m3,32,0.03125
+2,TPL,739,PES,bge-m3,9,0.1111111111111111
+2,PARA,739,PES,bge-m3,5,0.2
+2,TPL,740,Tujuan diet,bge-m3,3,0.3333333333333333
+2,PARA,740,Tujuan diet,bge-m3,2,0.5
+2,TPL,741,Prinsip diet,bge-m3,76,0.013157894736842105
+2,PARA,741,Prinsip diet,bge-m3,65,0.015384615384615385
+2,TPL,742,Syarat diet,bge-m3,59,0.01694915254237288
+2,PARA,742,Syarat diet,bge-m3,61,0.01639344262295082
+2,TPL,757,Skrining,bge-m3,3,0.3333333333333333
+2,PARA,757,Skrining,bge-m3,2,0.5
+2,TPL,758,Status gizi,bge-m3,45,0.022222222222222223
+2,PARA,758,Status gizi,bge-m3,42,0.023809523809523808
+2,TPL,759,Biokimia,bge-m3,37,0.02702702702702703
+2,PARA,759,Biokimia,bge-m3,11,0.09090909090909091
+2,TPL,760,PES,bge-m3,13,0.07692307692307693
+2,PARA,760,PES,bge-m3,9,0.1111111111111111
+2,TPL,761,Tujuan diet,bge-m3,1,1.0
+2,PARA,761,Tujuan diet,bge-m3,1,1.0
+2,TPL,762,Prinsip diet,bge-m3,1,1.0
+2,PARA,762,Prinsip diet,bge-m3,2,0.5
+2,TPL,763,Syarat diet,bge-m3,63,0.015873015873015872
+2,PARA,763,Syarat diet,bge-m3,37,0.02702702702702703
+2,TPL,821,Skrining,bge-m3,2,0.5
+2,PARA,821,Skrining,bge-m3,2,0.5
+2,TPL,822,Status gizi,bge-m3,5,0.2
+2,PARA,822,Status gizi,bge-m3,7,0.14285714285714285
+2,TPL,823,Biokimia,bge-m3,34,0.029411764705882353
+2,PARA,823,Biokimia,bge-m3,28,0.03571428571428571
+2,TPL,824,PES,bge-m3,3,0.3333333333333333
+2,PARA,824,PES,bge-m3,19,0.05263157894736842
+2,TPL,825,Tujuan diet,bge-m3,1,1.0
+2,PARA,825,Tujuan diet,bge-m3,1,1.0
+2,TPL,826,Prinsip diet,bge-m3,19,0.05263157894736842
+2,PARA,826,Prinsip diet,bge-m3,32,0.03125
+2,TPL,827,Syarat diet,bge-m3,43,0.023255813953488372
+2,PARA,827,Syarat diet,bge-m3,37,0.02702702702702703
+2,TPL,848,Skrining,bge-m3,2,0.5
+2,PARA,848,Skrining,bge-m3,2,0.5
+2,TPL,849,Status gizi,bge-m3,1,1.0
+2,PARA,849,Status gizi,bge-m3,1,1.0
+2,TPL,850,Biokimia,bge-m3,34,0.029411764705882353
+2,PARA,850,Biokimia,bge-m3,8,0.125
+2,TPL,851,PES,bge-m3,20,0.05
+2,PARA,851,PES,bge-m3,12,0.08333333333333333
+2,TPL,852,Tujuan diet,bge-m3,8,0.125
+2,PARA,852,Tujuan diet,bge-m3,3,0.3333333333333333
+2,TPL,853,Prinsip diet,bge-m3,119,0.008403361344537815
+2,PARA,853,Prinsip diet,bge-m3,120,0.008333333333333333
+2,TPL,854,Syarat diet,bge-m3,28,0.03571428571428571
+2,PARA,854,Syarat diet,bge-m3,48,0.020833333333333332
+3,TPL,14,Skrining,bge-m3,6,0.16666666666666666
+3,PARA,14,Skrining,bge-m3,3,0.3333333333333333
+3,TPL,15,Status gizi,bge-m3,44,0.022727272727272728
+3,PARA,15,Status gizi,bge-m3,34,0.029411764705882353
+3,TPL,16,Biokimia,bge-m3,36,0.027777777777777776
+3,PARA,16,Biokimia,bge-m3,8,0.125
+3,TPL,17,PES,bge-m3,16,0.0625
+3,PARA,17,PES,bge-m3,13,0.07692307692307693
+3,TPL,18,Tujuan diet,bge-m3,2,0.5
+3,PARA,18,Tujuan diet,bge-m3,2,0.5
+3,TPL,19,Prinsip diet,bge-m3,102,0.00980392156862745
+3,PARA,19,Prinsip diet,bge-m3,97,0.010309278350515464
+3,TPL,20,Syarat diet,bge-m3,89,0.011235955056179775
+3,PARA,20,Syarat diet,bge-m3,72,0.013888888888888888
+3,TPL,28,Skrining,bge-m3,2,0.5
+3,PARA,28,Skrining,bge-m3,2,0.5
+3,TPL,29,Status gizi,bge-m3,13,0.07692307692307693
+3,PARA,29,Status gizi,bge-m3,11,0.09090909090909091
+3,TPL,30,Biokimia,bge-m3,34,0.029411764705882353
+3,PARA,30,Biokimia,bge-m3,19,0.05263157894736842
+3,TPL,31,PES,bge-m3,3,0.3333333333333333
+3,PARA,31,PES,bge-m3,5,0.2
+3,TPL,32,Tujuan diet,bge-m3,27,0.037037037037037035
+3,PARA,32,Tujuan diet,bge-m3,18,0.05555555555555555
+3,TPL,33,Prinsip diet,bge-m3,39,0.02564102564102564
+3,PARA,33,Prinsip diet,bge-m3,31,0.03225806451612903
+3,TPL,34,Syarat diet,bge-m3,28,0.03571428571428571
+3,PARA,34,Syarat diet,bge-m3,32,0.03125
+3,TPL,35,Skrining,bge-m3,8,0.125
+3,PARA,35,Skrining,bge-m3,6,0.16666666666666666
+3,TPL,36,Status gizi,bge-m3,8,0.125
+3,PARA,36,Status gizi,bge-m3,1,1.0
+3,TPL,37,Biokimia,bge-m3,28,0.03571428571428571
+3,PARA,37,Biokimia,bge-m3,12,0.08333333333333333
+3,TPL,38,PES,bge-m3,5,0.2
+3,PARA,38,PES,bge-m3,3,0.3333333333333333
+3,TPL,39,Tujuan diet,bge-m3,2,0.5
+3,PARA,39,Tujuan diet,bge-m3,2,0.5
+3,TPL,40,Prinsip diet,bge-m3,1,1.0
+3,PARA,40,Prinsip diet,bge-m3,3,0.3333333333333333
+3,TPL,41,Syarat diet,bge-m3,90,0.011111111111111112
+3,PARA,41,Syarat diet,bge-m3,87,0.011494252873563218
+3,TPL,70,Skrining,bge-m3,21,0.047619047619047616
+3,PARA,70,Skrining,bge-m3,15,0.06666666666666667
+3,TPL,71,Status gizi,bge-m3,2,0.5
+3,PARA,71,Status gizi,bge-m3,2,0.5
+3,TPL,72,Biokimia,bge-m3,54,0.018518518518518517
+3,PARA,72,Biokimia,bge-m3,30,0.03333333333333333
+3,TPL,73,PES,bge-m3,5,0.2
+3,PARA,73,PES,bge-m3,4,0.25
+3,TPL,74,Tujuan diet,bge-m3,5,0.2
+3,PARA,74,Tujuan diet,bge-m3,5,0.2
+3,TPL,75,Prinsip diet,bge-m3,3,0.3333333333333333
+3,PARA,75,Prinsip diet,bge-m3,14,0.07142857142857142
+3,TPL,76,Syarat diet,bge-m3,1,1.0
+3,PARA,76,Syarat diet,bge-m3,1,1.0
+3,TPL,125,Skrining,bge-m3,12,0.08333333333333333
+3,PARA,125,Skrining,bge-m3,32,0.03125
+3,TPL,126,Status gizi,bge-m3,18,0.05555555555555555
+3,PARA,126,Status gizi,bge-m3,11,0.09090909090909091
+3,TPL,127,Biokimia,bge-m3,11,0.09090909090909091
+3,PARA,127,Biokimia,bge-m3,2,0.5
+3,TPL,128,PES,bge-m3,4,0.25
+3,PARA,128,PES,bge-m3,7,0.14285714285714285
+3,TPL,129,Tujuan diet,bge-m3,1,1.0
+3,PARA,129,Tujuan diet,bge-m3,1,1.0
+3,TPL,130,Prinsip diet,bge-m3,1,1.0
+3,PARA,130,Prinsip diet,bge-m3,1,1.0
+3,TPL,131,Syarat diet,bge-m3,1,1.0
+3,PARA,131,Syarat diet,bge-m3,5,0.2
+3,TPL,162,Skrining,bge-m3,22,0.045454545454545456
+3,PARA,162,Skrining,bge-m3,36,0.027777777777777776
+3,TPL,163,Status gizi,bge-m3,1,1.0
+3,PARA,163,Status gizi,bge-m3,7,0.14285714285714285
+3,TPL,164,Biokimia,bge-m3,32,0.03125
+3,PARA,164,Biokimia,bge-m3,18,0.05555555555555555
+3,TPL,165,PES,bge-m3,7,0.14285714285714285
+3,PARA,165,PES,bge-m3,4,0.25
+3,TPL,166,Tujuan diet,bge-m3,2,0.5
+3,PARA,166,Tujuan diet,bge-m3,1,1.0
+3,TPL,167,Prinsip diet,bge-m3,25,0.04
+3,PARA,167,Prinsip diet,bge-m3,52,0.019230769230769232
+3,TPL,168,Syarat diet,bge-m3,5,0.2
+3,PARA,168,Syarat diet,bge-m3,7,0.14285714285714285
+3,TPL,206,Skrining,bge-m3,4,0.25
+3,PARA,206,Skrining,bge-m3,3,0.3333333333333333
+3,TPL,207,Status gizi,bge-m3,18,0.05555555555555555
+3,PARA,207,Status gizi,bge-m3,24,0.041666666666666664
+3,TPL,208,Biokimia,bge-m3,3,0.3333333333333333
+3,PARA,208,Biokimia,bge-m3,13,0.07692307692307693
+3,TPL,209,PES,bge-m3,10,0.1
+3,PARA,209,PES,bge-m3,9,0.1111111111111111
+3,TPL,210,Tujuan diet,bge-m3,1,1.0
+3,PARA,210,Tujuan diet,bge-m3,1,1.0
+3,TPL,211,Prinsip diet,bge-m3,2,0.5
+3,PARA,211,Prinsip diet,bge-m3,6,0.16666666666666666
+3,TPL,212,Syarat diet,bge-m3,15,0.06666666666666667
+3,PARA,212,Syarat diet,bge-m3,13,0.07692307692307693
+3,TPL,236,Skrining,bge-m3,1,1.0
+3,PARA,236,Skrining,bge-m3,1,1.0
+3,TPL,237,Status gizi,bge-m3,29,0.034482758620689655
+3,PARA,237,Status gizi,bge-m3,17,0.058823529411764705
+3,TPL,238,Biokimia,bge-m3,15,0.06666666666666667
+3,PARA,238,Biokimia,bge-m3,9,0.1111111111111111
+3,TPL,239,PES,bge-m3,2,0.5
+3,PARA,239,PES,bge-m3,2,0.5
+3,TPL,240,Tujuan diet,bge-m3,2,0.5
+3,PARA,240,Tujuan diet,bge-m3,1,1.0
+3,TPL,241,Prinsip diet,bge-m3,1,1.0
+3,PARA,241,Prinsip diet,bge-m3,2,0.5
+3,TPL,242,Syarat diet,bge-m3,61,0.01639344262295082
+3,PARA,242,Syarat diet,bge-m3,54,0.018518518518518517
+3,TPL,279,Skrining,bge-m3,1,1.0
+3,PARA,279,Skrining,bge-m3,2,0.5
+3,TPL,280,Status gizi,bge-m3,20,0.05
+3,PARA,280,Status gizi,bge-m3,8,0.125
+3,TPL,281,Biokimia,bge-m3,58,0.017241379310344827
+3,PARA,281,Biokimia,bge-m3,68,0.014705882352941176
+3,TPL,282,PES,bge-m3,4,0.25
+3,PARA,282,PES,bge-m3,5,0.2
+3,TPL,283,Tujuan diet,bge-m3,5,0.2
+3,PARA,283,Tujuan diet,bge-m3,17,0.058823529411764705
+3,TPL,284,Prinsip diet,bge-m3,5,0.2
+3,PARA,284,Prinsip diet,bge-m3,1,1.0
+3,TPL,285,Syarat diet,bge-m3,2,0.5
+3,PARA,285,Syarat diet,bge-m3,3,0.3333333333333333
+3,TPL,286,Skrining,bge-m3,5,0.2
+3,PARA,286,Skrining,bge-m3,2,0.5
+3,TPL,287,Status gizi,bge-m3,9,0.1111111111111111
+3,PARA,287,Status gizi,bge-m3,7,0.14285714285714285
+3,TPL,288,Biokimia,bge-m3,12,0.08333333333333333
+3,PARA,288,Biokimia,bge-m3,22,0.045454545454545456
+3,TPL,289,PES,bge-m3,12,0.08333333333333333
+3,PARA,289,PES,bge-m3,5,0.2
+3,TPL,290,Tujuan diet,bge-m3,1,1.0
+3,PARA,290,Tujuan diet,bge-m3,7,0.14285714285714285
+3,TPL,291,Prinsip diet,bge-m3,8,0.125
+3,PARA,291,Prinsip diet,bge-m3,18,0.05555555555555555
+3,TPL,292,Syarat diet,bge-m3,56,0.017857142857142856
+3,PARA,292,Syarat diet,bge-m3,59,0.01694915254237288
+3,TPL,438,Skrining,bge-m3,3,0.3333333333333333
+3,PARA,438,Skrining,bge-m3,4,0.25
+3,TPL,439,Status gizi,bge-m3,3,0.3333333333333333
+3,PARA,439,Status gizi,bge-m3,7,0.14285714285714285
+3,TPL,440,Biokimia,bge-m3,30,0.03333333333333333
+3,PARA,440,Biokimia,bge-m3,23,0.043478260869565216
+3,TPL,441,PES,bge-m3,4,0.25
+3,PARA,441,PES,bge-m3,4,0.25
+3,TPL,442,Tujuan diet,bge-m3,2,0.5
+3,PARA,442,Tujuan diet,bge-m3,7,0.14285714285714285
+3,TPL,443,Prinsip diet,bge-m3,7,0.14285714285714285
+3,PARA,443,Prinsip diet,bge-m3,3,0.3333333333333333
+3,TPL,444,Syarat diet,bge-m3,1,1.0
+3,PARA,444,Syarat diet,bge-m3,2,0.5
+3,TPL,519,Skrining,bge-m3,3,0.3333333333333333
+3,PARA,519,Skrining,bge-m3,3,0.3333333333333333
+3,TPL,520,Status gizi,bge-m3,8,0.125
+3,PARA,520,Status gizi,bge-m3,3,0.3333333333333333
+3,TPL,521,Biokimia,bge-m3,21,0.047619047619047616
+3,PARA,521,Biokimia,bge-m3,6,0.16666666666666666
+3,TPL,522,PES,bge-m3,14,0.07142857142857142
+3,PARA,522,PES,bge-m3,4,0.25
+3,TPL,523,Tujuan diet,bge-m3,6,0.16666666666666666
+3,PARA,523,Tujuan diet,bge-m3,3,0.3333333333333333
+3,TPL,524,Prinsip diet,bge-m3,28,0.03571428571428571
+3,PARA,524,Prinsip diet,bge-m3,34,0.029411764705882353
+3,TPL,525,Syarat diet,bge-m3,23,0.043478260869565216
+3,PARA,525,Syarat diet,bge-m3,13,0.07692307692307693
+3,TPL,526,Skrining,bge-m3,7,0.14285714285714285
+3,PARA,526,Skrining,bge-m3,7,0.14285714285714285
+3,TPL,527,Status gizi,bge-m3,1,1.0
+3,PARA,527,Status gizi,bge-m3,12,0.08333333333333333
+3,TPL,528,Biokimia,bge-m3,110,0.00909090909090909
+3,PARA,528,Biokimia,bge-m3,92,0.010869565217391304
+3,TPL,529,PES,bge-m3,11,0.09090909090909091
+3,PARA,529,PES,bge-m3,3,0.3333333333333333
+3,TPL,530,Tujuan diet,bge-m3,2,0.5
+3,PARA,530,Tujuan diet,bge-m3,5,0.2
+3,TPL,531,Prinsip diet,bge-m3,2,0.5
+3,PARA,531,Prinsip diet,bge-m3,3,0.3333333333333333
+3,TPL,532,Syarat diet,bge-m3,77,0.012987012987012988
+3,PARA,532,Syarat diet,bge-m3,39,0.02564102564102564
+3,TPL,554,Skrining,bge-m3,7,0.14285714285714285
+3,PARA,554,Skrining,bge-m3,8,0.125
+3,TPL,555,Status gizi,bge-m3,31,0.03225806451612903
+3,PARA,555,Status gizi,bge-m3,46,0.021739130434782608
+3,TPL,556,Biokimia,bge-m3,52,0.019230769230769232
+3,PARA,556,Biokimia,bge-m3,15,0.06666666666666667
+3,TPL,557,PES,bge-m3,12,0.08333333333333333
+3,PARA,557,PES,bge-m3,23,0.043478260869565216
+3,TPL,558,Tujuan diet,bge-m3,4,0.25
+3,PARA,558,Tujuan diet,bge-m3,1,1.0
+3,TPL,559,Prinsip diet,bge-m3,129,0.007751937984496124
+3,PARA,559,Prinsip diet,bge-m3,116,0.008620689655172414
+3,TPL,560,Syarat diet,bge-m3,84,0.011904761904761904
+3,PARA,560,Syarat diet,bge-m3,94,0.010638297872340425
+3,TPL,582,Skrining,bge-m3,7,0.14285714285714285
+3,PARA,582,Skrining,bge-m3,6,0.16666666666666666
+3,TPL,583,Status gizi,bge-m3,13,0.07692307692307693
+3,PARA,583,Status gizi,bge-m3,13,0.07692307692307693
+3,TPL,584,Biokimia,bge-m3,10,0.1
+3,PARA,584,Biokimia,bge-m3,42,0.023809523809523808
+3,TPL,585,PES,bge-m3,12,0.08333333333333333
+3,PARA,585,PES,bge-m3,15,0.06666666666666667
+3,TPL,586,Tujuan diet,bge-m3,1,1.0
+3,PARA,586,Tujuan diet,bge-m3,1,1.0
+3,TPL,587,Prinsip diet,bge-m3,1,1.0
+3,PARA,587,Prinsip diet,bge-m3,1,1.0
+3,TPL,588,Syarat diet,bge-m3,64,0.015625
+3,PARA,588,Syarat diet,bge-m3,92,0.010869565217391304
+3,TPL,625,Skrining,bge-m3,1,1.0
+3,PARA,625,Skrining,bge-m3,1,1.0
+3,TPL,626,Status gizi,bge-m3,3,0.3333333333333333
+3,PARA,626,Status gizi,bge-m3,2,0.5
+3,TPL,627,Biokimia,bge-m3,19,0.05263157894736842
+3,PARA,627,Biokimia,bge-m3,15,0.06666666666666667
+3,TPL,628,PES,bge-m3,7,0.14285714285714285
+3,PARA,628,PES,bge-m3,1,1.0
+3,TPL,629,Tujuan diet,bge-m3,4,0.25
+3,PARA,629,Tujuan diet,bge-m3,1,1.0
+3,TPL,630,Prinsip diet,bge-m3,19,0.05263157894736842
+3,PARA,630,Prinsip diet,bge-m3,33,0.030303030303030304
+3,TPL,631,Syarat diet,bge-m3,109,0.009174311926605505
+3,PARA,631,Syarat diet,bge-m3,81,0.012345679012345678
+3,TPL,672,Skrining,bge-m3,3,0.3333333333333333
+3,PARA,672,Skrining,bge-m3,2,0.5
+3,TPL,673,Status gizi,bge-m3,1,1.0
+3,PARA,673,Status gizi,bge-m3,2,0.5
+3,TPL,674,Biokimia,bge-m3,28,0.03571428571428571
+3,PARA,674,Biokimia,bge-m3,63,0.015873015873015872
+3,TPL,675,PES,bge-m3,2,0.5
+3,PARA,675,PES,bge-m3,3,0.3333333333333333
+3,TPL,676,Tujuan diet,bge-m3,2,0.5
+3,PARA,676,Tujuan diet,bge-m3,14,0.07142857142857142
+3,TPL,677,Prinsip diet,bge-m3,1,1.0
+3,PARA,677,Prinsip diet,bge-m3,3,0.3333333333333333
+3,TPL,678,Syarat diet,bge-m3,17,0.058823529411764705
+3,PARA,678,Syarat diet,bge-m3,11,0.09090909090909091
+3,TPL,687,Skrining,bge-m3,8,0.125
+3,PARA,687,Skrining,bge-m3,21,0.047619047619047616
+3,TPL,688,Status gizi,bge-m3,42,0.023809523809523808
+3,PARA,688,Status gizi,bge-m3,66,0.015151515151515152
+3,TPL,689,Biokimia,bge-m3,12,0.08333333333333333
+3,PARA,689,Biokimia,bge-m3,30,0.03333333333333333
+3,TPL,690,PES,bge-m3,16,0.0625
+3,PARA,690,PES,bge-m3,12,0.08333333333333333
+3,TPL,691,Tujuan diet,bge-m3,9,0.1111111111111111
+3,PARA,691,Tujuan diet,bge-m3,12,0.08333333333333333
+3,TPL,692,Prinsip diet,bge-m3,4,0.25
+3,PARA,692,Prinsip diet,bge-m3,2,0.5
+3,TPL,693,Syarat diet,bge-m3,13,0.07692307692307693
+3,PARA,693,Syarat diet,bge-m3,5,0.2
+3,TPL,694,Pedoman,bge-m3,36,0.027777777777777776
+3,PARA,694,Pedoman,bge-m3,36,0.027777777777777776
+3,TPL,730,Skrining,bge-m3,1,1.0
+3,PARA,730,Skrining,bge-m3,2,0.5
+3,TPL,731,Status gizi,bge-m3,21,0.047619047619047616
+3,PARA,731,Status gizi,bge-m3,6,0.16666666666666666
+3,TPL,732,PES,bge-m3,3,0.3333333333333333
+3,PARA,732,PES,bge-m3,4,0.25
+3,TPL,733,Tujuan diet,bge-m3,13,0.07692307692307693
+3,PARA,733,Tujuan diet,bge-m3,14,0.07142857142857142
+3,TPL,734,Prinsip diet,bge-m3,2,0.5
+3,PARA,734,Prinsip diet,bge-m3,8,0.125
+3,TPL,735,Syarat diet,bge-m3,6,0.16666666666666666
+3,PARA,735,Syarat diet,bge-m3,8,0.125
+3,TPL,743,Skrining,bge-m3,3,0.3333333333333333
+3,PARA,743,Skrining,bge-m3,4,0.25
+3,TPL,744,Status gizi,bge-m3,20,0.05
+3,PARA,744,Status gizi,bge-m3,10,0.1
+3,TPL,745,Biokimia,bge-m3,70,0.014285714285714285
+3,PARA,745,Biokimia,bge-m3,176,0.005681818181818182
+3,TPL,746,PES,bge-m3,19,0.05263157894736842
+3,PARA,746,PES,bge-m3,10,0.1
+3,TPL,747,Tujuan diet,bge-m3,9,0.1111111111111111
+3,PARA,747,Tujuan diet,bge-m3,3,0.3333333333333333
+3,TPL,748,Prinsip diet,bge-m3,5,0.2
+3,PARA,748,Prinsip diet,bge-m3,15,0.06666666666666667
+3,TPL,749,Syarat diet,bge-m3,84,0.011904761904761904
+3,PARA,749,Syarat diet,bge-m3,77,0.012987012987012988
+3,TPL,834,Skrining,bge-m3,5,0.2
+3,PARA,834,Skrining,bge-m3,2,0.5
+3,TPL,835,Status gizi,bge-m3,9,0.1111111111111111
+3,PARA,835,Status gizi,bge-m3,8,0.125
+3,TPL,836,Biokimia,bge-m3,28,0.03571428571428571
+3,PARA,836,Biokimia,bge-m3,26,0.038461538461538464
+3,TPL,837,PES,bge-m3,28,0.03571428571428571
+3,PARA,837,PES,bge-m3,5,0.2
+3,TPL,838,Tujuan diet,bge-m3,1,1.0
+3,PARA,838,Tujuan diet,bge-m3,1,1.0
+3,TPL,839,Prinsip diet,bge-m3,38,0.02631578947368421
+3,PARA,839,Prinsip diet,bge-m3,14,0.07142857142857142
+3,TPL,840,Syarat diet,bge-m3,11,0.09090909090909091
+3,PARA,840,Syarat diet,bge-m3,3,0.3333333333333333
+3,TPL,855,Skrining,bge-m3,2,0.5
+3,PARA,855,Skrining,bge-m3,2,0.5
+3,TPL,856,Status gizi,bge-m3,7,0.14285714285714285
+3,PARA,856,Status gizi,bge-m3,5,0.2
+3,TPL,857,Biokimia,bge-m3,12,0.08333333333333333
+3,PARA,857,Biokimia,bge-m3,23,0.043478260869565216
+3,TPL,858,PES,bge-m3,9,0.1111111111111111
+3,PARA,858,PES,bge-m3,18,0.05555555555555555
+3,TPL,859,Tujuan diet,bge-m3,1,1.0
+3,PARA,859,Tujuan diet,bge-m3,2,0.5
+3,TPL,860,Prinsip diet,bge-m3,2,0.5
+3,PARA,860,Prinsip diet,bge-m3,1,1.0
+3,TPL,861,Syarat diet,bge-m3,35,0.02857142857142857
+3,PARA,861,Syarat diet,bge-m3,24,0.041666666666666664
+3,TPL,869,Skrining,bge-m3,3,0.3333333333333333
+3,PARA,869,Skrining,bge-m3,3,0.3333333333333333
+3,TPL,870,Status gizi,bge-m3,25,0.04
+3,PARA,870,Status gizi,bge-m3,29,0.034482758620689655
+3,TPL,871,Biokimia,bge-m3,1,1.0
+3,PARA,871,Biokimia,bge-m3,3,0.3333333333333333
+3,TPL,872,PES,bge-m3,14,0.07142857142857142
+3,PARA,872,PES,bge-m3,3,0.3333333333333333
+3,TPL,873,Tujuan diet,bge-m3,14,0.07142857142857142
+3,PARA,873,Tujuan diet,bge-m3,12,0.08333333333333333
+3,TPL,874,Prinsip diet,bge-m3,2,0.5
+3,PARA,874,Prinsip diet,bge-m3,1,1.0
+3,TPL,875,Syarat diet,bge-m3,8,0.125
+3,PARA,875,Syarat diet,bge-m3,5,0.2
+3,TPL,897,Skrining,bge-m3,9,0.1111111111111111
+3,PARA,897,Skrining,bge-m3,4,0.25
+3,TPL,898,Status gizi,bge-m3,3,0.3333333333333333
+3,PARA,898,Status gizi,bge-m3,3,0.3333333333333333
+3,TPL,899,Biokimia,bge-m3,14,0.07142857142857142
+3,PARA,899,Biokimia,bge-m3,5,0.2
+3,TPL,900,PES,bge-m3,21,0.047619047619047616
+3,PARA,900,PES,bge-m3,13,0.07692307692307693
+3,TPL,901,Tujuan diet,bge-m3,45,0.022222222222222223
+3,PARA,901,Tujuan diet,bge-m3,70,0.014285714285714285
+3,TPL,902,Prinsip diet,bge-m3,33,0.030303030303030304
+3,PARA,902,Prinsip diet,bge-m3,29,0.034482758620689655
+3,TPL,903,Syarat diet,bge-m3,9,0.1111111111111111
+3,PARA,903,Syarat diet,bge-m3,6,0.16666666666666666

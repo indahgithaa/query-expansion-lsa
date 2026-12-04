@@ -1,0 +1,12 @@
+populasi C1 bernilai: 3975 jawaban, skor < 1: 15.1%
+jawaban: 20, pernyataan (task): 85
+method    Baseline  LSA-QE  RM3
+stratum                        
+skor < 1         4       5    1
+skor = 1         4       2    4
+vonis juri per strata:
+ judge_verdict   0   1
+stratum              
+skor < 1       16  31
+skor = 1        0  38
+panjang konteks per jawaban (karakter) median: 4594 maks: 4999

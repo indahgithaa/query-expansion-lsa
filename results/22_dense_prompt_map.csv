@@ -1,0 +1,3445 @@
+seed,scenario,qid,qtype,method,pid
+1,TPL,77,Skrining,Dense,93c7bfaeb0cd1b89
+1,PARA,77,Skrining,Dense,9ca96244b32410ac
+1,TPL,78,Status gizi,Dense,429aa469551c2363
+1,PARA,78,Status gizi,Dense,a2178ffbc7a2c274
+1,TPL,79,Biokimia,Dense,8077f98a4b755925
+1,PARA,79,Biokimia,Dense,5602cfa3698b297d
+1,TPL,80,PES,Dense,57630dcae1a7f48f
+1,PARA,80,PES,Dense,a2ffae30828f59fa
+1,TPL,81,Tujuan diet,Dense,a219544ff345644e
+1,PARA,81,Tujuan diet,Dense,f5c9871300c38ce3
+1,TPL,82,Syarat diet,Dense,f1fece666ab1cc5e
+1,PARA,82,Syarat diet,Dense,7421fb26b9683500
+1,TPL,111,Skrining,Dense,9d255d10ad7818c6
+1,PARA,111,Skrining,Dense,33a89783cd11897a
+1,TPL,112,Status gizi,Dense,797f334bb9f85bcc
+1,PARA,112,Status gizi,Dense,07db3daa95f25727
+1,TPL,113,Biokimia,Dense,8fe249f7d6f91741
+1,PARA,113,Biokimia,Dense,fe4e98f8fa4daa0b
+1,TPL,114,PES,Dense,b6e104666cc35196
+1,PARA,114,PES,Dense,746e9478e83a88d4
+1,TPL,115,Tujuan diet,Dense,60cc4d2b7b5b3150
+1,PARA,115,Tujuan diet,Dense,95ad3a9d93fd1186
+1,TPL,116,Prinsip diet,Dense,38620c8c290d2236
+1,PARA,116,Prinsip diet,Dense,0f8b71473bf16309
+1,TPL,117,Syarat diet,Dense,497ac7d457da9058
+1,PARA,117,Syarat diet,Dense,ca0cc9a27b24daf4
+1,TPL,132,Skrining,Dense,38de2445aa6820a4
+1,PARA,132,Skrining,Dense,efad2daac90beaab
+1,TPL,133,Status gizi,Dense,1ec6340aa032c9f7
+1,PARA,133,Status gizi,Dense,37199cc0e895c52b
+1,TPL,134,Biokimia,Dense,365197c136dcc916
+1,PARA,134,Biokimia,Dense,ce2cf35dd385eddb
+1,TPL,135,PES,Dense,1a2446b6343c5d58
+1,PARA,135,PES,Dense,2911cee03757ae19
+1,TPL,136,Tujuan diet,Dense,f2642c74026a462e
+1,PARA,136,Tujuan diet,Dense,fabde66c563e8827
+1,TPL,137,Prinsip diet,Dense,c05f73c9c79aee3a
+1,PARA,137,Prinsip diet,Dense,4e268bb1b6cd50df
+1,TPL,138,Syarat diet,Dense,b886ba36bc720a8b
+1,PARA,138,Syarat diet,Dense,13a7a3b8b6aee06d
+1,TPL,139,Skrining,Dense,15e3fd84621cb3b6
+1,PARA,139,Skrining,Dense,291fced4fee25a24
+1,TPL,140,Status gizi,Dense,37ec70f90c06e203
+1,PARA,140,Status gizi,Dense,c75e1f1c09be5640
+1,TPL,141,Biokimia,Dense,b75c11bbd65f03bc
+1,PARA,141,Biokimia,Dense,b45042eb8ca0acd7
+1,TPL,142,PES,Dense,0cb225812bdd4fa7
+1,PARA,142,PES,Dense,512aa014d60264f4
+1,TPL,143,Tujuan diet,Dense,b1e63668ab94b556
+1,PARA,143,Tujuan diet,Dense,b72b8a885bd24e97
+1,TPL,144,Prinsip diet,Dense,1d5cbec70d9e3a52
+1,PARA,144,Prinsip diet,Dense,0b616bf5b0eaa99b
+1,TPL,145,Syarat diet,Dense,707075d61f591ced
+1,PARA,145,Syarat diet,Dense,3de2b49be025a97c
+1,TPL,146,Skrining,Dense,ef0e71489ae6300d
+1,PARA,146,Skrining,Dense,561ecf2d1023af69
+1,TPL,147,Status gizi,Dense,3224966c212f9672
+1,PARA,147,Status gizi,Dense,ec41eaf147097616
+1,TPL,148,Biokimia,Dense,51de4a76d9123941
+1,PARA,148,Biokimia,Dense,0b461f766e0023e5
+1,TPL,149,PES,Dense,6eea30d3b74bea37
+1,PARA,149,PES,Dense,3914dc678d79ce08
+1,TPL,150,Tujuan diet,Dense,79b10c8528525e08
+1,PARA,150,Tujuan diet,Dense,98443509df9ae499
+1,TPL,151,Prinsip diet,Dense,d67c2bb54b825e1a
+1,PARA,151,Prinsip diet,Dense,a270dcdc032d13e8
+1,TPL,152,Syarat diet,Dense,7a7b95c9b33c0a6e
+1,PARA,152,Syarat diet,Dense,d2dba3d3f9851aaf
+1,TPL,153,Pedoman,Dense,6283a248adcd1b90
+1,PARA,153,Pedoman,Dense,79cff346747b3752
+1,TPL,154,Skrining,Dense,7531dcd31d0b0855
+1,PARA,154,Skrining,Dense,bd5b0a7af4085ad5
+1,TPL,155,Status gizi,Dense,46366fc1dd60e055
+1,PARA,155,Status gizi,Dense,ecdc2cf7f1898f69
+1,TPL,156,Biokimia,Dense,e166f894f75adaff
+1,PARA,156,Biokimia,Dense,2704f19e4da3f50d
+1,TPL,157,PES,Dense,c2b9e5d0b944f875
+1,PARA,157,PES,Dense,b1e4b3336b559244
+1,TPL,158,Tujuan diet,Dense,4ad34ea09377b48e
+1,PARA,158,Tujuan diet,Dense,b62ef917c697aee6
+1,TPL,159,Prinsip diet,Dense,dd141690cfcb1a8c
+1,PARA,159,Prinsip diet,Dense,549fd51c41ee6977
+1,TPL,160,Syarat diet,Dense,1684d1ac6f3dc7f4
+1,PARA,160,Syarat diet,Dense,51f4da27c3c2970b
+1,TPL,161,Pedoman,Dense,9e23032db8984c9e
+1,PARA,161,Pedoman,Dense,c18079fcd6293ec5
+1,TPL,169,Skrining,Dense,bc2100a51474be78
+1,PARA,169,Skrining,Dense,0677c5e4ffab74ce
+1,TPL,170,Status gizi,Dense,67db63c6ffd173d8
+1,PARA,170,Status gizi,Dense,2e7a2f7ff2e5ec36
+1,TPL,171,Biokimia,Dense,62a970ba1f55b121
+1,PARA,171,Biokimia,Dense,24d831250dad7523
+1,TPL,172,PES,Dense,e9ff4aeef3417fa3
+1,PARA,172,PES,Dense,c40fee0f8451ad59
+1,TPL,173,Tujuan diet,Dense,4eaf0ce195527aab
+1,PARA,173,Tujuan diet,Dense,b9c5d0c1369813d3
+1,TPL,174,Prinsip diet,Dense,c56c7c1a835f82c7
+1,PARA,174,Prinsip diet,Dense,b831072f4c953e64
+1,TPL,175,Syarat diet,Dense,b660ab2ff1f2cd43
+1,PARA,175,Syarat diet,Dense,70eaafe57e43a79d
+1,TPL,191,Skrining,Dense,efeeffd2c1051b3b
+1,PARA,191,Skrining,Dense,986a45bf75be51ea
+1,TPL,192,Status gizi,Dense,7d71930d929d68bb
+1,PARA,192,Status gizi,Dense,7d98c8001e82e0c3
+1,TPL,193,Biokimia,Dense,e2f8389e8bfc9fd6
+1,PARA,193,Biokimia,Dense,ccae8f6666554cdd
+1,TPL,194,PES,Dense,1a191a8fc74b1b12
+1,PARA,194,PES,Dense,e07d994c53823f8f
+1,TPL,195,Tujuan diet,Dense,a04a3ba98d52e353
+1,PARA,195,Tujuan diet,Dense,a880621107507f3b
+1,TPL,196,Prinsip diet,Dense,3705e83e76319f97
+1,PARA,196,Prinsip diet,Dense,646377b90ffca65e
+1,TPL,197,Syarat diet,Dense,9ce1f9f20d9deef3
+1,PARA,197,Syarat diet,Dense,a84ab607ead6e070
+1,TPL,264,Skrining,Dense,da4cc39cf9d917ac
+1,PARA,264,Skrining,Dense,93f685a605b396f7
+1,TPL,265,Status gizi,Dense,3d4f56c0939601dc
+1,PARA,265,Status gizi,Dense,d2a2e735d38fb240
+1,TPL,266,Biokimia,Dense,bba60990ff37b6eb
+1,PARA,266,Biokimia,Dense,19a573b5f7ee6bb7
+1,TPL,267,PES,Dense,d19805ec1ff98b6e
+1,PARA,267,PES,Dense,cda164514f752780
+1,TPL,268,Tujuan diet,Dense,2e06cb0a9b902bfe
+1,PARA,268,Tujuan diet,Dense,fc6a0c0b00fbeaa0
+1,TPL,269,Prinsip diet,Dense,fd0ba167c5eda6e9
+1,PARA,269,Prinsip diet,Dense,685a881ecf3dd64d
+1,TPL,270,Syarat diet,Dense,260cc41ed490dfe8
+1,PARA,270,Syarat diet,Dense,446c6c325542d705
+1,TPL,271,Pedoman,Dense,c1d0a50f75a10856
+1,PARA,271,Pedoman,Dense,6ba11361b9ff5b0c
+1,TPL,272,Skrining,Dense,f5ba6a6e03600416
+1,PARA,272,Skrining,Dense,6ed4fcec306973e4
+1,TPL,273,Status gizi,Dense,e009c7f170f4d46c
+1,PARA,273,Status gizi,Dense,0249fb06efa26ef0
+1,TPL,274,Biokimia,Dense,9233851b0190575d
+1,PARA,274,Biokimia,Dense,7cb624f423ec5596
+1,TPL,275,PES,Dense,4407ec9180abd839
+1,PARA,275,PES,Dense,7d5c324a05ccaf63
+1,TPL,276,Tujuan diet,Dense,7daf43debd07e0da
+1,PARA,276,Tujuan diet,Dense,f728f87afd59df56
+1,TPL,277,Prinsip diet,Dense,84baad3596ee1910
+1,PARA,277,Prinsip diet,Dense,778cd6d3d87cea03
+1,TPL,278,Syarat diet,Dense,f4d9fbc49248511a
+1,PARA,278,Syarat diet,Dense,f93acaff68dce1f6
+1,TPL,314,Skrining,Dense,bd619b77562a94f4
+1,PARA,314,Skrining,Dense,77930f80e60df760
+1,TPL,315,Status gizi,Dense,35d873973dd2727d
+1,PARA,315,Status gizi,Dense,aaff711be5382665
+1,TPL,316,Biokimia,Dense,b4ae37994fa18261
+1,PARA,316,Biokimia,Dense,394d642c1b8e579b
+1,TPL,317,PES,Dense,ad9adea3f5dfa28f
+1,PARA,317,PES,Dense,02cd4ae8c3e0525b
+1,TPL,318,Tujuan diet,Dense,7bcbdc8b6b3e007b
+1,PARA,318,Tujuan diet,Dense,b8769c49351524da
+1,TPL,319,Prinsip diet,Dense,5cf74bccf7db66dd
+1,PARA,319,Prinsip diet,Dense,57555fce7f31ed86
+1,TPL,320,Syarat diet,Dense,e2b4d1cd9b020306
+1,PARA,320,Syarat diet,Dense,07ed7898834e4d31
+1,TPL,321,Pedoman,Dense,7110d53f44e72d90
+1,PARA,321,Pedoman,Dense,e04c8d5674a63700
+1,TPL,423,Skrining,Dense,58c44e11add8622c
+1,PARA,423,Skrining,Dense,a6849b95205342ae
+1,TPL,424,Status gizi,Dense,86660a474f47a33c
+1,PARA,424,Status gizi,Dense,ff4ca766e81184c9
+1,TPL,425,Biokimia,Dense,a9607ce804fd1610
+1,PARA,425,Biokimia,Dense,4aca7f98efd69320
+1,TPL,426,PES,Dense,4d1335f1f7fe36d5
+1,PARA,426,PES,Dense,26ee464d27daaf31
+1,TPL,427,Tujuan diet,Dense,4435e98c240642ff
+1,PARA,427,Tujuan diet,Dense,66543cb9c834aebf
+1,TPL,428,Prinsip diet,Dense,d2fb2299a5f467ad
+1,PARA,428,Prinsip diet,Dense,fb5709af1600ed53
+1,TPL,429,Syarat diet,Dense,a9991370f55954c6
+1,PARA,429,Syarat diet,Dense,ba07df9876df20ca
+1,TPL,430,Pedoman,Dense,41dbf3cc70bffe0d
+1,PARA,430,Pedoman,Dense,abfb455a1e2491d2
+1,TPL,526,Skrining,Dense,1a4e79ee213953ad
+1,PARA,526,Skrining,Dense,8edc5a8adffe7a9d
+1,TPL,527,Status gizi,Dense,877370209a15ee25
+1,PARA,527,Status gizi,Dense,e1316a44db2ba640
+1,TPL,528,Biokimia,Dense,9f5e818aa26ccfff
+1,PARA,528,Biokimia,Dense,72da525be8d318ea
+1,TPL,529,PES,Dense,286856b65d0d195e
+1,PARA,529,PES,Dense,e7d44c0064f976db
+1,TPL,530,Tujuan diet,Dense,b2c7973bfcd6fadc
+1,PARA,530,Tujuan diet,Dense,ab24f0538c58ee85
+1,TPL,531,Prinsip diet,Dense,431cf37db07d8dc9
+1,PARA,531,Prinsip diet,Dense,909b2b6b45130140
+1,TPL,532,Syarat diet,Dense,a7f25ab763799f67
+1,PARA,532,Syarat diet,Dense,aa344ba5e29cc97e
+1,TPL,533,Skrining,Dense,c9f448950599f403
+1,PARA,533,Skrining,Dense,8dd26a24ebdb0fd2
+1,TPL,534,Status gizi,Dense,3e58b97e1bc3b1ed
+1,PARA,534,Status gizi,Dense,bcac9e0e9e655097
+1,TPL,535,Biokimia,Dense,0d4a5f994ff36d35
+1,PARA,535,Biokimia,Dense,c421e679ac2fafcf
+1,TPL,536,PES,Dense,7123ec67f797b100
+1,PARA,536,PES,Dense,a0cd1198fe840553
+1,TPL,537,Tujuan diet,Dense,29180a1897b6930b
+1,PARA,537,Tujuan diet,Dense,2838b621e0e667ce
+1,TPL,538,Prinsip diet,Dense,35abd945fda2bce4
+1,PARA,538,Prinsip diet,Dense,b5cfa7cd064538a6
+1,TPL,539,Syarat diet,Dense,fc5b71bdfc7dc5e2
+1,PARA,539,Syarat diet,Dense,6fe1a66c8a6189c4
+1,TPL,625,Skrining,Dense,50e9f1c058726a1a
+1,PARA,625,Skrining,Dense,cc6ab782a9041719
+1,TPL,626,Status gizi,Dense,c849d42e4c24833b
+1,PARA,626,Status gizi,Dense,43874e11c41d8e8c
+1,TPL,627,Biokimia,Dense,62f853c943896ace
+1,PARA,627,Biokimia,Dense,26ed47db371b29a9
+1,TPL,628,PES,Dense,221e7a6afc5e447f
+1,PARA,628,PES,Dense,70bf93871e674852
+1,TPL,629,Tujuan diet,Dense,068dc89fda03f022
+1,PARA,629,Tujuan diet,Dense,4e96e8baf66eb8a7
+1,TPL,630,Prinsip diet,Dense,36614dfce841a325
+1,PARA,630,Prinsip diet,Dense,ea18e81a7c463876
+1,TPL,631,Syarat diet,Dense,59acae1a9431e228
+1,PARA,631,Syarat diet,Dense,3db897dba8c0576d
+1,TPL,664,Skrining,Dense,ca0f7f3e708ffaef
+1,PARA,664,Skrining,Dense,5716f0627f4d6e40
+1,TPL,665,Status gizi,Dense,676fabb98b47b503
+1,PARA,665,Status gizi,Dense,d18cbefa72d4674b
+1,TPL,666,Biokimia,Dense,cdd865c39b43b10e
+1,PARA,666,Biokimia,Dense,6d2fe0e788650303
+1,TPL,667,PES,Dense,f5833ff8fc81ca77
+1,PARA,667,PES,Dense,857606f8a4cae895
+1,TPL,668,Tujuan diet,Dense,f15e7af41bf49495
+1,PARA,668,Tujuan diet,Dense,8cb63bea7f0eae89
+1,TPL,669,Prinsip diet,Dense,712810017123d949
+1,PARA,669,Prinsip diet,Dense,2f27c0c212fba184
+1,TPL,670,Syarat diet,Dense,2f0580a2a83115ff
+1,PARA,670,Syarat diet,Dense,41a30200ee60ae33
+1,TPL,671,Pedoman,Dense,d4c7a9fdc388f7d6
+1,PARA,671,Pedoman,Dense,a77378aed31a8d4f
+1,TPL,695,Skrining,Dense,4966bd8daf834c30
+1,PARA,695,Skrining,Dense,9899aca938c9bc74
+1,TPL,696,Status gizi,Dense,313819156c06e000
+1,PARA,696,Status gizi,Dense,2c6226b7d9cb26b2
+1,TPL,697,Biokimia,Dense,b8701e85f2f01fa2
+1,PARA,697,Biokimia,Dense,caaadd81ec890ac0
+1,TPL,698,PES,Dense,6e132461a78dd1b0
+1,PARA,698,PES,Dense,a0261dd4b7d83da1
+1,TPL,699,Tujuan diet,Dense,6affc3aca1c1fbdb
+1,PARA,699,Tujuan diet,Dense,2ae016ddc5b97c4f
+1,TPL,700,Prinsip diet,Dense,7aa979577c25a964
+1,PARA,700,Prinsip diet,Dense,9cbf6047f7da8826
+1,TPL,701,Syarat diet,Dense,2987243d0924c7fc
+1,PARA,701,Syarat diet,Dense,7eab38c1bf3e9881
+1,TPL,736,Skrining,Dense,d72cfab63d86486f
+1,PARA,736,Skrining,Dense,22298ff80db4a263
+1,TPL,737,Status gizi,Dense,2843c268b83df0ab
+1,PARA,737,Status gizi,Dense,7d8ae9b3708e345e
+1,TPL,738,Biokimia,Dense,645eed8225fc4cfb
+1,PARA,738,Biokimia,Dense,8a1af683c6f2837e
+1,TPL,739,PES,Dense,c789d4d70a34b583
+1,PARA,739,PES,Dense,8dd16d2786cdb20e
+1,TPL,740,Tujuan diet,Dense,322011b36c9515b5
+1,PARA,740,Tujuan diet,Dense,d7d10f8704f5f098
+1,TPL,741,Prinsip diet,Dense,66c7fd1e4a57e057
+1,PARA,741,Prinsip diet,Dense,bbe2b020ee1365d9
+1,TPL,742,Syarat diet,Dense,62388d2a3c6cfb30
+1,PARA,742,Syarat diet,Dense,848744b0bf3c99cc
+1,TPL,757,Skrining,Dense,bd6a77ff43973ba6
+1,PARA,757,Skrining,Dense,9295d4d3f471d0b3
+1,TPL,758,Status gizi,Dense,df88fc04d8deac73
+1,PARA,758,Status gizi,Dense,2831cd6ccebe9f84
+1,TPL,759,Biokimia,Dense,a6a2543241263d0f
+1,PARA,759,Biokimia,Dense,64e7cbce3faae481
+1,TPL,760,PES,Dense,acb39c8e4410f24b
+1,PARA,760,PES,Dense,d2d063b83b5d78ee
+1,TPL,761,Tujuan diet,Dense,353a762ab41f96bc
+1,PARA,761,Tujuan diet,Dense,4d0df3d46adc47d0
+1,TPL,762,Prinsip diet,Dense,2ae8c3e08ef8b7cf
+1,PARA,762,Prinsip diet,Dense,7d13a589e036f727
+1,TPL,763,Syarat diet,Dense,b9e3e1da9af45b0d
+1,PARA,763,Syarat diet,Dense,9e8cb77786624f7c
+1,TPL,807,Skrining,Dense,6fadea8c0fa583c6
+1,PARA,807,Skrining,Dense,67af73a2ec83ae98
+1,TPL,808,Status gizi,Dense,ac8cdcfbd12162e0
+1,PARA,808,Status gizi,Dense,d38fbf88447313b0
+1,TPL,809,Biokimia,Dense,c9f4965dbfebdab4
+1,PARA,809,Biokimia,Dense,b056d34f030f0aa2
+1,TPL,810,PES,Dense,5f9c2e36e2e04e34
+1,PARA,810,PES,Dense,6e0e09ab258317cc
+1,TPL,811,Tujuan diet,Dense,693d7e802330d2b4
+1,PARA,811,Tujuan diet,Dense,056374aa2959479d
+1,TPL,812,Prinsip diet,Dense,77c14b00da31e1c2
+1,PARA,812,Prinsip diet,Dense,59fe4b82c2601c1d
+1,TPL,813,Syarat diet,Dense,c2709881204bf7bc
+1,PARA,813,Syarat diet,Dense,51937531b2212faf
+1,TPL,821,Skrining,Dense,c22a67257ed7b7e1
+1,PARA,821,Skrining,Dense,40bce7a4dcffbdf0
+1,TPL,822,Status gizi,Dense,f23b0c220c79902f
+1,PARA,822,Status gizi,Dense,8bfa79e68fa44486
+1,TPL,823,Biokimia,Dense,1139942dd5db80de
+1,PARA,823,Biokimia,Dense,e7e314e917d68c33
+1,TPL,824,PES,Dense,8367973b0e13945f
+1,PARA,824,PES,Dense,ae4d195576d99544
+1,TPL,825,Tujuan diet,Dense,d36444eaa5df49cb
+1,PARA,825,Tujuan diet,Dense,985d2c622bb5eddd
+1,TPL,826,Prinsip diet,Dense,e9992ed58c3e1921
+1,PARA,826,Prinsip diet,Dense,6302465fcbc1fefa
+1,TPL,827,Syarat diet,Dense,df48c3c16ac4dd84
+1,PARA,827,Syarat diet,Dense,26349e4a268f95bc
+1,TPL,869,Skrining,Dense,de74c43307ccb47c
+1,PARA,869,Skrining,Dense,e4af9d95b59b3853
+1,TPL,870,Status gizi,Dense,17dde175ee5f9f96
+1,PARA,870,Status gizi,Dense,21b8328cc396a088
+1,TPL,871,Biokimia,Dense,1fe715149e0675d0
+1,PARA,871,Biokimia,Dense,fe5e8d1a50c152f7
+1,TPL,872,PES,Dense,b10a59f2219c0d0f
+1,PARA,872,PES,Dense,e2109736b5a0a8be
+1,TPL,873,Tujuan diet,Dense,6341154db237276b
+1,PARA,873,Tujuan diet,Dense,195a2d38996f1a61
+1,TPL,874,Prinsip diet,Dense,4eb3f4a91a42a4c9
+1,PARA,874,Prinsip diet,Dense,88777f0cda3a1f95
+1,TPL,875,Syarat diet,Dense,e30a6d8ac745a4e1
+1,PARA,875,Syarat diet,Dense,205188bbcafb83fa
+1,TPL,890,Skrining,Dense,75c0e069ca75553c
+1,PARA,890,Skrining,Dense,c3e088a320f8123b
+1,TPL,891,Status gizi,Dense,537123ad575e189e
+1,PARA,891,Status gizi,Dense,e4db56b8866eb628
+1,TPL,892,Biokimia,Dense,47ba7eb8cb99bede
+1,PARA,892,Biokimia,Dense,556ec465f866aa39
+1,TPL,893,PES,Dense,9557f75d76178203
+1,PARA,893,PES,Dense,dcd4f12ce5a5637d
+1,TPL,894,Tujuan diet,Dense,1dad4dc7c944434d
+1,PARA,894,Tujuan diet,Dense,4880823874920bd7
+1,TPL,895,Prinsip diet,Dense,81af11a79ed31691
+1,PARA,895,Prinsip diet,Dense,4adc72797167e0f8
+1,TPL,896,Syarat diet,Dense,5b5378d2c930523e
+1,PARA,896,Syarat diet,Dense,0f6c166bbf366674
+1,TPL,904,Skrining,Dense,e5bb968c60ddeef5
+1,PARA,904,Skrining,Dense,7180ab4fb0241c42
+1,TPL,905,Status gizi,Dense,6e9c5b0986ff9328
+1,PARA,905,Status gizi,Dense,3c7d98fb3755b4e1
+1,TPL,906,Biokimia,Dense,2d8ded3f5ba0ca0b
+1,PARA,906,Biokimia,Dense,1876142a2bb3fac3
+1,TPL,907,PES,Dense,da1c317c1c504066
+1,PARA,907,PES,Dense,fea110dfc4fe4182
+1,TPL,908,Tujuan diet,Dense,9c8d1e44808bcfe7
+1,PARA,908,Tujuan diet,Dense,75889e2ae2a8f14e
+1,TPL,909,Prinsip diet,Dense,5af2456a127d8fe2
+1,PARA,909,Prinsip diet,Dense,8e29961371efe7cf
+1,TPL,910,Syarat diet,Dense,3f886528bc66d1fc
+1,PARA,910,Syarat diet,Dense,35d2c8079bb4b308
+2,TPL,21,Skrining,Dense,4bdbaf4d8b34fbaa
+2,PARA,21,Skrining,Dense,e6a25bc021a16a10
+2,TPL,22,Status gizi,Dense,5b981c8bd5eec2ec
+2,PARA,22,Status gizi,Dense,74b9096714fb62af
+2,TPL,23,Biokimia,Dense,007ca21c5156e212
+2,PARA,23,Biokimia,Dense,7e70fa26ef218e36
+2,TPL,24,PES,Dense,d0124982b63eb8ec
+2,PARA,24,PES,Dense,50bddd92fe35225b
+2,TPL,25,Tujuan diet,Dense,8998899ac7381019
+2,PARA,25,Tujuan diet,Dense,dab74f1e70b729eb
+2,TPL,26,Prinsip diet,Dense,d6f8ea0d83aa0615
+2,PARA,26,Prinsip diet,Dense,7554e9636c1f29a0
+2,TPL,27,Syarat diet,Dense,ff3597f67e6805a0
+2,PARA,27,Syarat diet,Dense,3bd777946ad9383d
+2,TPL,63,Skrining,Dense,ae890b90c6432387
+2,PARA,63,Skrining,Dense,3cd2ff6321d1c561
+2,TPL,64,Status gizi,Dense,cc74102e643a763e
+2,PARA,64,Status gizi,Dense,f55e6d4176b65f9c
+2,TPL,65,Biokimia,Dense,54795bd874230a54
+2,PARA,65,Biokimia,Dense,2ab5f2281f5a1804
+2,TPL,66,PES,Dense,3f8451b2aa70ab1e
+2,PARA,66,PES,Dense,f64c3a797511c5c8
+2,TPL,67,Tujuan diet,Dense,c338c9f13098b31b
+2,PARA,67,Tujuan diet,Dense,cd3e2f0faa4272f2
+2,TPL,68,Prinsip diet,Dense,7fcd8b8174533acd
+2,PARA,68,Prinsip diet,Dense,f1ece33475c92eac
+2,TPL,69,Syarat diet,Dense,d6617d76997225ea
+2,PARA,69,Syarat diet,Dense,2776eaac026d785e
+2,TPL,125,Skrining,Dense,77666eb5d7dd9569
+2,PARA,125,Skrining,Dense,6a8e6d9d8a493740
+2,TPL,126,Status gizi,Dense,3e767456ae30c0cc
+2,PARA,126,Status gizi,Dense,203d5703c313eaaa
+2,TPL,127,Biokimia,Dense,9f8a55e02c8fced0
+2,PARA,127,Biokimia,Dense,fd018f46fa6322b3
+2,TPL,128,PES,Dense,16a43a4eefa90ce9
+2,PARA,128,PES,Dense,125ac8fc62c06e1f
+2,TPL,129,Tujuan diet,Dense,9b3ad737dccda3b4
+2,PARA,129,Tujuan diet,Dense,b0ca16ba8f6f95cc
+2,TPL,130,Prinsip diet,Dense,3b8840b933734688
+2,PARA,130,Prinsip diet,Dense,0d4bb4f01e55f642
+2,TPL,131,Syarat diet,Dense,0b8a6bbb7dd796de
+2,PARA,131,Syarat diet,Dense,d48e4903e81b5566
+2,TPL,146,Skrining,Dense,ef0e71489ae6300d
+2,PARA,146,Skrining,Dense,2e3875fff3cf0b52
+2,TPL,147,Status gizi,Dense,3224966c212f9672
+2,PARA,147,Status gizi,Dense,e997afa150da8c94
+2,TPL,148,Biokimia,Dense,51de4a76d9123941
+2,PARA,148,Biokimia,Dense,85d254bf7e73f03b
+2,TPL,149,PES,Dense,6eea30d3b74bea37
+2,PARA,149,PES,Dense,db452120c0562260
+2,TPL,150,Tujuan diet,Dense,79b10c8528525e08
+2,PARA,150,Tujuan diet,Dense,9eedf264203567ba
+2,TPL,151,Prinsip diet,Dense,d67c2bb54b825e1a
+2,PARA,151,Prinsip diet,Dense,ccc1cc6ce6ceb1d2
+2,TPL,152,Syarat diet,Dense,7a7b95c9b33c0a6e
+2,PARA,152,Syarat diet,Dense,d2dba3d3f9851aaf
+2,TPL,153,Pedoman,Dense,6283a248adcd1b90
+2,PARA,153,Pedoman,Dense,dd3f596eaf630525
+2,TPL,176,Skrining,Dense,6c3197b3d0bd4777
+2,PARA,176,Skrining,Dense,106c17f18fcaab13
+2,TPL,177,Status gizi,Dense,371b90958e724534
+2,PARA,177,Status gizi,Dense,5a16428b55708551
+2,TPL,178,Biokimia,Dense,35d31dc197a348ad
+2,PARA,178,Biokimia,Dense,ec1eb7ba5ac3b0c2
+2,TPL,179,PES,Dense,f044169def6ad79d
+2,PARA,179,PES,Dense,c989bcf16a5f289a
+2,TPL,180,Tujuan diet,Dense,961257e042aca196
+2,PARA,180,Tujuan diet,Dense,62a8240f59d1fb4a
+2,TPL,181,Prinsip diet,Dense,b5de685804109c19
+2,PARA,181,Prinsip diet,Dense,72407a2c91b419c0
+2,TPL,182,Syarat diet,Dense,05fdaef64e9745f0
+2,PARA,182,Syarat diet,Dense,6077b7d5cd3fb8a1
+2,TPL,183,Pedoman,Dense,6e20835ffe1abc76
+2,PARA,183,Pedoman,Dense,8935a2ec5d017cda
+2,TPL,220,Skrining,Dense,788974f7f077af7f
+2,PARA,220,Skrining,Dense,065178a76325459e
+2,TPL,221,Status gizi,Dense,d09b83c6031020ef
+2,PARA,221,Status gizi,Dense,5df3ce131fc5d9ed
+2,TPL,222,Biokimia,Dense,162ee539f54e2c60
+2,PARA,222,Biokimia,Dense,38b96bcff4773028
+2,TPL,223,PES,Dense,56800f04f5f86b65
+2,PARA,223,PES,Dense,056cac268d1f08e3
+2,TPL,224,Tujuan diet,Dense,911819a3ca748809
+2,PARA,224,Tujuan diet,Dense,0b03c06f970ca72c
+2,TPL,225,Prinsip diet,Dense,512f14d16961acc4
+2,PARA,225,Prinsip diet,Dense,996939adff54c7a5
+2,TPL,226,Syarat diet,Dense,2bd4c8f2a52d4a55
+2,PARA,226,Syarat diet,Dense,8723e4a01f16bcd6
+2,TPL,227,Pedoman,Dense,46f1c26f9e5a2e11
+2,PARA,227,Pedoman,Dense,d1c89defccd00877
+2,TPL,228,Skrining,Dense,a107bb7af9997376
+2,PARA,228,Skrining,Dense,ca122a6290e051da
+2,TPL,229,Status gizi,Dense,bebc811b28c879df
+2,PARA,229,Status gizi,Dense,d84ec97372c62c8f
+2,TPL,230,Biokimia,Dense,df33f223c0161307
+2,PARA,230,Biokimia,Dense,b08ccef40466f867
+2,TPL,231,PES,Dense,d50fa7f017400f57
+2,PARA,231,PES,Dense,43683df6ec293b11
+2,TPL,232,Tujuan diet,Dense,acc44e4fd0912989
+2,PARA,232,Tujuan diet,Dense,33a6a218f25a251a
+2,TPL,233,Prinsip diet,Dense,4849099900132df6
+2,PARA,233,Prinsip diet,Dense,5590dd226e5b2cc7
+2,TPL,234,Syarat diet,Dense,61713804a89c439b
+2,PARA,234,Syarat diet,Dense,da6bb69cfea5050f
+2,TPL,235,Pedoman,Dense,c9d7fcb637c99ecd
+2,PARA,235,Pedoman,Dense,347daf2fc1723934
+2,TPL,257,Skrining,Dense,5df5f7f2c8ac8aca
+2,PARA,257,Skrining,Dense,0b0ef00120552a5c
+2,TPL,258,Status gizi,Dense,1f432ee67de34aa0
+2,PARA,258,Status gizi,Dense,daf16e8e14b6362d
+2,TPL,259,Biokimia,Dense,a34af227371eb2f1
+2,PARA,259,Biokimia,Dense,a6f589ad0046b5df
+2,TPL,260,PES,Dense,27a8e999ae5802d7
+2,PARA,260,PES,Dense,a4c870b13e60e310
+2,TPL,261,Tujuan diet,Dense,47b7782a15c01583
+2,PARA,261,Tujuan diet,Dense,b7b78affa5e032ca
+2,TPL,262,Prinsip diet,Dense,04462cc60f6bf77a
+2,PARA,262,Prinsip diet,Dense,bd0126cbf676268e
+2,TPL,263,Syarat diet,Dense,912ab50bced6372a
+2,PARA,263,Syarat diet,Dense,29ff587d70062bd2
+2,TPL,322,Skrining,Dense,c75efb0a36d60e91
+2,PARA,322,Skrining,Dense,8a5189bc524cf0ab
+2,TPL,323,Status gizi,Dense,778e1fca1f64138b
+2,PARA,323,Status gizi,Dense,7783797feeeb203a
+2,TPL,324,Biokimia,Dense,dbc3cca04a26cf83
+2,PARA,324,Biokimia,Dense,d4cfa350c4df1d69
+2,TPL,325,PES,Dense,33a9ce311604c02b
+2,PARA,325,PES,Dense,5a6f0ac6d8ed61af
+2,TPL,326,Tujuan diet,Dense,5f8b12a7b3b94991
+2,PARA,326,Tujuan diet,Dense,564e3de47089d7cd
+2,TPL,327,Prinsip diet,Dense,ffa8af30c148a008
+2,PARA,327,Prinsip diet,Dense,fe2a1090e1589d47
+2,TPL,328,Syarat diet,Dense,55d63cd2cbb11625
+2,PARA,328,Syarat diet,Dense,cf5776e7a217b8b5
+2,TPL,380,Skrining,Dense,f3878dd752b7ca5b
+2,PARA,380,Skrining,Dense,d86557881eacfa8a
+2,TPL,381,Status gizi,Dense,9e9f273b6bd5d10d
+2,PARA,381,Status gizi,Dense,c778464ea8d31c12
+2,TPL,382,Biokimia,Dense,c513f03e4ef1db57
+2,PARA,382,Biokimia,Dense,5c010f44f65e30d6
+2,TPL,383,PES,Dense,7c36ff5e3e408f2a
+2,PARA,383,PES,Dense,1ae61361311918fd
+2,TPL,384,Tujuan diet,Dense,54fb5aba54d3c276
+2,PARA,384,Tujuan diet,Dense,fe97f0da45eb8718
+2,TPL,385,Prinsip diet,Dense,fe0d51a0ab378a61
+2,PARA,385,Prinsip diet,Dense,9d14b0d8b38f468e
+2,TPL,386,Syarat diet,Dense,41387205027cfdd9
+2,PARA,386,Syarat diet,Dense,d564034db1bf440e
+2,TPL,387,Pedoman,Dense,60b1f0cdab44b63d
+2,PARA,387,Pedoman,Dense,fb6bf33ffffd57fe
+2,TPL,459,Skrining,Dense,ad9ca38b048c2653
+2,PARA,459,Skrining,Dense,7670b414eece70d5
+2,TPL,460,Status gizi,Dense,89c36eeeb23045f7
+2,PARA,460,Status gizi,Dense,3d4e3b1839cd13aa
+2,TPL,461,Biokimia,Dense,b2c658e6442c4fbf
+2,PARA,461,Biokimia,Dense,ca0116763c3e6d26
+2,TPL,462,PES,Dense,0a4b5d72c371fb31
+2,PARA,462,PES,Dense,06a0e8cb5eb6a34e
+2,TPL,463,Tujuan diet,Dense,065f36e82f9b76bb
+2,PARA,463,Tujuan diet,Dense,905223f0a2a32251
+2,TPL,464,Prinsip diet,Dense,2e8317d95626568f
+2,PARA,464,Prinsip diet,Dense,c5f5bfca4ab4432e
+2,TPL,465,Syarat diet,Dense,e00d8bde5fd3c21e
+2,PARA,465,Syarat diet,Dense,d148e465dbc224b2
+2,TPL,561,Skrining,Dense,ca32e214852b2cdd
+2,PARA,561,Skrining,Dense,01456dcb480a01ac
+2,TPL,562,Status gizi,Dense,adb203ee4b1b0798
+2,PARA,562,Status gizi,Dense,6833802ffb16d760
+2,TPL,563,Biokimia,Dense,e4de95bdad4eeff5
+2,PARA,563,Biokimia,Dense,42d613d664f7d8e5
+2,TPL,564,PES,Dense,5e708f99ee0fd3a8
+2,PARA,564,PES,Dense,b3a785361ced020e
+2,TPL,565,Tujuan diet,Dense,e55d1d8d08a77ba5
+2,PARA,565,Tujuan diet,Dense,0e005cc1e6c0ca33
+2,TPL,566,Prinsip diet,Dense,9859c267e612ec70
+2,PARA,566,Prinsip diet,Dense,161e0633a837a7dc
+2,TPL,567,Syarat diet,Dense,ba4069bc0626d714
+2,PARA,567,Syarat diet,Dense,e9dd3bcf312765ce
+2,TPL,589,Skrining,Dense,6ae83c1d6cf4a4b3
+2,PARA,589,Skrining,Dense,7b1ffa4aa9644248
+2,TPL,590,Status gizi,Dense,ebb2cd149c1d1d3f
+2,PARA,590,Status gizi,Dense,053c5eb34d3f5044
+2,TPL,591,Biokimia,Dense,f964d9788340b918
+2,PARA,591,Biokimia,Dense,a708ee71d0e252a3
+2,TPL,592,PES,Dense,6b0a8cbe2dfe4ebe
+2,PARA,592,PES,Dense,7105a83e3add32f8
+2,TPL,593,Tujuan diet,Dense,8e4c7091c64b37fa
+2,PARA,593,Tujuan diet,Dense,39cfded8255a4763
+2,TPL,594,Prinsip diet,Dense,9047ae08e5199b83
+2,PARA,594,Prinsip diet,Dense,04821d2a688cd379
+2,TPL,595,Syarat diet,Dense,fe9afaef96296e4e
+2,PARA,595,Syarat diet,Dense,94b7de71f6dc4135
+2,TPL,604,Skrining,Dense,9f8398cb8fdf5d3f
+2,PARA,604,Skrining,Dense,c89e49c3bc53bc69
+2,TPL,605,Status gizi,Dense,e499180679143c10
+2,PARA,605,Status gizi,Dense,6cbd0e2bfd8b00bb
+2,TPL,606,Biokimia,Dense,b357f44a5de455a7
+2,PARA,606,Biokimia,Dense,1bc58427e72cb3ef
+2,TPL,607,PES,Dense,f2a1f0b790d33c1c
+2,PARA,607,PES,Dense,1f75e520f013b407
+2,TPL,608,Tujuan diet,Dense,30ca05c7414fc00d
+2,PARA,608,Tujuan diet,Dense,593b3a4a61517b2a
+2,TPL,609,Prinsip diet,Dense,ceaf52aa57ed7465
+2,PARA,609,Prinsip diet,Dense,b23e7a5921aa43f4
+2,TPL,610,Syarat diet,Dense,be08cda151abc1db
+2,PARA,610,Syarat diet,Dense,a846826bf6776828
+2,TPL,618,Skrining,Dense,bd06d6035dceb5ac
+2,PARA,618,Skrining,Dense,90891631023bd80f
+2,TPL,619,Status gizi,Dense,1a76c85a46745e0f
+2,PARA,619,Status gizi,Dense,019faee88f61f85e
+2,TPL,620,Biokimia,Dense,c4fb5a30fb11bc27
+2,PARA,620,Biokimia,Dense,d3cf071c6050b7e7
+2,TPL,621,PES,Dense,dfb582ce0e3cb3b9
+2,PARA,621,PES,Dense,65bff92564da0f71
+2,TPL,622,Tujuan diet,Dense,21d56e44bf3ebc09
+2,PARA,622,Tujuan diet,Dense,335340f1c70e9163
+2,TPL,623,Prinsip diet,Dense,0475e7e2943eb2e9
+2,PARA,623,Prinsip diet,Dense,e16be519438966fe
+2,TPL,624,Syarat diet,Dense,bc62016669dd97b0
+2,PARA,624,Syarat diet,Dense,19086f62783f6519
+2,TPL,625,Skrining,Dense,50e9f1c058726a1a
+2,PARA,625,Skrining,Dense,53feb12a0260097b
+2,TPL,626,Status gizi,Dense,c849d42e4c24833b
+2,PARA,626,Status gizi,Dense,763ce6fdc4cf2ff8
+2,TPL,627,Biokimia,Dense,62f853c943896ace
+2,PARA,627,Biokimia,Dense,d7ff3c0f46391ef2
+2,TPL,628,PES,Dense,221e7a6afc5e447f
+2,PARA,628,PES,Dense,70bf93871e674852
+2,TPL,629,Tujuan diet,Dense,068dc89fda03f022
+2,PARA,629,Tujuan diet,Dense,a7d3fd39a09182ac
+2,TPL,630,Prinsip diet,Dense,36614dfce841a325
+2,PARA,630,Prinsip diet,Dense,ea18e81a7c463876
+2,TPL,631,Syarat diet,Dense,59acae1a9431e228
+2,PARA,631,Syarat diet,Dense,d103a14c3b0ab561
+2,TPL,632,Skrining,Dense,db54085e68faa031
+2,PARA,632,Skrining,Dense,d40f880aca182606
+2,TPL,633,Status gizi,Dense,7d50625467ca66dd
+2,PARA,633,Status gizi,Dense,5fe48dc330c63cc6
+2,TPL,634,Biokimia,Dense,327047d425f4ed87
+2,PARA,634,Biokimia,Dense,73d101820ed94fbe
+2,TPL,635,PES,Dense,4ee7beb9d3dcd736
+2,PARA,635,PES,Dense,45f701927cdba490
+2,TPL,636,Tujuan diet,Dense,81bc4c83c465fdef
+2,PARA,636,Tujuan diet,Dense,6c0f5b6d9cf8ac7f
+2,TPL,637,Prinsip diet,Dense,99bc05a088b49d4c
+2,PARA,637,Prinsip diet,Dense,c823dfd2659ee6cd
+2,TPL,638,Syarat diet,Dense,e94ebe5381735cb7
+2,PARA,638,Syarat diet,Dense,dde3fe94fe24986a
+2,TPL,639,Pedoman,Dense,a79e224766b3f0dc
+2,PARA,639,Pedoman,Dense,67bdd0903a46c9d4
+2,TPL,723,Skrining,Dense,d7b91ba672c0ea8c
+2,PARA,723,Skrining,Dense,853d55a4c9fd2438
+2,TPL,724,Status gizi,Dense,e90c1d9b92aea17b
+2,PARA,724,Status gizi,Dense,53d3a06dd9b2ba45
+2,TPL,725,Biokimia,Dense,d61eea1c7a6aaaa1
+2,PARA,725,Biokimia,Dense,f4687d7194af8800
+2,TPL,726,PES,Dense,9a1fe64c43ab828b
+2,PARA,726,PES,Dense,f8e25c57129160d9
+2,TPL,727,Tujuan diet,Dense,6b03d81637458b1c
+2,PARA,727,Tujuan diet,Dense,0ed3a454992356b8
+2,TPL,728,Prinsip diet,Dense,e33b1374ea92279d
+2,PARA,728,Prinsip diet,Dense,4a7ddaeaaca68291
+2,TPL,729,Syarat diet,Dense,a29044c6c16a0db1
+2,PARA,729,Syarat diet,Dense,fcaa92db2a44bf75
+2,TPL,743,Skrining,Dense,b729fe2527e80819
+2,PARA,743,Skrining,Dense,8ad5ee9cd3b38fd9
+2,TPL,744,Status gizi,Dense,d5a999baa6a50da3
+2,PARA,744,Status gizi,Dense,5ae6759d65d53b1b
+2,TPL,745,Biokimia,Dense,2c609a7b37779ae4
+2,PARA,745,Biokimia,Dense,becd175db1c2e835
+2,TPL,746,PES,Dense,5a6f64bb83e8d040
+2,PARA,746,PES,Dense,600fdd97be16f822
+2,TPL,747,Tujuan diet,Dense,e2f0c976a5d858f5
+2,PARA,747,Tujuan diet,Dense,a39ef1818f48921a
+2,TPL,748,Prinsip diet,Dense,31dd59f31393c898
+2,PARA,748,Prinsip diet,Dense,b90253ad28ae7a0f
+2,TPL,749,Syarat diet,Dense,314cc5daf6fe216a
+2,PARA,749,Syarat diet,Dense,b41ceb91c3e5148c
+2,TPL,778,Skrining,Dense,4cbe8c0cc7eaaf9b
+2,PARA,778,Skrining,Dense,463171c50e4e0f61
+2,TPL,779,Status gizi,Dense,bc642e42a4a67f07
+2,PARA,779,Status gizi,Dense,9564273b85f72161
+2,TPL,780,Biokimia,Dense,3a5903a78d509389
+2,PARA,780,Biokimia,Dense,9d20fb0a1d2d24c7
+2,TPL,781,PES,Dense,b56c10a3023d1f4a
+2,PARA,781,PES,Dense,142dfab0729cf52c
+2,TPL,782,Tujuan diet,Dense,96b610d77ab75006
+2,PARA,782,Tujuan diet,Dense,82bc343e8831d1a9
+2,TPL,783,Prinsip diet,Dense,46f264a4f4ecc61e
+2,PARA,783,Prinsip diet,Dense,36b77e5c421c0dfa
+2,TPL,784,Syarat diet,Dense,4e2350c831dca88a
+2,PARA,784,Syarat diet,Dense,45ca1ea92591b9dc
+2,TPL,834,Skrining,Dense,03f09f273645f781
+2,PARA,834,Skrining,Dense,5437c8399ed52f45
+2,TPL,835,Status gizi,Dense,006e6c6a48df8ef5
+2,PARA,835,Status gizi,Dense,277611b751334344
+2,TPL,836,Biokimia,Dense,2e92c450d604a09a
+2,PARA,836,Biokimia,Dense,90036b05fe58c02c
+2,TPL,837,PES,Dense,ac1060e8fecf9fbd
+2,PARA,837,PES,Dense,0c9542934d708c1a
+2,TPL,838,Tujuan diet,Dense,42479ae39c23f3e5
+2,PARA,838,Tujuan diet,Dense,9a644758ce5ddc67
+2,TPL,839,Prinsip diet,Dense,74eeba7ab3931393
+2,PARA,839,Prinsip diet,Dense,5661d0180a469e5a
+2,TPL,840,Syarat diet,Dense,b48da079a272cd55
+2,PARA,840,Syarat diet,Dense,2f1702d89413cbea
+2,TPL,855,Skrining,Dense,472e86a25c8c0c03
+2,PARA,855,Skrining,Dense,1adfdb09ab4f7be9
+2,TPL,856,Status gizi,Dense,cf51efbb833e3e96
+2,PARA,856,Status gizi,Dense,e6fcfc0484fe02da
+2,TPL,857,Biokimia,Dense,7b23f8f173c480a5
+2,PARA,857,Biokimia,Dense,13ea73fd0dcc2e5f
+2,TPL,858,PES,Dense,c2bb244203d1316e
+2,PARA,858,PES,Dense,d8cd1d25eb282964
+2,TPL,859,Tujuan diet,Dense,176fd02a0a8897f6
+2,PARA,859,Tujuan diet,Dense,f4e6bf1f9ab795ba
+2,TPL,860,Prinsip diet,Dense,5dfad8cfb8cd12c0
+2,PARA,860,Prinsip diet,Dense,ac89f8d42ef09f78
+2,TPL,861,Syarat diet,Dense,f042e2a50896046a
+2,PARA,861,Syarat diet,Dense,4f04bfb62a1caadc
+2,TPL,890,Skrining,Dense,75c0e069ca75553c
+2,PARA,890,Skrining,Dense,fa3c937ea6f45427
+2,TPL,891,Status gizi,Dense,537123ad575e189e
+2,PARA,891,Status gizi,Dense,e4db56b8866eb628
+2,TPL,892,Biokimia,Dense,47ba7eb8cb99bede
+2,PARA,892,Biokimia,Dense,556ec465f866aa39
+2,TPL,893,PES,Dense,9557f75d76178203
+2,PARA,893,PES,Dense,3a4ba88a53941f67
+2,TPL,894,Tujuan diet,Dense,1dad4dc7c944434d
+2,PARA,894,Tujuan diet,Dense,4880823874920bd7
+2,TPL,895,Prinsip diet,Dense,81af11a79ed31691
+2,PARA,895,Prinsip diet,Dense,5a1f75966536bfee
+2,TPL,896,Syarat diet,Dense,5b5378d2c930523e
+2,PARA,896,Syarat diet,Dense,0f9c98d5d702e8c5
+2,TPL,897,Skrining,Dense,3aabca106c17d63b
+2,PARA,897,Skrining,Dense,79399955f7215155
+2,TPL,898,Status gizi,Dense,fde576cb20086fd6
+2,PARA,898,Status gizi,Dense,1c1d5c2d2fdf99dd
+2,TPL,899,Biokimia,Dense,6f58496f8e689080
+2,PARA,899,Biokimia,Dense,b995e8d130fbb676
+2,TPL,900,PES,Dense,7ff88b045940d140
+2,PARA,900,PES,Dense,cc2d127808931b43
+2,TPL,901,Tujuan diet,Dense,fa741e0a32a8a9b4
+2,PARA,901,Tujuan diet,Dense,b58c688e6a65de34
+2,TPL,902,Prinsip diet,Dense,4ba219dd95759daa
+2,PARA,902,Prinsip diet,Dense,8ce2ccb3ea8eac58
+2,TPL,903,Syarat diet,Dense,2552cb773298312f
+2,PARA,903,Syarat diet,Dense,ebd8b81326f0de68
+3,TPL,83,Skrining,Dense,0ad2fec31b21a25f
+3,PARA,83,Skrining,Dense,38334508ee8a8c27
+3,TPL,84,Status gizi,Dense,5455fe218209edd8
+3,PARA,84,Status gizi,Dense,3babd6bca6a78c9c
+3,TPL,85,Biokimia,Dense,4757694a0b6a6e63
+3,PARA,85,Biokimia,Dense,f54f536d4d9143b3
+3,TPL,86,PES,Dense,cb4dfb81483217d0
+3,PARA,86,PES,Dense,6704fb76093304a6
+3,TPL,87,Tujuan diet,Dense,7d99fb9f127a56a7
+3,PARA,87,Tujuan diet,Dense,af4f0fead87893b3
+3,TPL,88,Prinsip diet,Dense,98954214a237f461
+3,PARA,88,Prinsip diet,Dense,7f3cab5cba05451d
+3,TPL,89,Syarat diet,Dense,9fd3fec6d2fa9843
+3,PARA,89,Syarat diet,Dense,326033cc4cee51a2
+3,TPL,104,Skrining,Dense,722dee5debb37a77
+3,PARA,104,Skrining,Dense,389349f02a8363b1
+3,TPL,105,Status gizi,Dense,6605d7cbe4b6f0a4
+3,PARA,105,Status gizi,Dense,fe5b1010a9c79e2b
+3,TPL,106,Biokimia,Dense,b7a875ae36dad5ce
+3,PARA,106,Biokimia,Dense,b138f03ea3cbf3d9
+3,TPL,107,PES,Dense,6541efe7d64bb58d
+3,PARA,107,PES,Dense,a1e09ba283582b99
+3,TPL,108,Tujuan diet,Dense,4421bd6212732ff2
+3,PARA,108,Tujuan diet,Dense,552a868f5270510a
+3,TPL,109,Prinsip diet,Dense,a1536c03a7093ac4
+3,PARA,109,Prinsip diet,Dense,2bcf41148ee7c275
+3,TPL,110,Syarat diet,Dense,dcd94a6daf1f5c8d
+3,PARA,110,Syarat diet,Dense,99d17eb56f0f350d
+3,TPL,184,Skrining,Dense,842837d150d628e9
+3,PARA,184,Skrining,Dense,164c9cbaa3bd361f
+3,TPL,185,Status gizi,Dense,168f62fcd0dc1cb3
+3,PARA,185,Status gizi,Dense,bf149112fef6a9c4
+3,TPL,186,Biokimia,Dense,25d5c31d1f0d258e
+3,PARA,186,Biokimia,Dense,a759ac1103860146
+3,TPL,187,PES,Dense,19f364478ba52fe6
+3,PARA,187,PES,Dense,e82911b86a317ccf
+3,TPL,188,Tujuan diet,Dense,1bcb4d4142738a2a
+3,PARA,188,Tujuan diet,Dense,ad0560e501883ea3
+3,TPL,189,Prinsip diet,Dense,39d75d353ed82abb
+3,PARA,189,Prinsip diet,Dense,897a01ecce9c863e
+3,TPL,190,Syarat diet,Dense,a89cd50a02be177e
+3,PARA,190,Syarat diet,Dense,9bdd63d7ca8338d2
+3,TPL,198,Skrining,Dense,c5d410f80ccfbab8
+3,PARA,198,Skrining,Dense,f4a0c6c8e068edc3
+3,TPL,199,Status gizi,Dense,bd1a7fab6f153861
+3,PARA,199,Status gizi,Dense,e869cda8d5650146
+3,TPL,200,Biokimia,Dense,5b94dd943a235067
+3,PARA,200,Biokimia,Dense,ebabe257cf726bef
+3,TPL,201,PES,Dense,f9dcf1b11682cc85
+3,PARA,201,PES,Dense,52b4065e976a9511
+3,TPL,202,Tujuan diet,Dense,cdd2c5e1cc67c219
+3,PARA,202,Tujuan diet,Dense,ab39a9038a9e62a2
+3,TPL,203,Prinsip diet,Dense,448261edb9c69212
+3,PARA,203,Prinsip diet,Dense,092948a698085652
+3,TPL,204,Syarat diet,Dense,6d13751e7b4c6197
+3,PARA,204,Syarat diet,Dense,3b4c49f382a07506
+3,TPL,205,Pedoman,Dense,f063bc5d6de3a838
+3,PARA,205,Pedoman,Dense,541eb2fd5c81c9a4
+3,TPL,264,Skrining,Dense,da4cc39cf9d917ac
+3,PARA,264,Skrining,Dense,6039af97039087df
+3,TPL,265,Status gizi,Dense,3d4f56c0939601dc
+3,PARA,265,Status gizi,Dense,595e8a888d0e40fa
+3,TPL,266,Biokimia,Dense,bba60990ff37b6eb
+3,PARA,266,Biokimia,Dense,4c5fe54a8303b1ac
+3,TPL,267,PES,Dense,d19805ec1ff98b6e
+3,PARA,267,PES,Dense,7fb0a7bd628d5683
+3,TPL,268,Tujuan diet,Dense,2e06cb0a9b902bfe
+3,PARA,268,Tujuan diet,Dense,7738a9caaa1a0bac
+3,TPL,269,Prinsip diet,Dense,fd0ba167c5eda6e9
+3,PARA,269,Prinsip diet,Dense,d68c124fd7acd736
+3,TPL,270,Syarat diet,Dense,260cc41ed490dfe8
+3,PARA,270,Syarat diet,Dense,2848e0dfc7c4934b
+3,TPL,271,Pedoman,Dense,c1d0a50f75a10856
+3,PARA,271,Pedoman,Dense,5cebd5e5a3cd1af6
+3,TPL,300,Skrining,Dense,acd77689f6ceb4d9
+3,PARA,300,Skrining,Dense,26a1f8b5d163f1b3
+3,TPL,301,Status gizi,Dense,9110ee10f39e2a9d
+3,PARA,301,Status gizi,Dense,44286c28c91feb68
+3,TPL,302,Biokimia,Dense,8249e002f63e2d0c
+3,PARA,302,Biokimia,Dense,296f1cf318b2dd02
+3,TPL,303,PES,Dense,f9757b794c2cfc1f
+3,PARA,303,PES,Dense,081fd170c7309324
+3,TPL,304,Tujuan diet,Dense,77885cbef45f009b
+3,PARA,304,Tujuan diet,Dense,171912fb2424fdd9
+3,TPL,305,Prinsip diet,Dense,0aa22009459693ed
+3,PARA,305,Prinsip diet,Dense,1001f9094d7f624d
+3,TPL,306,Syarat diet,Dense,ae118fe70e4947d3
+3,PARA,306,Syarat diet,Dense,b0368005e3cdb71f
+3,TPL,307,Skrining,Dense,43832ba3694f3805
+3,PARA,307,Skrining,Dense,bdfd6ae5c4018bc7
+3,TPL,308,Status gizi,Dense,1a90b1ce9f0e1f19
+3,PARA,308,Status gizi,Dense,f9d5996a3a47b539
+3,TPL,309,Biokimia,Dense,ed090c70767838b9
+3,PARA,309,Biokimia,Dense,4dec078d82973c0c
+3,TPL,310,PES,Dense,1476f99d657c9aaf
+3,PARA,310,PES,Dense,9761e33566222bbf
+3,TPL,311,Tujuan diet,Dense,5668f9e30e41cf6d
+3,PARA,311,Tujuan diet,Dense,eab06a26e44bf1f7
+3,TPL,312,Prinsip diet,Dense,e3aa47fb93dbe7a1
+3,PARA,312,Prinsip diet,Dense,402da32908dc7239
+3,TPL,313,Syarat diet,Dense,22f479035fe06519
+3,PARA,313,Syarat diet,Dense,ffe12cdabb6ed657
+3,TPL,337,Skrining,Dense,9e0e21328e6b8636
+3,PARA,337,Skrining,Dense,8dffaa54633d330a
+3,TPL,338,Status gizi,Dense,dfd01516ca882ce0
+3,PARA,338,Status gizi,Dense,c267441a903277a6
+3,TPL,339,Biokimia,Dense,81a765ff945840e8
+3,PARA,339,Biokimia,Dense,0d96d36630b84d31
+3,TPL,340,PES,Dense,a9981ed3b672018d
+3,PARA,340,PES,Dense,26116b4379aa44d3
+3,TPL,341,Tujuan diet,Dense,e6ccea654cca076e
+3,PARA,341,Tujuan diet,Dense,35bf474ca339c8d3
+3,TPL,342,Prinsip diet,Dense,2ffe8467c69a5845
+3,PARA,342,Prinsip diet,Dense,1d570b335ab74256
+3,TPL,343,Syarat diet,Dense,e62a9e47c95fc03e
+3,PARA,343,Syarat diet,Dense,bcddf0fd7b94958a
+3,TPL,344,Pedoman,Dense,85c67beb41c7766c
+3,PARA,344,Pedoman,Dense,44a105054f6ecb1e
+3,TPL,352,Skrining,Dense,8395f0f2fd06c078
+3,PARA,352,Skrining,Dense,174ae8bc6e6a2c60
+3,TPL,353,Status gizi,Dense,6782fc42e4a3ad6c
+3,PARA,353,Status gizi,Dense,00bbb458b299b513
+3,TPL,354,Biokimia,Dense,647e59c0801babc7
+3,PARA,354,Biokimia,Dense,e40d90c1bb9ee9df
+3,TPL,355,PES,Dense,fbec8364416d06d1
+3,PARA,355,PES,Dense,c02f2c4ac61204c8
+3,TPL,356,Tujuan diet,Dense,8d342a04d2af6741
+3,PARA,356,Tujuan diet,Dense,0de0c822c4445d1c
+3,TPL,357,Prinsip diet,Dense,8848ea07f22a2b4c
+3,PARA,357,Prinsip diet,Dense,8a02493cbe73f3eb
+3,TPL,358,Syarat diet,Dense,0a2341c62f76a706
+3,PARA,358,Syarat diet,Dense,4f0ed34513b424af
+3,TPL,366,Skrining,Dense,964a94860c8286f4
+3,PARA,366,Skrining,Dense,f0c135bc6f63b2c0
+3,TPL,367,Status gizi,Dense,17b9f1476ebb5462
+3,PARA,367,Status gizi,Dense,cf79e0015bd7523c
+3,TPL,368,Biokimia,Dense,817329f6f2ea97ab
+3,PARA,368,Biokimia,Dense,664d72d14bf8ef5b
+3,TPL,369,PES,Dense,50a8d21cbd03144d
+3,PARA,369,PES,Dense,32a0a0aed0a73653
+3,TPL,370,Tujuan diet,Dense,c9e044874bf33ed5
+3,PARA,370,Tujuan diet,Dense,3c14597545326fa3
+3,TPL,371,Prinsip diet,Dense,ea5d02fd3966d467
+3,PARA,371,Prinsip diet,Dense,18450ea3d4c6ffee
+3,TPL,372,Syarat diet,Dense,1794a61c5e10104e
+3,PARA,372,Syarat diet,Dense,05aeadad169c8b79
+3,TPL,380,Skrining,Dense,f3878dd752b7ca5b
+3,PARA,380,Skrining,Dense,aed8127cd119398d
+3,TPL,381,Status gizi,Dense,9e9f273b6bd5d10d
+3,PARA,381,Status gizi,Dense,0d13fc06b77fff98
+3,TPL,382,Biokimia,Dense,c513f03e4ef1db57
+3,PARA,382,Biokimia,Dense,57a865ea50132028
+3,TPL,383,PES,Dense,7c36ff5e3e408f2a
+3,PARA,383,PES,Dense,9d7bdb02cebc2804
+3,TPL,384,Tujuan diet,Dense,54fb5aba54d3c276
+3,PARA,384,Tujuan diet,Dense,51bf35e9ab425859
+3,TPL,385,Prinsip diet,Dense,fe0d51a0ab378a61
+3,PARA,385,Prinsip diet,Dense,9d14b0d8b38f468e
+3,TPL,386,Syarat diet,Dense,41387205027cfdd9
+3,PARA,386,Syarat diet,Dense,b49ed330148e3f12
+3,TPL,387,Pedoman,Dense,60b1f0cdab44b63d
+3,PARA,387,Pedoman,Dense,d55272ced8a87f42
+3,TPL,423,Skrining,Dense,58c44e11add8622c
+3,PARA,423,Skrining,Dense,c5028a7b094e5609
+3,TPL,424,Status gizi,Dense,86660a474f47a33c
+3,PARA,424,Status gizi,Dense,ff4ca766e81184c9
+3,TPL,425,Biokimia,Dense,a9607ce804fd1610
+3,PARA,425,Biokimia,Dense,8794f578ec262144
+3,TPL,426,PES,Dense,4d1335f1f7fe36d5
+3,PARA,426,PES,Dense,4566c7d8558a4f94
+3,TPL,427,Tujuan diet,Dense,4435e98c240642ff
+3,PARA,427,Tujuan diet,Dense,6a6309a5093c9184
+3,TPL,428,Prinsip diet,Dense,d2fb2299a5f467ad
+3,PARA,428,Prinsip diet,Dense,60d79168e5da0815
+3,TPL,429,Syarat diet,Dense,a9991370f55954c6
+3,PARA,429,Syarat diet,Dense,817028b9e3b27178
+3,TPL,430,Pedoman,Dense,41dbf3cc70bffe0d
+3,PARA,430,Pedoman,Dense,ebce7f22f15c8ce8
+3,TPL,604,Skrining,Dense,9f8398cb8fdf5d3f
+3,PARA,604,Skrining,Dense,106f77a02e2526f6
+3,TPL,605,Status gizi,Dense,e499180679143c10
+3,PARA,605,Status gizi,Dense,14f922280b50378a
+3,TPL,606,Biokimia,Dense,b357f44a5de455a7
+3,PARA,606,Biokimia,Dense,1bc58427e72cb3ef
+3,TPL,607,PES,Dense,f2a1f0b790d33c1c
+3,PARA,607,PES,Dense,3f035c7efd55a246
+3,TPL,608,Tujuan diet,Dense,30ca05c7414fc00d
+3,PARA,608,Tujuan diet,Dense,cca19d7672133f18
+3,TPL,609,Prinsip diet,Dense,ceaf52aa57ed7465
+3,PARA,609,Prinsip diet,Dense,bd216b33484ee77b
+3,TPL,610,Syarat diet,Dense,be08cda151abc1db
+3,PARA,610,Syarat diet,Dense,06864d7c46865559
+3,TPL,618,Skrining,Dense,bd06d6035dceb5ac
+3,PARA,618,Skrining,Dense,6b39dfe79f15de9e
+3,TPL,619,Status gizi,Dense,1a76c85a46745e0f
+3,PARA,619,Status gizi,Dense,30e2ce439e3b8b6c
+3,TPL,620,Biokimia,Dense,c4fb5a30fb11bc27
+3,PARA,620,Biokimia,Dense,f08f253c7cdc7e27
+3,TPL,621,PES,Dense,dfb582ce0e3cb3b9
+3,PARA,621,PES,Dense,631a2d8e702f45b9
+3,TPL,622,Tujuan diet,Dense,21d56e44bf3ebc09
+3,PARA,622,Tujuan diet,Dense,805427cc56f4b284
+3,TPL,623,Prinsip diet,Dense,0475e7e2943eb2e9
+3,PARA,623,Prinsip diet,Dense,e16be519438966fe
+3,TPL,624,Syarat diet,Dense,bc62016669dd97b0
+3,PARA,624,Syarat diet,Dense,b0c62439a76a509b
+3,TPL,648,Skrining,Dense,b88e07b6a73175e5
+3,PARA,648,Skrining,Dense,643916da128fab00
+3,TPL,649,Status gizi,Dense,9011acef5998d17d
+3,PARA,649,Status gizi,Dense,7c0bf88a59940823
+3,TPL,650,Biokimia,Dense,2e87cd4f3b1b078f
+3,PARA,650,Biokimia,Dense,5e708d2923e89556
+3,TPL,651,PES,Dense,8853449b010f8501
+3,PARA,651,PES,Dense,fd1f37d141d3d8fd
+3,TPL,652,Tujuan diet,Dense,ad52971cd4a36da2
+3,PARA,652,Tujuan diet,Dense,6f6e8b3cc6a5d3a0
+3,TPL,653,Prinsip diet,Dense,2cb8977a3aa19b7a
+3,PARA,653,Prinsip diet,Dense,7c5f4d3c0a3bb1d6
+3,TPL,654,Syarat diet,Dense,049b2ce431e97c19
+3,PARA,654,Syarat diet,Dense,f84afba002ce1672
+3,TPL,655,Pedoman,Dense,6a96797f30a45faa
+3,PARA,655,Pedoman,Dense,6c0badcd93744aa8
+3,TPL,656,Skrining,Dense,c17716ea5a059cd5
+3,PARA,656,Skrining,Dense,7326b7ecb46a9bfc
+3,TPL,657,Status gizi,Dense,2b7378eed36a1640
+3,PARA,657,Status gizi,Dense,b1147afd96b70638
+3,TPL,658,Biokimia,Dense,6a9760a75847ff42
+3,PARA,658,Biokimia,Dense,90121efb85a99974
+3,TPL,659,PES,Dense,8d3323d4e2a598c0
+3,PARA,659,PES,Dense,f6e535958dd5b67d
+3,TPL,660,Tujuan diet,Dense,ed4680dce870ee29
+3,PARA,660,Tujuan diet,Dense,ff898d9bb85f7399
+3,TPL,661,Prinsip diet,Dense,2b65bac48211be06
+3,PARA,661,Prinsip diet,Dense,0fedd094256303b3
+3,TPL,662,Syarat diet,Dense,831b5dd26814252d
+3,PARA,662,Syarat diet,Dense,468a009cad165020
+3,TPL,663,Pedoman,Dense,8955fc3793705c67
+3,PARA,663,Pedoman,Dense,fd135a14b2a3bb65
+3,TPL,664,Skrining,Dense,ca0f7f3e708ffaef
+3,PARA,664,Skrining,Dense,accc145315cc8c95
+3,TPL,665,Status gizi,Dense,676fabb98b47b503
+3,PARA,665,Status gizi,Dense,be121e253d5c6583
+3,TPL,666,Biokimia,Dense,cdd865c39b43b10e
+3,PARA,666,Biokimia,Dense,1732aca9309aeeb8
+3,TPL,667,PES,Dense,f5833ff8fc81ca77
+3,PARA,667,PES,Dense,d25ce0aeae475b09
+3,TPL,668,Tujuan diet,Dense,f15e7af41bf49495
+3,PARA,668,Tujuan diet,Dense,a0b02a45f7fead9b
+3,TPL,669,Prinsip diet,Dense,712810017123d949
+3,PARA,669,Prinsip diet,Dense,0c24c2107038cb46
+3,TPL,670,Syarat diet,Dense,2f0580a2a83115ff
+3,PARA,670,Syarat diet,Dense,c65ef52ab3889c2f
+3,TPL,671,Pedoman,Dense,d4c7a9fdc388f7d6
+3,PARA,671,Pedoman,Dense,d0e8ee3257d35ae2
+3,TPL,702,Skrining,Dense,22d6f2c6bc001717
+3,PARA,702,Skrining,Dense,1ed0418821f54642
+3,TPL,703,Status gizi,Dense,17ad38c90b6db0e8
+3,PARA,703,Status gizi,Dense,b85bdfe743568450
+3,TPL,704,Biokimia,Dense,c0de11d64029410b
+3,PARA,704,Biokimia,Dense,0987173c29b7a3b7
+3,TPL,705,PES,Dense,e42f48b20f356ea9
+3,PARA,705,PES,Dense,9d4350b7fa97f80f
+3,TPL,706,Tujuan diet,Dense,3ddf0f084679a777
+3,PARA,706,Tujuan diet,Dense,e6e82042a9950ac2
+3,TPL,707,Prinsip diet,Dense,b5593040179cb2c3
+3,PARA,707,Prinsip diet,Dense,e3135964ffe5ac46
+3,TPL,708,Syarat diet,Dense,b3aa7a7429bf79d5
+3,PARA,708,Syarat diet,Dense,30fc7d88df9a3cbe
+3,TPL,716,Skrining,Dense,5ce3751d9255426e
+3,PARA,716,Skrining,Dense,7888d666f7471101
+3,TPL,717,Status gizi,Dense,4af40ddc7f71025a
+3,PARA,717,Status gizi,Dense,4e61cb5055ffbbe1
+3,TPL,718,Biokimia,Dense,d1d87213ae6da93d
+3,PARA,718,Biokimia,Dense,7d9544ff8a5a9249
+3,TPL,719,PES,Dense,f055d25feadbd0d9
+3,PARA,719,PES,Dense,26a80e528f02307d
+3,TPL,720,Tujuan diet,Dense,f94c0116f203eda0
+3,PARA,720,Tujuan diet,Dense,3ad881e3213bb3df
+3,TPL,721,Prinsip diet,Dense,98d7d3dcf7e83732
+3,PARA,721,Prinsip diet,Dense,09978302577fc733
+3,TPL,722,Syarat diet,Dense,b40dce88f1b38e80
+3,PARA,722,Syarat diet,Dense,761f861bb0ebbb85
+3,TPL,736,Skrining,Dense,d72cfab63d86486f
+3,PARA,736,Skrining,Dense,44a95e04feec34af
+3,TPL,737,Status gizi,Dense,2843c268b83df0ab
+3,PARA,737,Status gizi,Dense,7d8ae9b3708e345e
+3,TPL,738,Biokimia,Dense,645eed8225fc4cfb
+3,PARA,738,Biokimia,Dense,009e834108dfb43d
+3,TPL,739,PES,Dense,c789d4d70a34b583
+3,PARA,739,PES,Dense,8dd16d2786cdb20e
+3,TPL,740,Tujuan diet,Dense,322011b36c9515b5
+3,PARA,740,Tujuan diet,Dense,6e285dd3cab9e5ff
+3,TPL,741,Prinsip diet,Dense,66c7fd1e4a57e057
+3,PARA,741,Prinsip diet,Dense,5c261f25a9d49372
+3,TPL,742,Syarat diet,Dense,62388d2a3c6cfb30
+3,PARA,742,Syarat diet,Dense,ddea44d2dfdb241b
+3,TPL,785,Skrining,Dense,214768786b801c60
+3,PARA,785,Skrining,Dense,163201ac02603a25
+3,TPL,786,Status gizi,Dense,b65335b587caa14a
+3,PARA,786,Status gizi,Dense,2d39d0b3b3a7c08d
+3,TPL,787,Biokimia,Dense,325385cdb7336977
+3,PARA,787,Biokimia,Dense,cc727b970249965a
+3,TPL,788,PES,Dense,0e0018a064bead74
+3,PARA,788,PES,Dense,2835a1d072472df0
+3,TPL,789,Tujuan diet,Dense,a7ac6e577f5f951e
+3,PARA,789,Tujuan diet,Dense,c49d398f949fd5dd
+3,TPL,790,Prinsip diet,Dense,131e34b4a547c261
+3,PARA,790,Prinsip diet,Dense,d52e084066b189f3
+3,TPL,791,Syarat diet,Dense,af2770149b1bef88
+3,PARA,791,Syarat diet,Dense,b6902b8a8a280f63
+3,TPL,792,Pedoman,Dense,726eea6e5f1867d7
+3,PARA,792,Pedoman,Dense,68e190167a1bca67
+3,TPL,807,Skrining,Dense,6fadea8c0fa583c6
+3,PARA,807,Skrining,Dense,313e450cb0c971fa
+3,TPL,808,Status gizi,Dense,ac8cdcfbd12162e0
+3,PARA,808,Status gizi,Dense,a8f57c780eef5163
+3,TPL,809,Biokimia,Dense,c9f4965dbfebdab4
+3,PARA,809,Biokimia,Dense,fef22745ab6e2fb0
+3,TPL,810,PES,Dense,5f9c2e36e2e04e34
+3,PARA,810,PES,Dense,b6db993ffad8732e
+3,TPL,811,Tujuan diet,Dense,693d7e802330d2b4
+3,PARA,811,Tujuan diet,Dense,2caa3154d74e88aa
+3,TPL,812,Prinsip diet,Dense,77c14b00da31e1c2
+3,PARA,812,Prinsip diet,Dense,9162fa407a9e1789
+3,TPL,813,Syarat diet,Dense,c2709881204bf7bc
+3,PARA,813,Syarat diet,Dense,dca1ca8787623ed0
+3,TPL,841,Skrining,Dense,c56f6a4caee7c6f1
+3,PARA,841,Skrining,Dense,b0577c1fda72dd53
+3,TPL,842,Status gizi,Dense,f91e74e4df83a3d8
+3,PARA,842,Status gizi,Dense,873d6ccb99584dd6
+3,TPL,843,Biokimia,Dense,1ed842a333fbaeb1
+3,PARA,843,Biokimia,Dense,c3c615299b34db22
+3,TPL,844,PES,Dense,e77e2dc537f6c531
+3,PARA,844,PES,Dense,f9281f352d79f841
+3,TPL,845,Tujuan diet,Dense,f979e680b759adb8
+3,PARA,845,Tujuan diet,Dense,ac722cd615721555
+3,TPL,846,Prinsip diet,Dense,2c5f2d2adb312309
+3,PARA,846,Prinsip diet,Dense,acfbc3e05c2c942c
+3,TPL,847,Syarat diet,Dense,9600ca6eb0ae674d
+3,PARA,847,Syarat diet,Dense,83af4ab8a804da8c
+3,TPL,876,Skrining,Dense,009ec4d1183128e8
+3,PARA,876,Skrining,Dense,08c7c46eac0aab71
+3,TPL,877,Status gizi,Dense,cff658f503988ca5
+3,PARA,877,Status gizi,Dense,ad8ecca0f8904070
+3,TPL,878,Biokimia,Dense,25056bae5d92ea6a
+3,PARA,878,Biokimia,Dense,c75400589c833b38
+3,TPL,879,PES,Dense,fac90813fe5efad8
+3,PARA,879,PES,Dense,123c027ca35b2b1c
+3,TPL,880,Tujuan diet,Dense,45be7a302796439a
+3,PARA,880,Tujuan diet,Dense,48fe8fbcac5a79cf
+3,TPL,881,Prinsip diet,Dense,16f2c17f33defbb8
+3,PARA,881,Prinsip diet,Dense,34c9700341712376
+3,TPL,882,Syarat diet,Dense,175202f1de2283f9
+3,PARA,882,Syarat diet,Dense,12a3910afa68fefe
+4,TPL,56,Skrining,Dense,fd95e41c89d72d94
+4,PARA,56,Skrining,Dense,a59adb174abe3c1d
+4,TPL,57,Status gizi,Dense,637e484907df9256
+4,PARA,57,Status gizi,Dense,4a7bfdbe69c768e0
+4,TPL,58,Biokimia,Dense,add08a64eeb5a0c1
+4,PARA,58,Biokimia,Dense,bca2a52614c0108e
+4,TPL,59,PES,Dense,e674a4e800c9b8a4
+4,PARA,59,PES,Dense,a869812e7ddd25a3
+4,TPL,60,Tujuan diet,Dense,8ac59ed4fb509223
+4,PARA,60,Tujuan diet,Dense,d7864f5b1319fbd5
+4,TPL,61,Prinsip diet,Dense,609e09b086db309e
+4,PARA,61,Prinsip diet,Dense,af680b60f381e9fb
+4,TPL,62,Syarat diet,Dense,c840365a35105097
+4,PARA,62,Syarat diet,Dense,711c6bf76224e250
+4,TPL,111,Skrining,Dense,9d255d10ad7818c6
+4,PARA,111,Skrining,Dense,cbd34d2d5875d989
+4,TPL,112,Status gizi,Dense,797f334bb9f85bcc
+4,PARA,112,Status gizi,Dense,0a56ba54eee419a0
+4,TPL,113,Biokimia,Dense,8fe249f7d6f91741
+4,PARA,113,Biokimia,Dense,ae5c54fd7c7e3c7c
+4,TPL,114,PES,Dense,b6e104666cc35196
+4,PARA,114,PES,Dense,746e9478e83a88d4
+4,TPL,115,Tujuan diet,Dense,60cc4d2b7b5b3150
+4,PARA,115,Tujuan diet,Dense,c23c9b7124bc2bdc
+4,TPL,116,Prinsip diet,Dense,38620c8c290d2236
+4,PARA,116,Prinsip diet,Dense,a9288b56c51de352
+4,TPL,117,Syarat diet,Dense,497ac7d457da9058
+4,PARA,117,Syarat diet,Dense,98f688ab6ae85451
+4,TPL,139,Skrining,Dense,15e3fd84621cb3b6
+4,PARA,139,Skrining,Dense,9b89464e86ddad01
+4,TPL,140,Status gizi,Dense,37ec70f90c06e203
+4,PARA,140,Status gizi,Dense,c75e1f1c09be5640
+4,TPL,141,Biokimia,Dense,b75c11bbd65f03bc
+4,PARA,141,Biokimia,Dense,d2077429f1fcf690
+4,TPL,142,PES,Dense,0cb225812bdd4fa7
+4,PARA,142,PES,Dense,4370a35ff8747104
+4,TPL,143,Tujuan diet,Dense,b1e63668ab94b556
+4,PARA,143,Tujuan diet,Dense,6e0dc864dfc95035
+4,TPL,144,Prinsip diet,Dense,1d5cbec70d9e3a52
+4,PARA,144,Prinsip diet,Dense,a2c85b1d697774c4
+4,TPL,145,Syarat diet,Dense,707075d61f591ced
+4,PARA,145,Syarat diet,Dense,73a2e1d234a952a2
+4,TPL,146,Skrining,Dense,ef0e71489ae6300d
+4,PARA,146,Skrining,Dense,7cf879eadb95250e
+4,TPL,147,Status gizi,Dense,3224966c212f9672
+4,PARA,147,Status gizi,Dense,ec41eaf147097616
+4,TPL,148,Biokimia,Dense,51de4a76d9123941
+4,PARA,148,Biokimia,Dense,690a4923a624889d
+4,TPL,149,PES,Dense,6eea30d3b74bea37
+4,PARA,149,PES,Dense,3914dc678d79ce08
+4,TPL,150,Tujuan diet,Dense,79b10c8528525e08
+4,PARA,150,Tujuan diet,Dense,039ad7ae614d3fe6
+4,TPL,151,Prinsip diet,Dense,d67c2bb54b825e1a
+4,PARA,151,Prinsip diet,Dense,02ba12b921e0b9ad
+4,TPL,152,Syarat diet,Dense,7a7b95c9b33c0a6e
+4,PARA,152,Syarat diet,Dense,f94ce825f3f88af9
+4,TPL,153,Pedoman,Dense,6283a248adcd1b90
+4,PARA,153,Pedoman,Dense,79cff346747b3752
+4,TPL,184,Skrining,Dense,842837d150d628e9
+4,PARA,184,Skrining,Dense,de9cf14441e561e7
+4,TPL,185,Status gizi,Dense,168f62fcd0dc1cb3
+4,PARA,185,Status gizi,Dense,96f1ae9c73dfbb5e
+4,TPL,186,Biokimia,Dense,25d5c31d1f0d258e
+4,PARA,186,Biokimia,Dense,4232b0de40b38ac7
+4,TPL,187,PES,Dense,19f364478ba52fe6
+4,PARA,187,PES,Dense,3de27a445a77cf3c
+4,TPL,188,Tujuan diet,Dense,1bcb4d4142738a2a
+4,PARA,188,Tujuan diet,Dense,d2b6d46e69ad15a1
+4,TPL,189,Prinsip diet,Dense,39d75d353ed82abb
+4,PARA,189,Prinsip diet,Dense,ef62c4ae48548115
+4,TPL,190,Syarat diet,Dense,a89cd50a02be177e
+4,PARA,190,Syarat diet,Dense,a7d9a9552bdd327e
+4,TPL,206,Skrining,Dense,3049e4be5d9a5109
+4,PARA,206,Skrining,Dense,e8e8a7ed6c2216b3
+4,TPL,207,Status gizi,Dense,ed30c0c3f5829dd1
+4,PARA,207,Status gizi,Dense,62843b77028be543
+4,TPL,208,Biokimia,Dense,e4d03253c5e8889b
+4,PARA,208,Biokimia,Dense,06d9d19ac819ec88
+4,TPL,209,PES,Dense,88c750e4670174b7
+4,PARA,209,PES,Dense,d6274a866694595f
+4,TPL,210,Tujuan diet,Dense,1958956863a9ebdf
+4,PARA,210,Tujuan diet,Dense,c2f1e4c032f5660b
+4,TPL,211,Prinsip diet,Dense,f5e837646bc36156
+4,PARA,211,Prinsip diet,Dense,42959d845ee80fbf
+4,TPL,212,Syarat diet,Dense,bd650fd7e44161e5
+4,PARA,212,Syarat diet,Dense,042b05c9e89dbbb7
+4,TPL,250,Skrining,Dense,a747e515d646184e
+4,PARA,250,Skrining,Dense,7ad2828fbbd70d19
+4,TPL,251,Status gizi,Dense,8670d79483e99010
+4,PARA,251,Status gizi,Dense,864ab0a339858fca
+4,TPL,252,Biokimia,Dense,90dd951c872f9c4c
+4,PARA,252,Biokimia,Dense,571bd44d84f85e97
+4,TPL,253,PES,Dense,2b1c4d9744989b5b
+4,PARA,253,PES,Dense,616e6f0b15f3a9f3
+4,TPL,254,Tujuan diet,Dense,007f15f60215e63d
+4,PARA,254,Tujuan diet,Dense,11a6638a0b7407cc
+4,TPL,255,Prinsip diet,Dense,9d6a0208ec3840ff
+4,PARA,255,Prinsip diet,Dense,1bc3921db83240f0
+4,TPL,256,Syarat diet,Dense,687ee788766a01f3
+4,PARA,256,Syarat diet,Dense,523a17bd3f031f9d
+4,TPL,257,Skrining,Dense,5df5f7f2c8ac8aca
+4,PARA,257,Skrining,Dense,a0c0bca5fe4f2052
+4,TPL,258,Status gizi,Dense,1f432ee67de34aa0
+4,PARA,258,Status gizi,Dense,22c9d91dc8335b91
+4,TPL,259,Biokimia,Dense,a34af227371eb2f1
+4,PARA,259,Biokimia,Dense,c3838574a89d47fc
+4,TPL,260,PES,Dense,27a8e999ae5802d7
+4,PARA,260,PES,Dense,9cc706c296224935
+4,TPL,261,Tujuan diet,Dense,47b7782a15c01583
+4,PARA,261,Tujuan diet,Dense,dd890bd28144f21b
+4,TPL,262,Prinsip diet,Dense,04462cc60f6bf77a
+4,PARA,262,Prinsip diet,Dense,7b154a8040404891
+4,TPL,263,Syarat diet,Dense,912ab50bced6372a
+4,PARA,263,Syarat diet,Dense,5d97c89032442773
+4,TPL,272,Skrining,Dense,f5ba6a6e03600416
+4,PARA,272,Skrining,Dense,6992654613da6bae
+4,TPL,273,Status gizi,Dense,e009c7f170f4d46c
+4,PARA,273,Status gizi,Dense,f1caa29d7bbc3333
+4,TPL,274,Biokimia,Dense,9233851b0190575d
+4,PARA,274,Biokimia,Dense,1bf9f2d0b38e4ab8
+4,TPL,275,PES,Dense,4407ec9180abd839
+4,PARA,275,PES,Dense,fb6d1f1e4ea8429f
+4,TPL,276,Tujuan diet,Dense,7daf43debd07e0da
+4,PARA,276,Tujuan diet,Dense,f728f87afd59df56
+4,TPL,277,Prinsip diet,Dense,84baad3596ee1910
+4,PARA,277,Prinsip diet,Dense,f1aa01ebac26a6f3
+4,TPL,278,Syarat diet,Dense,f4d9fbc49248511a
+4,PARA,278,Syarat diet,Dense,feb62a920222fa25
+4,TPL,352,Skrining,Dense,8395f0f2fd06c078
+4,PARA,352,Skrining,Dense,ce92ed299a092214
+4,TPL,353,Status gizi,Dense,6782fc42e4a3ad6c
+4,PARA,353,Status gizi,Dense,bfb98387f8c06122
+4,TPL,354,Biokimia,Dense,647e59c0801babc7
+4,PARA,354,Biokimia,Dense,5101803ee811b9fa
+4,TPL,355,PES,Dense,fbec8364416d06d1
+4,PARA,355,PES,Dense,dc558e7bcbfa9a5a
+4,TPL,356,Tujuan diet,Dense,8d342a04d2af6741
+4,PARA,356,Tujuan diet,Dense,256111296d034313
+4,TPL,357,Prinsip diet,Dense,8848ea07f22a2b4c
+4,PARA,357,Prinsip diet,Dense,7b62eef3c8ecaaa1
+4,TPL,358,Syarat diet,Dense,0a2341c62f76a706
+4,PARA,358,Syarat diet,Dense,c87ff2c79aea30cd
+4,TPL,359,Skrining,Dense,1da60f0ee85f2512
+4,PARA,359,Skrining,Dense,2f81f4ebcb984d78
+4,TPL,360,Status gizi,Dense,f94b0d0c9f9b5235
+4,PARA,360,Status gizi,Dense,b31a986c95fbf53a
+4,TPL,361,Biokimia,Dense,36b1d8fac81b4c47
+4,PARA,361,Biokimia,Dense,bc5682e12bd8a4f2
+4,TPL,362,PES,Dense,24a86b3ec417405f
+4,PARA,362,PES,Dense,0f62fe29a0d224e0
+4,TPL,363,Tujuan diet,Dense,e219eca1c3a3a466
+4,PARA,363,Tujuan diet,Dense,a3f382ca2be3f247
+4,TPL,364,Prinsip diet,Dense,cbcc7e2e50432f0c
+4,PARA,364,Prinsip diet,Dense,7716cd09c3c18820
+4,TPL,365,Syarat diet,Dense,747d3f1b876fb553
+4,PARA,365,Syarat diet,Dense,2944c18b2e415e4f
+4,TPL,366,Skrining,Dense,964a94860c8286f4
+4,PARA,366,Skrining,Dense,3f2b0c1a62381b03
+4,TPL,367,Status gizi,Dense,17b9f1476ebb5462
+4,PARA,367,Status gizi,Dense,b266e7544496b17e
+4,TPL,368,Biokimia,Dense,817329f6f2ea97ab
+4,PARA,368,Biokimia,Dense,4e979f089c70d1ad
+4,TPL,369,PES,Dense,50a8d21cbd03144d
+4,PARA,369,PES,Dense,7ea239ed94c5d142
+4,TPL,370,Tujuan diet,Dense,c9e044874bf33ed5
+4,PARA,370,Tujuan diet,Dense,84883b84f3d6d045
+4,TPL,371,Prinsip diet,Dense,ea5d02fd3966d467
+4,PARA,371,Prinsip diet,Dense,d1a431f130126070
+4,TPL,372,Syarat diet,Dense,1794a61c5e10104e
+4,PARA,372,Syarat diet,Dense,b5a9ef9181960b44
+4,TPL,380,Skrining,Dense,f3878dd752b7ca5b
+4,PARA,380,Skrining,Dense,59ce7557dbeb9c28
+4,TPL,381,Status gizi,Dense,9e9f273b6bd5d10d
+4,PARA,381,Status gizi,Dense,344ede70fa2fcc7e
+4,TPL,382,Biokimia,Dense,c513f03e4ef1db57
+4,PARA,382,Biokimia,Dense,e11f51c320745c6a
+4,TPL,383,PES,Dense,7c36ff5e3e408f2a
+4,PARA,383,PES,Dense,1ae61361311918fd
+4,TPL,384,Tujuan diet,Dense,54fb5aba54d3c276
+4,PARA,384,Tujuan diet,Dense,fe97f0da45eb8718
+4,TPL,385,Prinsip diet,Dense,fe0d51a0ab378a61
+4,PARA,385,Prinsip diet,Dense,6337194aa98eb053
+4,TPL,386,Syarat diet,Dense,41387205027cfdd9
+4,PARA,386,Syarat diet,Dense,ff12345587e5be60
+4,TPL,387,Pedoman,Dense,60b1f0cdab44b63d
+4,PARA,387,Pedoman,Dense,d55272ced8a87f42
+4,TPL,402,Skrining,Dense,b2f7f22b438e9f2f
+4,PARA,402,Skrining,Dense,0ee8a1d3433a380d
+4,TPL,403,Status gizi,Dense,f3bd6b6c662386da
+4,PARA,403,Status gizi,Dense,135953d3003d376a
+4,TPL,404,Biokimia,Dense,5d20dc169095c726
+4,PARA,404,Biokimia,Dense,da13940b05f9ebfb
+4,TPL,405,PES,Dense,c3a4ef957a7faa7c
+4,PARA,405,PES,Dense,c0d2f6e028f2cc2d
+4,TPL,406,Tujuan diet,Dense,e99734c14ac6626f
+4,PARA,406,Tujuan diet,Dense,8ca62ff0a07fdeb8
+4,TPL,407,Prinsip diet,Dense,3a27daccc8b8fb91
+4,PARA,407,Prinsip diet,Dense,3cab055314be64c6
+4,TPL,408,Syarat diet,Dense,7e3100dc2904e40f
+4,PARA,408,Syarat diet,Dense,b4cbefa1375c6157
+4,TPL,484,Skrining,Dense,bb2395431336a287
+4,PARA,484,Skrining,Dense,f18c257b12f73721
+4,TPL,485,Status gizi,Dense,9b322ec1bc9e8b5c
+4,PARA,485,Status gizi,Dense,5e232ab967c04204
+4,TPL,486,Biokimia,Dense,92ed431124c4db18
+4,PARA,486,Biokimia,Dense,b357bc62bf108623
+4,TPL,487,PES,Dense,531cb1beb130ff66
+4,PARA,487,PES,Dense,60f70de062db3b8d
+4,TPL,488,Tujuan diet,Dense,0e9b87013ac18703
+4,PARA,488,Tujuan diet,Dense,d20a1639282addfc
+4,TPL,489,Prinsip diet,Dense,6ab0c1c10f8e7e6a
+4,PARA,489,Prinsip diet,Dense,1ffbc368ddd9f708
+4,TPL,490,Syarat diet,Dense,16637c3ea3461bbc
+4,PARA,490,Syarat diet,Dense,58a935c243d3f8bf
+4,TPL,554,Skrining,Dense,ec93dcd5d99e2dd8
+4,PARA,554,Skrining,Dense,8f2ffa782c013d90
+4,TPL,555,Status gizi,Dense,282a58fbff8854e6
+4,PARA,555,Status gizi,Dense,eae6f25a1f70b394
+4,TPL,556,Biokimia,Dense,bb73141e7e3fde7c
+4,PARA,556,Biokimia,Dense,bcc29ea9f6553c50
+4,TPL,557,PES,Dense,0d69fd84c115eec6
+4,PARA,557,PES,Dense,fdda80c0ee463598
+4,TPL,558,Tujuan diet,Dense,e309a6b9e256e970
+4,PARA,558,Tujuan diet,Dense,a6f3a0b850466b46
+4,TPL,559,Prinsip diet,Dense,81554aa2b9c8c7ee
+4,PARA,559,Prinsip diet,Dense,4479cae44e7d71ab
+4,TPL,560,Syarat diet,Dense,97ac4a3f77688f8f
+4,PARA,560,Syarat diet,Dense,000ec32813ac1c8a
+4,TPL,664,Skrining,Dense,ca0f7f3e708ffaef
+4,PARA,664,Skrining,Dense,5716f0627f4d6e40
+4,TPL,665,Status gizi,Dense,676fabb98b47b503
+4,PARA,665,Status gizi,Dense,c3dc339be5d21edc
+4,TPL,666,Biokimia,Dense,cdd865c39b43b10e
+4,PARA,666,Biokimia,Dense,7a84a60187aeec8c
+4,TPL,667,PES,Dense,f5833ff8fc81ca77
+4,PARA,667,PES,Dense,41d029047d1e3ec7
+4,TPL,668,Tujuan diet,Dense,f15e7af41bf49495
+4,PARA,668,Tujuan diet,Dense,0af058ba078b63f8
+4,TPL,669,Prinsip diet,Dense,712810017123d949
+4,PARA,669,Prinsip diet,Dense,34579e962525d68f
+4,TPL,670,Syarat diet,Dense,2f0580a2a83115ff
+4,PARA,670,Syarat diet,Dense,0082267481d9bc7b
+4,TPL,671,Pedoman,Dense,d4c7a9fdc388f7d6
+4,PARA,671,Pedoman,Dense,86997a26242a13b4
+4,TPL,672,Skrining,Dense,8c67b630ef069c4d
+4,PARA,672,Skrining,Dense,516fffb95b7ab69f
+4,TPL,673,Status gizi,Dense,62a9a4577ddaecac
+4,PARA,673,Status gizi,Dense,278350f3935a1ee6
+4,TPL,674,Biokimia,Dense,63413b5200d8e129
+4,PARA,674,Biokimia,Dense,8c23da66a68db004
+4,TPL,675,PES,Dense,e0f58bd0f14b22a6
+4,PARA,675,PES,Dense,11b72df609248fbb
+4,TPL,676,Tujuan diet,Dense,4aaf1d762a41a51a
+4,PARA,676,Tujuan diet,Dense,56bf6e6dfc58c244
+4,TPL,677,Prinsip diet,Dense,087ac0e41678c3c4
+4,PARA,677,Prinsip diet,Dense,581583bd5d080579
+4,TPL,678,Syarat diet,Dense,08674d6ee95458e3
+4,PARA,678,Syarat diet,Dense,30d1e66a2a303ce4
+4,TPL,709,Skrining,Dense,d48d6c323941befd
+4,PARA,709,Skrining,Dense,ea8c2af2710fac95
+4,TPL,710,Status gizi,Dense,9b10ea599ed5268f
+4,PARA,710,Status gizi,Dense,2631be534fd902be
+4,TPL,711,Biokimia,Dense,28d12396329480b4
+4,PARA,711,Biokimia,Dense,1652e0484529bafc
+4,TPL,712,PES,Dense,0afa0f6395beb25e
+4,PARA,712,PES,Dense,1b4009badc5bed15
+4,TPL,713,Tujuan diet,Dense,aed2852c37c1471b
+4,PARA,713,Tujuan diet,Dense,383470adbef948bb
+4,TPL,714,Prinsip diet,Dense,f4988973ce7b9a11
+4,PARA,714,Prinsip diet,Dense,24cea8944bc9fc8a
+4,TPL,715,Syarat diet,Dense,1fee205067deb7e8
+4,PARA,715,Syarat diet,Dense,6303088ea7fded85
+4,TPL,785,Skrining,Dense,214768786b801c60
+4,PARA,785,Skrining,Dense,7097474f381de014
+4,TPL,786,Status gizi,Dense,b65335b587caa14a
+4,PARA,786,Status gizi,Dense,2d39d0b3b3a7c08d
+4,TPL,787,Biokimia,Dense,325385cdb7336977
+4,PARA,787,Biokimia,Dense,3d19b1c9f5fe59c5
+4,TPL,788,PES,Dense,0e0018a064bead74
+4,PARA,788,PES,Dense,cd80014c5419e993
+4,TPL,789,Tujuan diet,Dense,a7ac6e577f5f951e
+4,PARA,789,Tujuan diet,Dense,05b1fd558053876e
+4,TPL,790,Prinsip diet,Dense,131e34b4a547c261
+4,PARA,790,Prinsip diet,Dense,7794885c048b1605
+4,TPL,791,Syarat diet,Dense,af2770149b1bef88
+4,PARA,791,Syarat diet,Dense,e69facef5ee6e9c5
+4,TPL,792,Pedoman,Dense,726eea6e5f1867d7
+4,PARA,792,Pedoman,Dense,68e190167a1bca67
+4,TPL,807,Skrining,Dense,6fadea8c0fa583c6
+4,PARA,807,Skrining,Dense,2df4279c19a3e87d
+4,TPL,808,Status gizi,Dense,ac8cdcfbd12162e0
+4,PARA,808,Status gizi,Dense,d38fbf88447313b0
+4,TPL,809,Biokimia,Dense,c9f4965dbfebdab4
+4,PARA,809,Biokimia,Dense,8887627289e73cc2
+4,TPL,810,PES,Dense,5f9c2e36e2e04e34
+4,PARA,810,PES,Dense,b6db993ffad8732e
+4,TPL,811,Tujuan diet,Dense,693d7e802330d2b4
+4,PARA,811,Tujuan diet,Dense,2caa3154d74e88aa
+4,TPL,812,Prinsip diet,Dense,77c14b00da31e1c2
+4,PARA,812,Prinsip diet,Dense,9162fa407a9e1789
+4,TPL,813,Syarat diet,Dense,c2709881204bf7bc
+4,PARA,813,Syarat diet,Dense,76b22d50e7f5ad90
+4,TPL,814,Skrining,Dense,27a1ca7a5b83f056
+4,PARA,814,Skrining,Dense,1aaf7343ad1a1c1d
+4,TPL,815,Status gizi,Dense,af1d90bdcbc63128
+4,PARA,815,Status gizi,Dense,ce3b8e96e8f82816
+4,TPL,816,Biokimia,Dense,e6550a2ee7fab616
+4,PARA,816,Biokimia,Dense,fbf1ef46e2e519c6
+4,TPL,817,PES,Dense,568f230787dff6ba
+4,PARA,817,PES,Dense,75bda31b93c71578
+4,TPL,818,Tujuan diet,Dense,7db12b1654e4eb4b
+4,PARA,818,Tujuan diet,Dense,73628674e0e2a1d3
+4,TPL,819,Prinsip diet,Dense,614396a4a92193ec
+4,PARA,819,Prinsip diet,Dense,16a325fb4e739416
+4,TPL,820,Syarat diet,Dense,07275c9a8f0be16a
+4,PARA,820,Syarat diet,Dense,c322f217cca3e580
+4,TPL,834,Skrining,Dense,03f09f273645f781
+4,PARA,834,Skrining,Dense,c90fcc97ae020db9
+4,TPL,835,Status gizi,Dense,006e6c6a48df8ef5
+4,PARA,835,Status gizi,Dense,d4e4aff69652e2b6
+4,TPL,836,Biokimia,Dense,2e92c450d604a09a
+4,PARA,836,Biokimia,Dense,3282879f0c5d0d86
+4,TPL,837,PES,Dense,ac1060e8fecf9fbd
+4,PARA,837,PES,Dense,229fd2fc63a71b98
+4,TPL,838,Tujuan diet,Dense,42479ae39c23f3e5
+4,PARA,838,Tujuan diet,Dense,9a644758ce5ddc67
+4,TPL,839,Prinsip diet,Dense,74eeba7ab3931393
+4,PARA,839,Prinsip diet,Dense,16b5a862ea2721cd
+4,TPL,840,Syarat diet,Dense,b48da079a272cd55
+4,PARA,840,Syarat diet,Dense,2c92ffef7b1bbf3f
+4,TPL,890,Skrining,Dense,75c0e069ca75553c
+4,PARA,890,Skrining,Dense,c41705ea5041db67
+4,TPL,891,Status gizi,Dense,537123ad575e189e
+4,PARA,891,Status gizi,Dense,c7a5c43b8bb2dab6
+4,TPL,892,Biokimia,Dense,47ba7eb8cb99bede
+4,PARA,892,Biokimia,Dense,556ec465f866aa39
+4,TPL,893,PES,Dense,9557f75d76178203
+4,PARA,893,PES,Dense,dcd4f12ce5a5637d
+4,TPL,894,Tujuan diet,Dense,1dad4dc7c944434d
+4,PARA,894,Tujuan diet,Dense,95d183024c78597d
+4,TPL,895,Prinsip diet,Dense,81af11a79ed31691
+4,PARA,895,Prinsip diet,Dense,80acf82908f368aa
+4,TPL,896,Syarat diet,Dense,5b5378d2c930523e
+4,PARA,896,Syarat diet,Dense,1056001076331b45
+5,TPL,7,Skrining,Dense,c58835d0425cb3fb
+5,PARA,7,Skrining,Dense,c712e2d07886652b
+5,TPL,8,Status gizi,Dense,cbea76224abda94b
+5,PARA,8,Status gizi,Dense,1f7c351077af4fd1
+5,TPL,9,Biokimia,Dense,a310565e87d73750
+5,PARA,9,Biokimia,Dense,8c17639604283663
+5,TPL,10,PES,Dense,63e1041cc6388d08
+5,PARA,10,PES,Dense,5a75c4e86f85ea03
+5,TPL,11,Tujuan diet,Dense,76a8e14b2338b398
+5,PARA,11,Tujuan diet,Dense,ef3d5d3eac82b8d5
+5,TPL,12,Prinsip diet,Dense,2ecb6edd5e51489f
+5,PARA,12,Prinsip diet,Dense,b4459874bcca7484
+5,TPL,13,Syarat diet,Dense,1248167a06b14c7d
+5,PARA,13,Syarat diet,Dense,114a8c9e8389ee87
+5,TPL,21,Skrining,Dense,4bdbaf4d8b34fbaa
+5,PARA,21,Skrining,Dense,af2fd78516749c56
+5,TPL,22,Status gizi,Dense,5b981c8bd5eec2ec
+5,PARA,22,Status gizi,Dense,e5211fee301e77f5
+5,TPL,23,Biokimia,Dense,007ca21c5156e212
+5,PARA,23,Biokimia,Dense,7e70fa26ef218e36
+5,TPL,24,PES,Dense,d0124982b63eb8ec
+5,PARA,24,PES,Dense,676ee70e139e4a6e
+5,TPL,25,Tujuan diet,Dense,8998899ac7381019
+5,PARA,25,Tujuan diet,Dense,3388f1e5e450a90d
+5,TPL,26,Prinsip diet,Dense,d6f8ea0d83aa0615
+5,PARA,26,Prinsip diet,Dense,7554e9636c1f29a0
+5,TPL,27,Syarat diet,Dense,ff3597f67e6805a0
+5,PARA,27,Syarat diet,Dense,06cf5122cafbeff6
+5,TPL,56,Skrining,Dense,fd95e41c89d72d94
+5,PARA,56,Skrining,Dense,6974c9188b277d36
+5,TPL,57,Status gizi,Dense,637e484907df9256
+5,PARA,57,Status gizi,Dense,4a7bfdbe69c768e0
+5,TPL,58,Biokimia,Dense,add08a64eeb5a0c1
+5,PARA,58,Biokimia,Dense,f0d779b0d377bc43
+5,TPL,59,PES,Dense,e674a4e800c9b8a4
+5,PARA,59,PES,Dense,533a81e139cc6113
+5,TPL,60,Tujuan diet,Dense,8ac59ed4fb509223
+5,PARA,60,Tujuan diet,Dense,5c065db488bb6e87
+5,TPL,61,Prinsip diet,Dense,609e09b086db309e
+5,PARA,61,Prinsip diet,Dense,634bbfe4062a561f
+5,TPL,62,Syarat diet,Dense,c840365a35105097
+5,PARA,62,Syarat diet,Dense,d62a82f726c1685a
+5,TPL,83,Skrining,Dense,0ad2fec31b21a25f
+5,PARA,83,Skrining,Dense,756133b826cf77bf
+5,TPL,84,Status gizi,Dense,5455fe218209edd8
+5,PARA,84,Status gizi,Dense,3babd6bca6a78c9c
+5,TPL,85,Biokimia,Dense,4757694a0b6a6e63
+5,PARA,85,Biokimia,Dense,f54f536d4d9143b3
+5,TPL,86,PES,Dense,cb4dfb81483217d0
+5,PARA,86,PES,Dense,344403a04f54df5d
+5,TPL,87,Tujuan diet,Dense,7d99fb9f127a56a7
+5,PARA,87,Tujuan diet,Dense,8868ef962c4c43cb
+5,TPL,88,Prinsip diet,Dense,98954214a237f461
+5,PARA,88,Prinsip diet,Dense,9e91ff409b9cb74c
+5,TPL,89,Syarat diet,Dense,9fd3fec6d2fa9843
+5,PARA,89,Syarat diet,Dense,a3f6f289340d94e9
+5,TPL,139,Skrining,Dense,15e3fd84621cb3b6
+5,PARA,139,Skrining,Dense,291fced4fee25a24
+5,TPL,140,Status gizi,Dense,37ec70f90c06e203
+5,PARA,140,Status gizi,Dense,92bbd75efed5bd37
+5,TPL,141,Biokimia,Dense,b75c11bbd65f03bc
+5,PARA,141,Biokimia,Dense,9f097179b55a4612
+5,TPL,142,PES,Dense,0cb225812bdd4fa7
+5,PARA,142,PES,Dense,4370a35ff8747104
+5,TPL,143,Tujuan diet,Dense,b1e63668ab94b556
+5,PARA,143,Tujuan diet,Dense,6e0dc864dfc95035
+5,TPL,144,Prinsip diet,Dense,1d5cbec70d9e3a52
+5,PARA,144,Prinsip diet,Dense,a2c85b1d697774c4
+5,TPL,145,Syarat diet,Dense,707075d61f591ced
+5,PARA,145,Syarat diet,Dense,1242f47b45980e7d
+5,TPL,162,Skrining,Dense,f7dfb3e032670d34
+5,PARA,162,Skrining,Dense,d75d9c2cf80e7463
+5,TPL,163,Status gizi,Dense,9dcf21aab56bf23e
+5,PARA,163,Status gizi,Dense,757e05a9d4d7da62
+5,TPL,164,Biokimia,Dense,a60079c4e8a0303c
+5,PARA,164,Biokimia,Dense,0fbe4135f1e15b03
+5,TPL,165,PES,Dense,4b2e23b208ef96d3
+5,PARA,165,PES,Dense,c0c9da88decf5bd3
+5,TPL,166,Tujuan diet,Dense,c39806b9c5d0ca9d
+5,PARA,166,Tujuan diet,Dense,deea533e127a0369
+5,TPL,167,Prinsip diet,Dense,7f7fa594162d54dd
+5,PARA,167,Prinsip diet,Dense,bea8193ac692381b
+5,TPL,168,Syarat diet,Dense,8242f18b4350feef
+5,PARA,168,Syarat diet,Dense,4a947665b08852c8
+5,TPL,169,Skrining,Dense,bc2100a51474be78
+5,PARA,169,Skrining,Dense,c1a0d4389754225e
+5,TPL,170,Status gizi,Dense,67db63c6ffd173d8
+5,PARA,170,Status gizi,Dense,2e7a2f7ff2e5ec36
+5,TPL,171,Biokimia,Dense,62a970ba1f55b121
+5,PARA,171,Biokimia,Dense,eaddd3017a6d7ddd
+5,TPL,172,PES,Dense,e9ff4aeef3417fa3
+5,PARA,172,PES,Dense,2704eb68d471027e
+5,TPL,173,Tujuan diet,Dense,4eaf0ce195527aab
+5,PARA,173,Tujuan diet,Dense,140a7a4588ee1fd5
+5,TPL,174,Prinsip diet,Dense,c56c7c1a835f82c7
+5,PARA,174,Prinsip diet,Dense,b831072f4c953e64
+5,TPL,175,Syarat diet,Dense,b660ab2ff1f2cd43
+5,PARA,175,Syarat diet,Dense,7a692f4af84717ac
+5,TPL,191,Skrining,Dense,efeeffd2c1051b3b
+5,PARA,191,Skrining,Dense,5c5f16e4e81a4228
+5,TPL,192,Status gizi,Dense,7d71930d929d68bb
+5,PARA,192,Status gizi,Dense,7d98c8001e82e0c3
+5,TPL,193,Biokimia,Dense,e2f8389e8bfc9fd6
+5,PARA,193,Biokimia,Dense,ccae8f6666554cdd
+5,TPL,194,PES,Dense,1a191a8fc74b1b12
+5,PARA,194,PES,Dense,d2f0c069619b63fe
+5,TPL,195,Tujuan diet,Dense,a04a3ba98d52e353
+5,PARA,195,Tujuan diet,Dense,e36589d5731b1ed7
+5,TPL,196,Prinsip diet,Dense,3705e83e76319f97
+5,PARA,196,Prinsip diet,Dense,fed30e5a0b27bce6
+5,TPL,197,Syarat diet,Dense,9ce1f9f20d9deef3
+5,PARA,197,Syarat diet,Dense,83646b1d7f172149
+5,TPL,206,Skrining,Dense,3049e4be5d9a5109
+5,PARA,206,Skrining,Dense,b089b877d1edaebc
+5,TPL,207,Status gizi,Dense,ed30c0c3f5829dd1
+5,PARA,207,Status gizi,Dense,6fb763ae7406d9b8
+5,TPL,208,Biokimia,Dense,e4d03253c5e8889b
+5,PARA,208,Biokimia,Dense,9b75dabfc7fdabd2
+5,TPL,209,PES,Dense,88c750e4670174b7
+5,PARA,209,PES,Dense,088550e1c178cb47
+5,TPL,210,Tujuan diet,Dense,1958956863a9ebdf
+5,PARA,210,Tujuan diet,Dense,977e5a92cda1b986
+5,TPL,211,Prinsip diet,Dense,f5e837646bc36156
+5,PARA,211,Prinsip diet,Dense,0071a1b2ba617967
+5,TPL,212,Syarat diet,Dense,bd650fd7e44161e5
+5,PARA,212,Syarat diet,Dense,3de74c3226d384f4
+5,TPL,228,Skrining,Dense,a107bb7af9997376
+5,PARA,228,Skrining,Dense,840933d4d12ce209
+5,TPL,229,Status gizi,Dense,bebc811b28c879df
+5,PARA,229,Status gizi,Dense,40acd2ab0e0de431
+5,TPL,230,Biokimia,Dense,df33f223c0161307
+5,PARA,230,Biokimia,Dense,b08ccef40466f867
+5,TPL,231,PES,Dense,d50fa7f017400f57
+5,PARA,231,PES,Dense,9cd446d5f7a00818
+5,TPL,232,Tujuan diet,Dense,acc44e4fd0912989
+5,PARA,232,Tujuan diet,Dense,5381c689441bb553
+5,TPL,233,Prinsip diet,Dense,4849099900132df6
+5,PARA,233,Prinsip diet,Dense,5590dd226e5b2cc7
+5,TPL,234,Syarat diet,Dense,61713804a89c439b
+5,PARA,234,Syarat diet,Dense,e1e1adda16543cbc
+5,TPL,235,Pedoman,Dense,c9d7fcb637c99ecd
+5,PARA,235,Pedoman,Dense,347daf2fc1723934
+5,TPL,243,Skrining,Dense,0526e3b1d4a49eca
+5,PARA,243,Skrining,Dense,c34e033d5b607355
+5,TPL,244,Status gizi,Dense,346c06c6b2d15e28
+5,PARA,244,Status gizi,Dense,048819a88e4acb07
+5,TPL,245,Biokimia,Dense,ef63038a8d93fe1d
+5,PARA,245,Biokimia,Dense,6415e270636b73d6
+5,TPL,246,PES,Dense,cb01d11cfa8c7dee
+5,PARA,246,PES,Dense,b5626acd65e63d37
+5,TPL,247,Tujuan diet,Dense,1a67f16ec1bf27c1
+5,PARA,247,Tujuan diet,Dense,3bd522191fc798c5
+5,TPL,248,Prinsip diet,Dense,894ff79cb1e49d0e
+5,PARA,248,Prinsip diet,Dense,16e32f2291baa151
+5,TPL,249,Syarat diet,Dense,88ab6fadc8ce2531
+5,PARA,249,Syarat diet,Dense,d4e5e1757ddab909
+5,TPL,264,Skrining,Dense,da4cc39cf9d917ac
+5,PARA,264,Skrining,Dense,1485a114bc608968
+5,TPL,265,Status gizi,Dense,3d4f56c0939601dc
+5,PARA,265,Status gizi,Dense,d2a2e735d38fb240
+5,TPL,266,Biokimia,Dense,bba60990ff37b6eb
+5,PARA,266,Biokimia,Dense,12a3cabc7c590081
+5,TPL,267,PES,Dense,d19805ec1ff98b6e
+5,PARA,267,PES,Dense,cda164514f752780
+5,TPL,268,Tujuan diet,Dense,2e06cb0a9b902bfe
+5,PARA,268,Tujuan diet,Dense,b0e43758ba6fa479
+5,TPL,269,Prinsip diet,Dense,fd0ba167c5eda6e9
+5,PARA,269,Prinsip diet,Dense,ec33af0f5f428e08
+5,TPL,270,Syarat diet,Dense,260cc41ed490dfe8
+5,PARA,270,Syarat diet,Dense,50fc954d4318bab3
+5,TPL,271,Pedoman,Dense,c1d0a50f75a10856
+5,PARA,271,Pedoman,Dense,6ba11361b9ff5b0c
+5,TPL,314,Skrining,Dense,bd619b77562a94f4
+5,PARA,314,Skrining,Dense,7aa0f34108f28a22
+5,TPL,315,Status gizi,Dense,35d873973dd2727d
+5,PARA,315,Status gizi,Dense,53d8a1bbd68fc06b
+5,TPL,316,Biokimia,Dense,b4ae37994fa18261
+5,PARA,316,Biokimia,Dense,8e0a2c7030ffb221
+5,TPL,317,PES,Dense,ad9adea3f5dfa28f
+5,PARA,317,PES,Dense,6e9b633b55de24db
+5,TPL,318,Tujuan diet,Dense,7bcbdc8b6b3e007b
+5,PARA,318,Tujuan diet,Dense,6f169d364658ee2d
+5,TPL,319,Prinsip diet,Dense,5cf74bccf7db66dd
+5,PARA,319,Prinsip diet,Dense,57555fce7f31ed86
+5,TPL,320,Syarat diet,Dense,e2b4d1cd9b020306
+5,PARA,320,Syarat diet,Dense,a4f8e734b1e19af9
+5,TPL,321,Pedoman,Dense,7110d53f44e72d90
+5,PARA,321,Pedoman,Dense,d840f36454cf5eb9
+5,TPL,423,Skrining,Dense,58c44e11add8622c
+5,PARA,423,Skrining,Dense,c5028a7b094e5609
+5,TPL,424,Status gizi,Dense,86660a474f47a33c
+5,PARA,424,Status gizi,Dense,bb9be03a4f11ab7c
+5,TPL,425,Biokimia,Dense,a9607ce804fd1610
+5,PARA,425,Biokimia,Dense,9667b635e3cd6010
+5,TPL,426,PES,Dense,4d1335f1f7fe36d5
+5,PARA,426,PES,Dense,26ee464d27daaf31
+5,TPL,427,Tujuan diet,Dense,4435e98c240642ff
+5,PARA,427,Tujuan diet,Dense,66543cb9c834aebf
+5,TPL,428,Prinsip diet,Dense,d2fb2299a5f467ad
+5,PARA,428,Prinsip diet,Dense,65384b9966c4eef2
+5,TPL,429,Syarat diet,Dense,a9991370f55954c6
+5,PARA,429,Syarat diet,Dense,edba3fd3832d4b10
+5,TPL,430,Pedoman,Dense,41dbf3cc70bffe0d
+5,PARA,430,Pedoman,Dense,ebce7f22f15c8ce8
+5,TPL,519,Skrining,Dense,ea176d274febb229
+5,PARA,519,Skrining,Dense,6eeabe2889f0ceaf
+5,TPL,520,Status gizi,Dense,802b4e4ade67d16c
+5,PARA,520,Status gizi,Dense,7545c9180d908a91
+5,TPL,521,Biokimia,Dense,0013ef3be3b1344e
+5,PARA,521,Biokimia,Dense,1d244b5294dc653f
+5,TPL,522,PES,Dense,2c2e0e5af1c1f399
+5,PARA,522,PES,Dense,88f265a30919702d
+5,TPL,523,Tujuan diet,Dense,e31cbf8b359a4aa5
+5,PARA,523,Tujuan diet,Dense,47ea36925ba4b98a
+5,TPL,524,Prinsip diet,Dense,d99a9727b1ce0119
+5,PARA,524,Prinsip diet,Dense,2e7fa4aabf4ded8a
+5,TPL,525,Syarat diet,Dense,bcdb4a4c815c0ec1
+5,PARA,525,Syarat diet,Dense,e10161e78afb3d65
+5,TPL,526,Skrining,Dense,1a4e79ee213953ad
+5,PARA,526,Skrining,Dense,fbfc7e27b19cb1b8
+5,TPL,527,Status gizi,Dense,877370209a15ee25
+5,PARA,527,Status gizi,Dense,026285cd7f68471a
+5,TPL,528,Biokimia,Dense,9f5e818aa26ccfff
+5,PARA,528,Biokimia,Dense,9f6fcd99c9f7058b
+5,TPL,529,PES,Dense,286856b65d0d195e
+5,PARA,529,PES,Dense,ad6d13c6da3db393
+5,TPL,530,Tujuan diet,Dense,b2c7973bfcd6fadc
+5,PARA,530,Tujuan diet,Dense,5fc799c41f0affac
+5,TPL,531,Prinsip diet,Dense,431cf37db07d8dc9
+5,PARA,531,Prinsip diet,Dense,7e8b65e12d9bbbc2
+5,TPL,532,Syarat diet,Dense,a7f25ab763799f67
+5,PARA,532,Syarat diet,Dense,aa344ba5e29cc97e
+5,TPL,540,Skrining,Dense,9fd131ce208d265f
+5,PARA,540,Skrining,Dense,8c2177e041ab3dcc
+5,TPL,541,Status gizi,Dense,980be2e12a090d87
+5,PARA,541,Status gizi,Dense,b9ec39fac0a032cd
+5,TPL,542,Biokimia,Dense,3c620cdb5ef2d68e
+5,PARA,542,Biokimia,Dense,627abd061cbe3046
+5,TPL,543,PES,Dense,dfe90f2ec32a86d3
+5,PARA,543,PES,Dense,3b09db710ffa58d2
+5,TPL,544,Tujuan diet,Dense,b65c274daf6becd3
+5,PARA,544,Tujuan diet,Dense,3b8f5c9ab36e1580
+5,TPL,545,Prinsip diet,Dense,68105770cd72f597
+5,PARA,545,Prinsip diet,Dense,7734435dc25bd8a2
+5,TPL,546,Syarat diet,Dense,015c8c04e3e6ce97
+5,PARA,546,Syarat diet,Dense,170c50bb17d68774
+5,TPL,554,Skrining,Dense,ec93dcd5d99e2dd8
+5,PARA,554,Skrining,Dense,89d7cc0ceefd5775
+5,TPL,555,Status gizi,Dense,282a58fbff8854e6
+5,PARA,555,Status gizi,Dense,eae6f25a1f70b394
+5,TPL,556,Biokimia,Dense,bb73141e7e3fde7c
+5,PARA,556,Biokimia,Dense,bcc29ea9f6553c50
+5,TPL,557,PES,Dense,0d69fd84c115eec6
+5,PARA,557,PES,Dense,2843c9f2e14cd1f2
+5,TPL,558,Tujuan diet,Dense,e309a6b9e256e970
+5,PARA,558,Tujuan diet,Dense,74876f410dd465ca
+5,TPL,559,Prinsip diet,Dense,81554aa2b9c8c7ee
+5,PARA,559,Prinsip diet,Dense,a583658ca7be5ce3
+5,TPL,560,Syarat diet,Dense,97ac4a3f77688f8f
+5,PARA,560,Syarat diet,Dense,6c26155e63531538
+5,TPL,575,Skrining,Dense,64add07701a2fffc
+5,PARA,575,Skrining,Dense,509a08341b45f6c7
+5,TPL,576,Status gizi,Dense,260f238afa011b13
+5,PARA,576,Status gizi,Dense,dba420afce26863e
+5,TPL,577,Biokimia,Dense,60d718da7bdf80b1
+5,PARA,577,Biokimia,Dense,af5a919a60236883
+5,TPL,578,PES,Dense,a09b4e3e5d7f0bfe
+5,PARA,578,PES,Dense,5a720882cae3b3e6
+5,TPL,579,Tujuan diet,Dense,d2f8817520c4d6a2
+5,PARA,579,Tujuan diet,Dense,4840c27bcbbc973a
+5,TPL,580,Prinsip diet,Dense,83a6c3c26db4c9f1
+5,PARA,580,Prinsip diet,Dense,8a041422ccf4bbbc
+5,TPL,581,Syarat diet,Dense,c3d9c454d88f0bb0
+5,PARA,581,Syarat diet,Dense,484da1d460f4ef7a
+5,TPL,589,Skrining,Dense,6ae83c1d6cf4a4b3
+5,PARA,589,Skrining,Dense,cad132ebe729a5d8
+5,TPL,590,Status gizi,Dense,ebb2cd149c1d1d3f
+5,PARA,590,Status gizi,Dense,19d61ff5c2e720e4
+5,TPL,591,Biokimia,Dense,f964d9788340b918
+5,PARA,591,Biokimia,Dense,6fa4853bf6da6b29
+5,TPL,592,PES,Dense,6b0a8cbe2dfe4ebe
+5,PARA,592,PES,Dense,f7bd78603fd1bce2
+5,TPL,593,Tujuan diet,Dense,8e4c7091c64b37fa
+5,PARA,593,Tujuan diet,Dense,31568db31e8d0581
+5,TPL,594,Prinsip diet,Dense,9047ae08e5199b83
+5,PARA,594,Prinsip diet,Dense,0acaba295b2c4d08
+5,TPL,595,Syarat diet,Dense,fe9afaef96296e4e
+5,PARA,595,Syarat diet,Dense,512ca3600576fc95
+5,TPL,679,Skrining,Dense,44ffdc6b504a4d2d
+5,PARA,679,Skrining,Dense,b866e50b5304047d
+5,TPL,680,Status gizi,Dense,f48e406742e3e1b9
+5,PARA,680,Status gizi,Dense,37cb14969d799d5e
+5,TPL,681,Biokimia,Dense,14b333a2ba7cb1ee
+5,PARA,681,Biokimia,Dense,063a03da763e42bb
+5,TPL,682,PES,Dense,c9e133effb98f788
+5,PARA,682,PES,Dense,8b9a21c2073a10df
+5,TPL,683,Tujuan diet,Dense,b22c8d9c2e5aa1f1
+5,PARA,683,Tujuan diet,Dense,ca8a557c2c343cb6
+5,TPL,684,Prinsip diet,Dense,59e0277a107943ff
+5,PARA,684,Prinsip diet,Dense,6c825676c0c6199a
+5,TPL,685,Syarat diet,Dense,9615d01f0e594c85
+5,PARA,685,Syarat diet,Dense,5ec654c490c86bcd
+5,TPL,686,Pedoman,Dense,16d33a5e6f99d7eb
+5,PARA,686,Pedoman,Dense,52fa8a6a953bf4e1
+5,TPL,695,Skrining,Dense,4966bd8daf834c30
+5,PARA,695,Skrining,Dense,075ebafdfa93b076
+5,TPL,696,Status gizi,Dense,313819156c06e000
+5,PARA,696,Status gizi,Dense,b67e504eb1523c51
+5,TPL,697,Biokimia,Dense,b8701e85f2f01fa2
+5,PARA,697,Biokimia,Dense,cd27da8d81e04d0c
+5,TPL,698,PES,Dense,6e132461a78dd1b0
+5,PARA,698,PES,Dense,4e70622b0866d11e
+5,TPL,699,Tujuan diet,Dense,6affc3aca1c1fbdb
+5,PARA,699,Tujuan diet,Dense,066a56fb4a68e40a
+5,TPL,700,Prinsip diet,Dense,7aa979577c25a964
+5,PARA,700,Prinsip diet,Dense,e4617ec800ff1548
+5,TPL,701,Syarat diet,Dense,2987243d0924c7fc
+5,PARA,701,Syarat diet,Dense,06d8aefae36c8f90
+5,TPL,743,Skrining,Dense,b729fe2527e80819
+5,PARA,743,Skrining,Dense,d24ca69a38ff8c79
+5,TPL,744,Status gizi,Dense,d5a999baa6a50da3
+5,PARA,744,Status gizi,Dense,8044a7c936f2a5bc
+5,TPL,745,Biokimia,Dense,2c609a7b37779ae4
+5,PARA,745,Biokimia,Dense,becd175db1c2e835
+5,TPL,746,PES,Dense,5a6f64bb83e8d040
+5,PARA,746,PES,Dense,b1b6ef9b6625c9bc
+5,TPL,747,Tujuan diet,Dense,e2f0c976a5d858f5
+5,PARA,747,Tujuan diet,Dense,1e5794ce20113cce
+5,TPL,748,Prinsip diet,Dense,31dd59f31393c898
+5,PARA,748,Prinsip diet,Dense,d0b2e762f9668dcd
+5,TPL,749,Syarat diet,Dense,314cc5daf6fe216a
+5,PARA,749,Syarat diet,Dense,3cdbc046e064f8a8
+5,TPL,876,Skrining,Dense,009ec4d1183128e8
+5,PARA,876,Skrining,Dense,5a485b6ad442ac50
+5,TPL,877,Status gizi,Dense,cff658f503988ca5
+5,PARA,877,Status gizi,Dense,ad8ecca0f8904070
+5,TPL,878,Biokimia,Dense,25056bae5d92ea6a
+5,PARA,878,Biokimia,Dense,07bdbd9f93de14ae
+5,TPL,879,PES,Dense,fac90813fe5efad8
+5,PARA,879,PES,Dense,637647c4b31aeabc
+5,TPL,880,Tujuan diet,Dense,45be7a302796439a
+5,PARA,880,Tujuan diet,Dense,be904b8c4c2a2c5a
+5,TPL,881,Prinsip diet,Dense,16f2c17f33defbb8
+5,PARA,881,Prinsip diet,Dense,f96e598a0b727313
+5,TPL,882,Syarat diet,Dense,175202f1de2283f9
+5,PARA,882,Syarat diet,Dense,789db328e7f7948e
+6,TPL,14,Skrining,Dense,f499686dc377f59c
+6,PARA,14,Skrining,Dense,5b52f03a7b605c96
+6,TPL,15,Status gizi,Dense,6e95f37e876af059
+6,PARA,15,Status gizi,Dense,dadbbbeb9c3d78d1
+6,TPL,16,Biokimia,Dense,8c90a470690d8261
+6,PARA,16,Biokimia,Dense,c72a8e9e3249a650
+6,TPL,17,PES,Dense,9d86cfad3be0f3e3
+6,PARA,17,PES,Dense,d5cd4c8edb4ffa6d
+6,TPL,18,Tujuan diet,Dense,98dd602880522510
+6,PARA,18,Tujuan diet,Dense,668caf0f2d9929f1
+6,TPL,19,Prinsip diet,Dense,6b1715891a63bf6c
+6,PARA,19,Prinsip diet,Dense,d4cd7e1cbde0d5ca
+6,TPL,20,Syarat diet,Dense,772191e668dfc897
+6,PARA,20,Syarat diet,Dense,e2762a648874b1c1
+6,TPL,21,Skrining,Dense,4bdbaf4d8b34fbaa
+6,PARA,21,Skrining,Dense,af2fd78516749c56
+6,TPL,22,Status gizi,Dense,5b981c8bd5eec2ec
+6,PARA,22,Status gizi,Dense,74b9096714fb62af
+6,TPL,23,Biokimia,Dense,007ca21c5156e212
+6,PARA,23,Biokimia,Dense,e9714afb3144ed79
+6,TPL,24,PES,Dense,d0124982b63eb8ec
+6,PARA,24,PES,Dense,a8fe3925603306e7
+6,TPL,25,Tujuan diet,Dense,8998899ac7381019
+6,PARA,25,Tujuan diet,Dense,dab74f1e70b729eb
+6,TPL,26,Prinsip diet,Dense,d6f8ea0d83aa0615
+6,PARA,26,Prinsip diet,Dense,4c7fc3148a4214d2
+6,TPL,27,Syarat diet,Dense,ff3597f67e6805a0
+6,PARA,27,Syarat diet,Dense,758717ae0ebc2558
+6,TPL,35,Skrining,Dense,7073e6778d8449ed
+6,PARA,35,Skrining,Dense,f618335d9529d08b
+6,TPL,36,Status gizi,Dense,4e3745acfeaa86a0
+6,PARA,36,Status gizi,Dense,f246fb4861d3c2f3
+6,TPL,37,Biokimia,Dense,96df07f91aa181c1
+6,PARA,37,Biokimia,Dense,02d8d92e273529cf
+6,TPL,38,PES,Dense,4e051b484b3047d5
+6,PARA,38,PES,Dense,cfbb4926dab5ea70
+6,TPL,39,Tujuan diet,Dense,2fcf4fac3ab5f3e9
+6,PARA,39,Tujuan diet,Dense,6ee22e58536a45dd
+6,TPL,40,Prinsip diet,Dense,5e0d6882378f46fc
+6,PARA,40,Prinsip diet,Dense,74086b458b181bec
+6,TPL,41,Syarat diet,Dense,192ad41f69d41a98
+6,PARA,41,Syarat diet,Dense,6527486ce871193a
+6,TPL,56,Skrining,Dense,fd95e41c89d72d94
+6,PARA,56,Skrining,Dense,6974c9188b277d36
+6,TPL,57,Status gizi,Dense,637e484907df9256
+6,PARA,57,Status gizi,Dense,d763845493100563
+6,TPL,58,Biokimia,Dense,add08a64eeb5a0c1
+6,PARA,58,Biokimia,Dense,bab972f40082feee
+6,TPL,59,PES,Dense,e674a4e800c9b8a4
+6,PARA,59,PES,Dense,1d02e5fdbbe5ece8
+6,TPL,60,Tujuan diet,Dense,8ac59ed4fb509223
+6,PARA,60,Tujuan diet,Dense,5c3ebc15fdc381e3
+6,TPL,61,Prinsip diet,Dense,609e09b086db309e
+6,PARA,61,Prinsip diet,Dense,634bbfe4062a561f
+6,TPL,62,Syarat diet,Dense,c840365a35105097
+6,PARA,62,Syarat diet,Dense,ae63b7eb3f183a78
+6,TPL,70,Skrining,Dense,f1e80662c6e0d37b
+6,PARA,70,Skrining,Dense,94f197ebf782efb7
+6,TPL,71,Status gizi,Dense,4b46a9ee237e3e9b
+6,PARA,71,Status gizi,Dense,4bdb133818741fd7
+6,TPL,72,Biokimia,Dense,6e682de026687ba5
+6,PARA,72,Biokimia,Dense,8def02e6ad6e267f
+6,TPL,73,PES,Dense,87e584cdc34ae803
+6,PARA,73,PES,Dense,ea215daf2e502bb9
+6,TPL,74,Tujuan diet,Dense,d3ffe83dbc17c793
+6,PARA,74,Tujuan diet,Dense,278ab547b9642bc9
+6,TPL,75,Prinsip diet,Dense,969d16860e000046
+6,PARA,75,Prinsip diet,Dense,6b795b78fdc24deb
+6,TPL,76,Syarat diet,Dense,17c642db8fe00f9d
+6,PARA,76,Syarat diet,Dense,e5477f36c2a56bd0
+6,TPL,83,Skrining,Dense,0ad2fec31b21a25f
+6,PARA,83,Skrining,Dense,494999882196ccd7
+6,TPL,84,Status gizi,Dense,5455fe218209edd8
+6,PARA,84,Status gizi,Dense,0a80a5b790264255
+6,TPL,85,Biokimia,Dense,4757694a0b6a6e63
+6,PARA,85,Biokimia,Dense,5342c514982b40f9
+6,TPL,86,PES,Dense,cb4dfb81483217d0
+6,PARA,86,PES,Dense,ce409fd7db3dccdf
+6,TPL,87,Tujuan diet,Dense,7d99fb9f127a56a7
+6,PARA,87,Tujuan diet,Dense,360835fdbca3b04e
+6,TPL,88,Prinsip diet,Dense,98954214a237f461
+6,PARA,88,Prinsip diet,Dense,02f6fc687b0a8644
+6,TPL,89,Syarat diet,Dense,9fd3fec6d2fa9843
+6,PARA,89,Syarat diet,Dense,38f65c4d72b41892
+6,TPL,111,Skrining,Dense,9d255d10ad7818c6
+6,PARA,111,Skrining,Dense,704bfd6fd0495351
+6,TPL,112,Status gizi,Dense,797f334bb9f85bcc
+6,PARA,112,Status gizi,Dense,ac3931602a0907c6
+6,TPL,113,Biokimia,Dense,8fe249f7d6f91741
+6,PARA,113,Biokimia,Dense,ae5c54fd7c7e3c7c
+6,TPL,114,PES,Dense,b6e104666cc35196
+6,PARA,114,PES,Dense,1cc938e04f6e2222
+6,TPL,115,Tujuan diet,Dense,60cc4d2b7b5b3150
+6,PARA,115,Tujuan diet,Dense,c311b9e17cd038be
+6,TPL,116,Prinsip diet,Dense,38620c8c290d2236
+6,PARA,116,Prinsip diet,Dense,26d9ee8cc6690f7c
+6,TPL,117,Syarat diet,Dense,497ac7d457da9058
+6,PARA,117,Syarat diet,Dense,ca0cc9a27b24daf4
+6,TPL,125,Skrining,Dense,77666eb5d7dd9569
+6,PARA,125,Skrining,Dense,cc6f33943748c7ca
+6,TPL,126,Status gizi,Dense,3e767456ae30c0cc
+6,PARA,126,Status gizi,Dense,bfe8e07ddb6bfc82
+6,TPL,127,Biokimia,Dense,9f8a55e02c8fced0
+6,PARA,127,Biokimia,Dense,880347c79d49fbdf
+6,TPL,128,PES,Dense,16a43a4eefa90ce9
+6,PARA,128,PES,Dense,67598ea06ac1a662
+6,TPL,129,Tujuan diet,Dense,9b3ad737dccda3b4
+6,PARA,129,Tujuan diet,Dense,a10f30df36b0b9c0
+6,TPL,130,Prinsip diet,Dense,3b8840b933734688
+6,PARA,130,Prinsip diet,Dense,4d494931142b5ea9
+6,TPL,131,Syarat diet,Dense,0b8a6bbb7dd796de
+6,PARA,131,Syarat diet,Dense,ebb5aab601019bd4
+6,TPL,184,Skrining,Dense,842837d150d628e9
+6,PARA,184,Skrining,Dense,69c938211e4cef92
+6,TPL,185,Status gizi,Dense,168f62fcd0dc1cb3
+6,PARA,185,Status gizi,Dense,43208858aeafb047
+6,TPL,186,Biokimia,Dense,25d5c31d1f0d258e
+6,PARA,186,Biokimia,Dense,4232b0de40b38ac7
+6,TPL,187,PES,Dense,19f364478ba52fe6
+6,PARA,187,PES,Dense,33713b9405a24269
+6,TPL,188,Tujuan diet,Dense,1bcb4d4142738a2a
+6,PARA,188,Tujuan diet,Dense,ad0560e501883ea3
+6,TPL,189,Prinsip diet,Dense,39d75d353ed82abb
+6,PARA,189,Prinsip diet,Dense,f6ea5f237c98bad3
+6,TPL,190,Syarat diet,Dense,a89cd50a02be177e
+6,PARA,190,Syarat diet,Dense,61c3bd446f4b6b72
+6,TPL,250,Skrining,Dense,a747e515d646184e
+6,PARA,250,Skrining,Dense,698df59edcfe3a05
+6,TPL,251,Status gizi,Dense,8670d79483e99010
+6,PARA,251,Status gizi,Dense,97f22d00dd1a554b
+6,TPL,252,Biokimia,Dense,90dd951c872f9c4c
+6,PARA,252,Biokimia,Dense,7c96973e86012e18
+6,TPL,253,PES,Dense,2b1c4d9744989b5b
+6,PARA,253,PES,Dense,fe9da5b1084f7434
+6,TPL,254,Tujuan diet,Dense,007f15f60215e63d
+6,PARA,254,Tujuan diet,Dense,238353472841154e
+6,TPL,255,Prinsip diet,Dense,9d6a0208ec3840ff
+6,PARA,255,Prinsip diet,Dense,500141912a9c7016
+6,TPL,256,Syarat diet,Dense,687ee788766a01f3
+6,PARA,256,Syarat diet,Dense,b0873c032834fa43
+6,TPL,257,Skrining,Dense,5df5f7f2c8ac8aca
+6,PARA,257,Skrining,Dense,0b0ef00120552a5c
+6,TPL,258,Status gizi,Dense,1f432ee67de34aa0
+6,PARA,258,Status gizi,Dense,1c2c8e4914e5bec3
+6,TPL,259,Biokimia,Dense,a34af227371eb2f1
+6,PARA,259,Biokimia,Dense,a21e546fd43a68dd
+6,TPL,260,PES,Dense,27a8e999ae5802d7
+6,PARA,260,PES,Dense,199fe0ef96c05e03
+6,TPL,261,Tujuan diet,Dense,47b7782a15c01583
+6,PARA,261,Tujuan diet,Dense,b7b78affa5e032ca
+6,TPL,262,Prinsip diet,Dense,04462cc60f6bf77a
+6,PARA,262,Prinsip diet,Dense,42e0ef8fc824472e
+6,TPL,263,Syarat diet,Dense,912ab50bced6372a
+6,PARA,263,Syarat diet,Dense,c186c7b8a4d0cee5
+6,TPL,279,Skrining,Dense,0abb83de0433b2f9
+6,PARA,279,Skrining,Dense,86f00866da5c3b66
+6,TPL,280,Status gizi,Dense,23c6667f75d81b66
+6,PARA,280,Status gizi,Dense,02f0bf5de26c8fcc
+6,TPL,281,Biokimia,Dense,bb972dc5788c107d
+6,PARA,281,Biokimia,Dense,5ba0d6568b500565
+6,TPL,282,PES,Dense,82c37b590b038581
+6,PARA,282,PES,Dense,e587ab1201d06ffa
+6,TPL,283,Tujuan diet,Dense,13f6d52a408ace36
+6,PARA,283,Tujuan diet,Dense,56909952240ed7a0
+6,TPL,284,Prinsip diet,Dense,a4b4fed1eba063a9
+6,PARA,284,Prinsip diet,Dense,81cd61a785f6aa42
+6,TPL,285,Syarat diet,Dense,92a6f50aebd97e86
+6,PARA,285,Syarat diet,Dense,8568f429f3290439
+6,TPL,359,Skrining,Dense,1da60f0ee85f2512
+6,PARA,359,Skrining,Dense,7b19c8eea7a0e6c2
+6,TPL,360,Status gizi,Dense,f94b0d0c9f9b5235
+6,PARA,360,Status gizi,Dense,c0a79b7d92d21c69
+6,TPL,361,Biokimia,Dense,36b1d8fac81b4c47
+6,PARA,361,Biokimia,Dense,dd843608ecbe1307
+6,TPL,362,PES,Dense,24a86b3ec417405f
+6,PARA,362,PES,Dense,4cba2edd50a9dc29
+6,TPL,363,Tujuan diet,Dense,e219eca1c3a3a466
+6,PARA,363,Tujuan diet,Dense,976ec22f3baa209f
+6,TPL,364,Prinsip diet,Dense,cbcc7e2e50432f0c
+6,PARA,364,Prinsip diet,Dense,983f75a9a679b69e
+6,TPL,365,Syarat diet,Dense,747d3f1b876fb553
+6,PARA,365,Syarat diet,Dense,2944c18b2e415e4f
+6,TPL,402,Skrining,Dense,b2f7f22b438e9f2f
+6,PARA,402,Skrining,Dense,6296a4b54c6c2f55
+6,TPL,403,Status gizi,Dense,f3bd6b6c662386da
+6,PARA,403,Status gizi,Dense,4ecb27026b4eae1c
+6,TPL,404,Biokimia,Dense,5d20dc169095c726
+6,PARA,404,Biokimia,Dense,da13940b05f9ebfb
+6,TPL,405,PES,Dense,c3a4ef957a7faa7c
+6,PARA,405,PES,Dense,4e3fb8d8b1b39de1
+6,TPL,406,Tujuan diet,Dense,e99734c14ac6626f
+6,PARA,406,Tujuan diet,Dense,d70368ff43488c1a
+6,TPL,407,Prinsip diet,Dense,3a27daccc8b8fb91
+6,PARA,407,Prinsip diet,Dense,5b6754bafda4317a
+6,TPL,408,Syarat diet,Dense,7e3100dc2904e40f
+6,PARA,408,Syarat diet,Dense,d2ed3ca4e55a3c71
+6,TPL,604,Skrining,Dense,9f8398cb8fdf5d3f
+6,PARA,604,Skrining,Dense,edeac449c3441e2f
+6,TPL,605,Status gizi,Dense,e499180679143c10
+6,PARA,605,Status gizi,Dense,4a4334e88d157d06
+6,TPL,606,Biokimia,Dense,b357f44a5de455a7
+6,PARA,606,Biokimia,Dense,41c1d73e9deb86fe
+6,TPL,607,PES,Dense,f2a1f0b790d33c1c
+6,PARA,607,PES,Dense,3f035c7efd55a246
+6,TPL,608,Tujuan diet,Dense,30ca05c7414fc00d
+6,PARA,608,Tujuan diet,Dense,cca19d7672133f18
+6,TPL,609,Prinsip diet,Dense,ceaf52aa57ed7465
+6,PARA,609,Prinsip diet,Dense,bd216b33484ee77b
+6,TPL,610,Syarat diet,Dense,be08cda151abc1db
+6,PARA,610,Syarat diet,Dense,65ac266439f8c6d8
+6,TPL,611,Skrining,Dense,b32360942e2e7f6e
+6,PARA,611,Skrining,Dense,9a755910d033399c
+6,TPL,612,Status gizi,Dense,629635e7d2f10c40
+6,PARA,612,Status gizi,Dense,70cc0da57fc8a653
+6,TPL,613,Biokimia,Dense,26d4a5754d315669
+6,PARA,613,Biokimia,Dense,47d90b827dc798d0
+6,TPL,614,PES,Dense,2d1e8a9b453d48e0
+6,PARA,614,PES,Dense,4f6bf0336a8ad0cc
+6,TPL,615,Tujuan diet,Dense,1c28b8305ee34660
+6,PARA,615,Tujuan diet,Dense,ac6fc3ecd3e6da5a
+6,TPL,616,Prinsip diet,Dense,3e43b8b2d6c8e23f
+6,PARA,616,Prinsip diet,Dense,cb1fd6e8f6ed49b6
+6,TPL,617,Syarat diet,Dense,c52cbaf4911a4d58
+6,PARA,617,Syarat diet,Dense,2b2802e4e8b3af91
+6,TPL,656,Skrining,Dense,c17716ea5a059cd5
+6,PARA,656,Skrining,Dense,7326b7ecb46a9bfc
+6,TPL,657,Status gizi,Dense,2b7378eed36a1640
+6,PARA,657,Status gizi,Dense,753dc3448d6f29e5
+6,TPL,658,Biokimia,Dense,6a9760a75847ff42
+6,PARA,658,Biokimia,Dense,55b205ff54a5491d
+6,TPL,659,PES,Dense,8d3323d4e2a598c0
+6,PARA,659,PES,Dense,f6e535958dd5b67d
+6,TPL,660,Tujuan diet,Dense,ed4680dce870ee29
+6,PARA,660,Tujuan diet,Dense,ff898d9bb85f7399
+6,TPL,661,Prinsip diet,Dense,2b65bac48211be06
+6,PARA,661,Prinsip diet,Dense,d4249cb36877be31
+6,TPL,662,Syarat diet,Dense,831b5dd26814252d
+6,PARA,662,Syarat diet,Dense,aceb41d32ffe5a7d
+6,TPL,663,Pedoman,Dense,8955fc3793705c67
+6,PARA,663,Pedoman,Dense,52e14d6851546f7e
+6,TPL,723,Skrining,Dense,d7b91ba672c0ea8c
+6,PARA,723,Skrining,Dense,853d55a4c9fd2438
+6,TPL,724,Status gizi,Dense,e90c1d9b92aea17b
+6,PARA,724,Status gizi,Dense,08f262805ced4e73
+6,TPL,725,Biokimia,Dense,d61eea1c7a6aaaa1
+6,PARA,725,Biokimia,Dense,735e8b85965bf301
+6,TPL,726,PES,Dense,9a1fe64c43ab828b
+6,PARA,726,PES,Dense,3d08424aa810b2be
+6,TPL,727,Tujuan diet,Dense,6b03d81637458b1c
+6,PARA,727,Tujuan diet,Dense,16b171fe7bbd6703
+6,TPL,728,Prinsip diet,Dense,e33b1374ea92279d
+6,PARA,728,Prinsip diet,Dense,60b4d09576c5caa2
+6,TPL,729,Syarat diet,Dense,a29044c6c16a0db1
+6,PARA,729,Syarat diet,Dense,80a9f35300f7020b
+6,TPL,730,Skrining,Dense,445e9cbf84c3d169
+6,PARA,730,Skrining,Dense,58cd43478b2444b6
+6,TPL,731,Status gizi,Dense,9340a0e02c7bd499
+6,PARA,731,Status gizi,Dense,3ee119bb7621db0d
+6,TPL,732,PES,Dense,5bc7e33a4b52f7b1
+6,PARA,732,PES,Dense,590d9d1c31dfc0bd
+6,TPL,733,Tujuan diet,Dense,e47af1c5d68b97e5
+6,PARA,733,Tujuan diet,Dense,f75c4fcbc6574da4
+6,TPL,734,Prinsip diet,Dense,e4ae3e68ed2ce718
+6,PARA,734,Prinsip diet,Dense,e6cee609c9659d99
+6,TPL,735,Syarat diet,Dense,15ff658c06d4ef28
+6,PARA,735,Syarat diet,Dense,d1d95a3db58ddf17
+6,TPL,757,Skrining,Dense,bd6a77ff43973ba6
+6,PARA,757,Skrining,Dense,f8e61bd97e1097aa
+6,TPL,758,Status gizi,Dense,df88fc04d8deac73
+6,PARA,758,Status gizi,Dense,2dabaa4b4cddd69c
+6,TPL,759,Biokimia,Dense,a6a2543241263d0f
+6,PARA,759,Biokimia,Dense,e19b3abde70d1c59
+6,TPL,760,PES,Dense,acb39c8e4410f24b
+6,PARA,760,PES,Dense,1ca262e9423ed4bf
+6,TPL,761,Tujuan diet,Dense,353a762ab41f96bc
+6,PARA,761,Tujuan diet,Dense,bffcd25fad65b34b
+6,TPL,762,Prinsip diet,Dense,2ae8c3e08ef8b7cf
+6,PARA,762,Prinsip diet,Dense,8cee398bdc4593ad
+6,TPL,763,Syarat diet,Dense,b9e3e1da9af45b0d
+6,PARA,763,Syarat diet,Dense,b008b104db1caea5
+6,TPL,785,Skrining,Dense,214768786b801c60
+6,PARA,785,Skrining,Dense,4a1b9ef46af97aba
+6,TPL,786,Status gizi,Dense,b65335b587caa14a
+6,PARA,786,Status gizi,Dense,743fba218c640ce4
+6,TPL,787,Biokimia,Dense,325385cdb7336977
+6,PARA,787,Biokimia,Dense,8bd19206fbf585fa
+6,TPL,788,PES,Dense,0e0018a064bead74
+6,PARA,788,PES,Dense,230093489a7dc2b8
+6,TPL,789,Tujuan diet,Dense,a7ac6e577f5f951e
+6,PARA,789,Tujuan diet,Dense,e69880579ebbe2dd
+6,TPL,790,Prinsip diet,Dense,131e34b4a547c261
+6,PARA,790,Prinsip diet,Dense,4b3cd452cc53b2dd
+6,TPL,791,Syarat diet,Dense,af2770149b1bef88
+6,PARA,791,Syarat diet,Dense,5023e4f5427c6aae
+6,TPL,792,Pedoman,Dense,726eea6e5f1867d7
+6,PARA,792,Pedoman,Dense,c2eaa7fb5efdd6d9
+6,TPL,883,Skrining,Dense,256518b12b10e7b7
+6,PARA,883,Skrining,Dense,a6b0a2bedbbdf0bb
+6,TPL,884,Status gizi,Dense,51240352c131d82c
+6,PARA,884,Status gizi,Dense,7ac6889554d912e9
+6,TPL,885,Biokimia,Dense,96c065a99aa90ec9
+6,PARA,885,Biokimia,Dense,d39a171e9ff11656
+6,TPL,886,PES,Dense,f873e4b5c97f22a8
+6,PARA,886,PES,Dense,cc57a9cbe53ead82
+6,TPL,887,Tujuan diet,Dense,aa565ceabbfa47c0
+6,PARA,887,Tujuan diet,Dense,91c10e0add31bcad
+6,TPL,888,Prinsip diet,Dense,acf92942c57632b9
+6,PARA,888,Prinsip diet,Dense,ffe92ec0773713b5
+6,TPL,889,Syarat diet,Dense,38382762a9d4c757
+6,PARA,889,Syarat diet,Dense,fed3cf2792cca852
+6,TPL,897,Skrining,Dense,3aabca106c17d63b
+6,PARA,897,Skrining,Dense,3511e62e91ab2aef
+6,TPL,898,Status gizi,Dense,fde576cb20086fd6
+6,PARA,898,Status gizi,Dense,3c4520d1130f9d35
+6,TPL,899,Biokimia,Dense,6f58496f8e689080
+6,PARA,899,Biokimia,Dense,a7f80f263c7ae497
+6,TPL,900,PES,Dense,7ff88b045940d140
+6,PARA,900,PES,Dense,747f3bcd7e892f75
+6,TPL,901,Tujuan diet,Dense,fa741e0a32a8a9b4
+6,PARA,901,Tujuan diet,Dense,f40b0b9de2246f31
+6,TPL,902,Prinsip diet,Dense,4ba219dd95759daa
+6,PARA,902,Prinsip diet,Dense,60dc6072285a6f0d
+6,TPL,903,Syarat diet,Dense,2552cb773298312f
+6,PARA,903,Syarat diet,Dense,ebd8b81326f0de68
+6,TPL,904,Skrining,Dense,e5bb968c60ddeef5
+6,PARA,904,Skrining,Dense,709c84df7e45f554
+6,TPL,905,Status gizi,Dense,6e9c5b0986ff9328
+6,PARA,905,Status gizi,Dense,3c7d98fb3755b4e1
+6,TPL,906,Biokimia,Dense,2d8ded3f5ba0ca0b
+6,PARA,906,Biokimia,Dense,756a1b3cc2c53a9e
+6,TPL,907,PES,Dense,da1c317c1c504066
+6,PARA,907,PES,Dense,a64ff30f02763c5a
+6,TPL,908,Tujuan diet,Dense,9c8d1e44808bcfe7
+6,PARA,908,Tujuan diet,Dense,62f577a6a25f4688
+6,TPL,909,Prinsip diet,Dense,5af2456a127d8fe2
+6,PARA,909,Prinsip diet,Dense,9b6c4a6c94a3dd1d
+6,TPL,910,Syarat diet,Dense,3f886528bc66d1fc
+6,PARA,910,Syarat diet,Dense,e5629f6f3b02d91c
+7,TPL,63,Skrining,Dense,ae890b90c6432387
+7,PARA,63,Skrining,Dense,035a9c234ee68182
+7,TPL,64,Status gizi,Dense,cc74102e643a763e
+7,PARA,64,Status gizi,Dense,34ff0270d3bdac0a
+7,TPL,65,Biokimia,Dense,54795bd874230a54
+7,PARA,65,Biokimia,Dense,34b4557865a02453
+7,TPL,66,PES,Dense,3f8451b2aa70ab1e
+7,PARA,66,PES,Dense,f64c3a797511c5c8
+7,TPL,67,Tujuan diet,Dense,c338c9f13098b31b
+7,PARA,67,Tujuan diet,Dense,23a76859935054a1
+7,TPL,68,Prinsip diet,Dense,7fcd8b8174533acd
+7,PARA,68,Prinsip diet,Dense,bb940f9c831dadc0
+7,TPL,69,Syarat diet,Dense,d6617d76997225ea
+7,PARA,69,Syarat diet,Dense,2d987fa3e81f4702
+7,TPL,77,Skrining,Dense,93c7bfaeb0cd1b89
+7,PARA,77,Skrining,Dense,a0784f56644525f1
+7,TPL,78,Status gizi,Dense,429aa469551c2363
+7,PARA,78,Status gizi,Dense,4a04695425164261
+7,TPL,79,Biokimia,Dense,8077f98a4b755925
+7,PARA,79,Biokimia,Dense,322d8f8681cb2b07
+7,TPL,80,PES,Dense,57630dcae1a7f48f
+7,PARA,80,PES,Dense,02031a150e4a5823
+7,TPL,81,Tujuan diet,Dense,a219544ff345644e
+7,PARA,81,Tujuan diet,Dense,6a4ced2548f17d50
+7,TPL,82,Syarat diet,Dense,f1fece666ab1cc5e
+7,PARA,82,Syarat diet,Dense,78de9eab45448ec0
+7,TPL,97,Skrining,Dense,e870b24be5bb849d
+7,PARA,97,Skrining,Dense,e65fa1f54484b6db
+7,TPL,98,Status gizi,Dense,9c475c01c954d593
+7,PARA,98,Status gizi,Dense,698b2b08d799bfa0
+7,TPL,99,Biokimia,Dense,04f0c4f0e6caa416
+7,PARA,99,Biokimia,Dense,fb504e54e8f03ca7
+7,TPL,100,PES,Dense,3eba9d0c4ac6ad43
+7,PARA,100,PES,Dense,9f7201cdab71b693
+7,TPL,101,Tujuan diet,Dense,daabd5b703c914b7
+7,PARA,101,Tujuan diet,Dense,61ee65f888ef65ba
+7,TPL,102,Prinsip diet,Dense,47ea511cf76fe978
+7,PARA,102,Prinsip diet,Dense,d1ba28f12d021fd4
+7,TPL,103,Syarat diet,Dense,45cd2339ae9731ac
+7,PARA,103,Syarat diet,Dense,66d62ae25fe28ea5
+7,TPL,104,Skrining,Dense,722dee5debb37a77
+7,PARA,104,Skrining,Dense,d6c3cefd461a96ae
+7,TPL,105,Status gizi,Dense,6605d7cbe4b6f0a4
+7,PARA,105,Status gizi,Dense,77a9aa50a9988629
+7,TPL,106,Biokimia,Dense,b7a875ae36dad5ce
+7,PARA,106,Biokimia,Dense,a1e1a1f4339f50ba
+7,TPL,107,PES,Dense,6541efe7d64bb58d
+7,PARA,107,PES,Dense,3487470a373b5813
+7,TPL,108,Tujuan diet,Dense,4421bd6212732ff2
+7,PARA,108,Tujuan diet,Dense,49a1cf54d522bf1b
+7,TPL,109,Prinsip diet,Dense,a1536c03a7093ac4
+7,PARA,109,Prinsip diet,Dense,a33622c687776154
+7,TPL,110,Syarat diet,Dense,dcd94a6daf1f5c8d
+7,PARA,110,Syarat diet,Dense,99d17eb56f0f350d
+7,TPL,125,Skrining,Dense,77666eb5d7dd9569
+7,PARA,125,Skrining,Dense,02070cd38e36d20b
+7,TPL,126,Status gizi,Dense,3e767456ae30c0cc
+7,PARA,126,Status gizi,Dense,eb2e5e0dac6d8ecb
+7,TPL,127,Biokimia,Dense,9f8a55e02c8fced0
+7,PARA,127,Biokimia,Dense,8bac0cde2f1d1bf1
+7,TPL,128,PES,Dense,16a43a4eefa90ce9
+7,PARA,128,PES,Dense,67598ea06ac1a662
+7,TPL,129,Tujuan diet,Dense,9b3ad737dccda3b4
+7,PARA,129,Tujuan diet,Dense,97e8ac3753d0c5b2
+7,TPL,130,Prinsip diet,Dense,3b8840b933734688
+7,PARA,130,Prinsip diet,Dense,6840e632fec3b3f5
+7,TPL,131,Syarat diet,Dense,0b8a6bbb7dd796de
+7,PARA,131,Syarat diet,Dense,ed0f644d45ef0006
+7,TPL,162,Skrining,Dense,f7dfb3e032670d34
+7,PARA,162,Skrining,Dense,5a07eae1736c13f5
+7,TPL,163,Status gizi,Dense,9dcf21aab56bf23e
+7,PARA,163,Status gizi,Dense,757e05a9d4d7da62
+7,TPL,164,Biokimia,Dense,a60079c4e8a0303c
+7,PARA,164,Biokimia,Dense,88a7b411ca843d5a
+7,TPL,165,PES,Dense,4b2e23b208ef96d3
+7,PARA,165,PES,Dense,e1099dc799bf6bd1
+7,TPL,166,Tujuan diet,Dense,c39806b9c5d0ca9d
+7,PARA,166,Tujuan diet,Dense,e6804f48c33e9576
+7,TPL,167,Prinsip diet,Dense,7f7fa594162d54dd
+7,PARA,167,Prinsip diet,Dense,5e7cdebb5a6b03e1
+7,TPL,168,Syarat diet,Dense,8242f18b4350feef
+7,PARA,168,Syarat diet,Dense,81f36f0120e84f50
+7,TPL,176,Skrining,Dense,6c3197b3d0bd4777
+7,PARA,176,Skrining,Dense,5b40f89811a69dd7
+7,TPL,177,Status gizi,Dense,371b90958e724534
+7,PARA,177,Status gizi,Dense,642c591e75863cc0
+7,TPL,178,Biokimia,Dense,35d31dc197a348ad
+7,PARA,178,Biokimia,Dense,ec1eb7ba5ac3b0c2
+7,TPL,179,PES,Dense,f044169def6ad79d
+7,PARA,179,PES,Dense,78e6f713d9a15df9
+7,TPL,180,Tujuan diet,Dense,961257e042aca196
+7,PARA,180,Tujuan diet,Dense,f70e35dd9fbb1aa3
+7,TPL,181,Prinsip diet,Dense,b5de685804109c19
+7,PARA,181,Prinsip diet,Dense,ef96aab3cc5e8318
+7,TPL,182,Syarat diet,Dense,05fdaef64e9745f0
+7,PARA,182,Syarat diet,Dense,235c4a4f816735f6
+7,TPL,183,Pedoman,Dense,6e20835ffe1abc76
+7,PARA,183,Pedoman,Dense,d5575079fab8d18e
+7,TPL,191,Skrining,Dense,efeeffd2c1051b3b
+7,PARA,191,Skrining,Dense,7aa1dcff12af4137
+7,TPL,192,Status gizi,Dense,7d71930d929d68bb
+7,PARA,192,Status gizi,Dense,1cf7dad6bb6da50d
+7,TPL,193,Biokimia,Dense,e2f8389e8bfc9fd6
+7,PARA,193,Biokimia,Dense,f69dbda44092f52e
+7,TPL,194,PES,Dense,1a191a8fc74b1b12
+7,PARA,194,PES,Dense,c15243ad695aff76
+7,TPL,195,Tujuan diet,Dense,a04a3ba98d52e353
+7,PARA,195,Tujuan diet,Dense,c7eafc296ebde4dc
+7,TPL,196,Prinsip diet,Dense,3705e83e76319f97
+7,PARA,196,Prinsip diet,Dense,ad9d76d4595e5975
+7,TPL,197,Syarat diet,Dense,9ce1f9f20d9deef3
+7,PARA,197,Syarat diet,Dense,2b00c8b09e41f845
+7,TPL,228,Skrining,Dense,a107bb7af9997376
+7,PARA,228,Skrining,Dense,8b4b6b6ff9df3be9
+7,TPL,229,Status gizi,Dense,bebc811b28c879df
+7,PARA,229,Status gizi,Dense,670ed01f69a43b34
+7,TPL,230,Biokimia,Dense,df33f223c0161307
+7,PARA,230,Biokimia,Dense,bc215a4ad610a2cc
+7,TPL,231,PES,Dense,d50fa7f017400f57
+7,PARA,231,PES,Dense,43683df6ec293b11
+7,TPL,232,Tujuan diet,Dense,acc44e4fd0912989
+7,PARA,232,Tujuan diet,Dense,e807edb46b30e601
+7,TPL,233,Prinsip diet,Dense,4849099900132df6
+7,PARA,233,Prinsip diet,Dense,5590dd226e5b2cc7
+7,TPL,234,Syarat diet,Dense,61713804a89c439b
+7,PARA,234,Syarat diet,Dense,8fdcd8d9c477a88b
+7,TPL,235,Pedoman,Dense,c9d7fcb637c99ecd
+7,PARA,235,Pedoman,Dense,c1a5b5dfd497c8c9
+7,TPL,366,Skrining,Dense,964a94860c8286f4
+7,PARA,366,Skrining,Dense,f0c135bc6f63b2c0
+7,TPL,367,Status gizi,Dense,17b9f1476ebb5462
+7,PARA,367,Status gizi,Dense,b266e7544496b17e
+7,TPL,368,Biokimia,Dense,817329f6f2ea97ab
+7,PARA,368,Biokimia,Dense,664d72d14bf8ef5b
+7,TPL,369,PES,Dense,50a8d21cbd03144d
+7,PARA,369,PES,Dense,d79f570be5109b1e
+7,TPL,370,Tujuan diet,Dense,c9e044874bf33ed5
+7,PARA,370,Tujuan diet,Dense,84883b84f3d6d045
+7,TPL,371,Prinsip diet,Dense,ea5d02fd3966d467
+7,PARA,371,Prinsip diet,Dense,1e4b25738295e1fe
+7,TPL,372,Syarat diet,Dense,1794a61c5e10104e
+7,PARA,372,Syarat diet,Dense,5b85618d322ac8f2
+7,TPL,477,Skrining,Dense,c5c87f7305608cf7
+7,PARA,477,Skrining,Dense,8b341051d3c7b250
+7,TPL,478,Status gizi,Dense,1eefeea7d8f77bac
+7,PARA,478,Status gizi,Dense,0d47333f5d8a81d3
+7,TPL,479,Biokimia,Dense,ed212243667f7fa8
+7,PARA,479,Biokimia,Dense,9b645744e8a10116
+7,TPL,480,PES,Dense,691ef15267c3a5fd
+7,PARA,480,PES,Dense,6cff1b16fb4eeb4c
+7,TPL,481,Tujuan diet,Dense,7fdbda48de073619
+7,PARA,481,Tujuan diet,Dense,080f68fe9cb613ed
+7,TPL,482,Prinsip diet,Dense,e32232d680dfa2bd
+7,PARA,482,Prinsip diet,Dense,2a122f548f499c8e
+7,TPL,483,Syarat diet,Dense,15e390f7b430f339
+7,PARA,483,Syarat diet,Dense,7bf5b35f33324dee
+7,TPL,505,Skrining,Dense,5922da925cb9fdc1
+7,PARA,505,Skrining,Dense,38ea696955b51d3c
+7,TPL,506,Status gizi,Dense,26edcabf106fb3ff
+7,PARA,506,Status gizi,Dense,bc6492b2092fdd81
+7,TPL,507,Biokimia,Dense,a49524925522db79
+7,PARA,507,Biokimia,Dense,b3cb1144668a9fd1
+7,TPL,508,PES,Dense,a01f5671af53974c
+7,PARA,508,PES,Dense,eb4b9de8bc43f78b
+7,TPL,509,Tujuan diet,Dense,4e10f9d616559a9c
+7,PARA,509,Tujuan diet,Dense,0d698271a9e01574
+7,TPL,510,Prinsip diet,Dense,1de5265bc66ac181
+7,PARA,510,Prinsip diet,Dense,12932523cf96d680
+7,TPL,511,Syarat diet,Dense,b95e92434d731439
+7,PARA,511,Syarat diet,Dense,fe8f76de58e6eb19
+7,TPL,512,Skrining,Dense,c092207a837dfca3
+7,PARA,512,Skrining,Dense,2d702bb797bab183
+7,TPL,513,Status gizi,Dense,15971307dc70540e
+7,PARA,513,Status gizi,Dense,82042011df319253
+7,TPL,514,Biokimia,Dense,02488e3678c38a35
+7,PARA,514,Biokimia,Dense,f24f633381d2d155
+7,TPL,515,PES,Dense,324741037b456ec1
+7,PARA,515,PES,Dense,31b07add1c03fcad
+7,TPL,516,Tujuan diet,Dense,a19de4bc39c32b48
+7,PARA,516,Tujuan diet,Dense,0c98d13fd6785c35
+7,TPL,517,Prinsip diet,Dense,c4d8334d6402e70a
+7,PARA,517,Prinsip diet,Dense,786f1942dfcf5d7e
+7,TPL,518,Syarat diet,Dense,e23033ddc62b9604
+7,PARA,518,Syarat diet,Dense,ee18b41dfe334f56
+7,TPL,526,Skrining,Dense,1a4e79ee213953ad
+7,PARA,526,Skrining,Dense,391dec3ea539c94c
+7,TPL,527,Status gizi,Dense,877370209a15ee25
+7,PARA,527,Status gizi,Dense,e0fc9d5652e0b1cc
+7,TPL,528,Biokimia,Dense,9f5e818aa26ccfff
+7,PARA,528,Biokimia,Dense,9f6fcd99c9f7058b
+7,TPL,529,PES,Dense,286856b65d0d195e
+7,PARA,529,PES,Dense,52a9b76b6ec532d2
+7,TPL,530,Tujuan diet,Dense,b2c7973bfcd6fadc
+7,PARA,530,Tujuan diet,Dense,9782805b21e75bf0
+7,TPL,531,Prinsip diet,Dense,431cf37db07d8dc9
+7,PARA,531,Prinsip diet,Dense,909b2b6b45130140
+7,TPL,532,Syarat diet,Dense,a7f25ab763799f67
+7,PARA,532,Syarat diet,Dense,458a9227298bcda8
+7,TPL,575,Skrining,Dense,64add07701a2fffc
+7,PARA,575,Skrining,Dense,d8e14b0df75b6348
+7,TPL,576,Status gizi,Dense,260f238afa011b13
+7,PARA,576,Status gizi,Dense,72c3d55fee982a29
+7,TPL,577,Biokimia,Dense,60d718da7bdf80b1
+7,PARA,577,Biokimia,Dense,3a235576d60b9e99
+7,TPL,578,PES,Dense,a09b4e3e5d7f0bfe
+7,PARA,578,PES,Dense,3ad9bef3a949ead6
+7,TPL,579,Tujuan diet,Dense,d2f8817520c4d6a2
+7,PARA,579,Tujuan diet,Dense,1370647187037a58
+7,TPL,580,Prinsip diet,Dense,83a6c3c26db4c9f1
+7,PARA,580,Prinsip diet,Dense,8a041422ccf4bbbc
+7,TPL,581,Syarat diet,Dense,c3d9c454d88f0bb0
+7,PARA,581,Syarat diet,Dense,c990d931ab16c92a
+7,TPL,596,Skrining,Dense,8362322840f60b1b
+7,PARA,596,Skrining,Dense,c3771ffd6177f243
+7,TPL,597,Status gizi,Dense,2316c66088f1252f
+7,PARA,597,Status gizi,Dense,e310c025a515f428
+7,TPL,598,Biokimia,Dense,4caed59580d80650
+7,PARA,598,Biokimia,Dense,248f990aa668ffcd
+7,TPL,599,PES,Dense,2bf8ba5eb470ff78
+7,PARA,599,PES,Dense,d982ad921447993f
+7,TPL,600,Tujuan diet,Dense,1086475a8b091c56
+7,PARA,600,Tujuan diet,Dense,9f238cdbe5f6e7b0
+7,TPL,601,Prinsip diet,Dense,bb321ab2299b36a2
+7,PARA,601,Prinsip diet,Dense,d82fa93856e08c4a
+7,TPL,602,Syarat diet,Dense,2f72caf91b4b1496
+7,PARA,602,Syarat diet,Dense,a7d286bc8add73a8
+7,TPL,603,Pedoman,Dense,6998a598870c4788
+7,PARA,603,Pedoman,Dense,98c059a7da62486f
+7,TPL,679,Skrining,Dense,44ffdc6b504a4d2d
+7,PARA,679,Skrining,Dense,2d2d4e2e62e8dcc8
+7,TPL,680,Status gizi,Dense,f48e406742e3e1b9
+7,PARA,680,Status gizi,Dense,d6487147af1d34dd
+7,TPL,681,Biokimia,Dense,14b333a2ba7cb1ee
+7,PARA,681,Biokimia,Dense,2a4d60eaddeff0df
+7,TPL,682,PES,Dense,c9e133effb98f788
+7,PARA,682,PES,Dense,8b9a21c2073a10df
+7,TPL,683,Tujuan diet,Dense,b22c8d9c2e5aa1f1
+7,PARA,683,Tujuan diet,Dense,7f1eeb559287d236
+7,TPL,684,Prinsip diet,Dense,59e0277a107943ff
+7,PARA,684,Prinsip diet,Dense,f1635d9d5ad4838c
+7,TPL,685,Syarat diet,Dense,9615d01f0e594c85
+7,PARA,685,Syarat diet,Dense,7db5b252469d9ab3
+7,TPL,686,Pedoman,Dense,16d33a5e6f99d7eb
+7,PARA,686,Pedoman,Dense,8601e42d1fe0d7e0
+7,TPL,709,Skrining,Dense,d48d6c323941befd
+7,PARA,709,Skrining,Dense,f884d5b247f0a0e6
+7,TPL,710,Status gizi,Dense,9b10ea599ed5268f
+7,PARA,710,Status gizi,Dense,8059534349245565
+7,TPL,711,Biokimia,Dense,28d12396329480b4
+7,PARA,711,Biokimia,Dense,a8aefe797efcb8d5
+7,TPL,712,PES,Dense,0afa0f6395beb25e
+7,PARA,712,PES,Dense,adf86dc0e4e81aa1
+7,TPL,713,Tujuan diet,Dense,aed2852c37c1471b
+7,PARA,713,Tujuan diet,Dense,36859960f78832ff
+7,TPL,714,Prinsip diet,Dense,f4988973ce7b9a11
+7,PARA,714,Prinsip diet,Dense,76b31eb1843d7c34
+7,TPL,715,Syarat diet,Dense,1fee205067deb7e8
+7,PARA,715,Syarat diet,Dense,469a2d27a795feef
+7,TPL,716,Skrining,Dense,5ce3751d9255426e
+7,PARA,716,Skrining,Dense,7888d666f7471101
+7,TPL,717,Status gizi,Dense,4af40ddc7f71025a
+7,PARA,717,Status gizi,Dense,73bccb82629d9196
+7,TPL,718,Biokimia,Dense,d1d87213ae6da93d
+7,PARA,718,Biokimia,Dense,a88be22d720228c4
+7,TPL,719,PES,Dense,f055d25feadbd0d9
+7,PARA,719,PES,Dense,26a80e528f02307d
+7,TPL,720,Tujuan diet,Dense,f94c0116f203eda0
+7,PARA,720,Tujuan diet,Dense,81f910c23ee60fa2
+7,TPL,721,Prinsip diet,Dense,98d7d3dcf7e83732
+7,PARA,721,Prinsip diet,Dense,91c602e3513518a1
+7,TPL,722,Syarat diet,Dense,b40dce88f1b38e80
+7,PARA,722,Syarat diet,Dense,761f861bb0ebbb85
+7,TPL,723,Skrining,Dense,d7b91ba672c0ea8c
+7,PARA,723,Skrining,Dense,c379d9aa469dbf2e
+7,TPL,724,Status gizi,Dense,e90c1d9b92aea17b
+7,PARA,724,Status gizi,Dense,82b9a371233c02ac
+7,TPL,725,Biokimia,Dense,d61eea1c7a6aaaa1
+7,PARA,725,Biokimia,Dense,ea575dae699a12ee
+7,TPL,726,PES,Dense,9a1fe64c43ab828b
+7,PARA,726,PES,Dense,644141695b860035
+7,TPL,727,Tujuan diet,Dense,6b03d81637458b1c
+7,PARA,727,Tujuan diet,Dense,0ed3a454992356b8
+7,TPL,728,Prinsip diet,Dense,e33b1374ea92279d
+7,PARA,728,Prinsip diet,Dense,4a7ddaeaaca68291
+7,TPL,729,Syarat diet,Dense,a29044c6c16a0db1
+7,PARA,729,Syarat diet,Dense,1eab4322f2350880
+7,TPL,730,Skrining,Dense,445e9cbf84c3d169
+7,PARA,730,Skrining,Dense,70655f2314dafae6
+7,TPL,731,Status gizi,Dense,9340a0e02c7bd499
+7,PARA,731,Status gizi,Dense,3277e1250fe7f301
+7,TPL,732,PES,Dense,5bc7e33a4b52f7b1
+7,PARA,732,PES,Dense,590d9d1c31dfc0bd
+7,TPL,733,Tujuan diet,Dense,e47af1c5d68b97e5
+7,PARA,733,Tujuan diet,Dense,df4b82dc9f1f0eb9
+7,TPL,734,Prinsip diet,Dense,e4ae3e68ed2ce718
+7,PARA,734,Prinsip diet,Dense,b73bbcde4dde9d98
+7,TPL,735,Syarat diet,Dense,15ff658c06d4ef28
+7,PARA,735,Syarat diet,Dense,f39d755ca026ee69
+7,TPL,743,Skrining,Dense,b729fe2527e80819
+7,PARA,743,Skrining,Dense,68e4e7c7f6accaff
+7,TPL,744,Status gizi,Dense,d5a999baa6a50da3
+7,PARA,744,Status gizi,Dense,0afa4a1ed3f788f1
+7,TPL,745,Biokimia,Dense,2c609a7b37779ae4
+7,PARA,745,Biokimia,Dense,becd175db1c2e835
+7,TPL,746,PES,Dense,5a6f64bb83e8d040
+7,PARA,746,PES,Dense,d1512c4d8533e0d5
+7,TPL,747,Tujuan diet,Dense,e2f0c976a5d858f5
+7,PARA,747,Tujuan diet,Dense,1e5794ce20113cce
+7,TPL,748,Prinsip diet,Dense,31dd59f31393c898
+7,PARA,748,Prinsip diet,Dense,d03b123d20176691
+7,TPL,749,Syarat diet,Dense,314cc5daf6fe216a
+7,PARA,749,Syarat diet,Dense,3cdbc046e064f8a8
+7,TPL,800,Skrining,Dense,854db870427d8390
+7,PARA,800,Skrining,Dense,3bffb76744cfbc91
+7,TPL,801,Status gizi,Dense,585081f52861c036
+7,PARA,801,Status gizi,Dense,477229f1029d0c10
+7,TPL,802,Biokimia,Dense,bcb6eda21745854b
+7,PARA,802,Biokimia,Dense,44c5d72bda00fb94
+7,TPL,803,PES,Dense,d2af09e687496c30
+7,PARA,803,PES,Dense,c6e1067f91916356
+7,TPL,804,Tujuan diet,Dense,5fecd488f9229c2d
+7,PARA,804,Tujuan diet,Dense,f35179c26a19fcdd
+7,TPL,805,Prinsip diet,Dense,e03287877ceaf25f
+7,PARA,805,Prinsip diet,Dense,7db0d69dcb0dab67
+7,TPL,806,Syarat diet,Dense,4374622351c2d48f
+7,PARA,806,Syarat diet,Dense,a6ac8db797ceddc0
+7,TPL,890,Skrining,Dense,75c0e069ca75553c
+7,PARA,890,Skrining,Dense,fa3c937ea6f45427
+7,TPL,891,Status gizi,Dense,537123ad575e189e
+7,PARA,891,Status gizi,Dense,e4db56b8866eb628
+7,TPL,892,Biokimia,Dense,47ba7eb8cb99bede
+7,PARA,892,Biokimia,Dense,063b366e45942807
+7,TPL,893,PES,Dense,9557f75d76178203
+7,PARA,893,PES,Dense,8e87ece44f4ac17b
+7,TPL,894,Tujuan diet,Dense,1dad4dc7c944434d
+7,PARA,894,Tujuan diet,Dense,95d183024c78597d
+7,TPL,895,Prinsip diet,Dense,81af11a79ed31691
+7,PARA,895,Prinsip diet,Dense,4adc72797167e0f8
+7,TPL,896,Syarat diet,Dense,5b5378d2c930523e
+7,PARA,896,Syarat diet,Dense,1056001076331b45
+8,TPL,21,Skrining,Dense,4bdbaf4d8b34fbaa
+8,PARA,21,Skrining,Dense,d7cdcf7e75a471a6
+8,TPL,22,Status gizi,Dense,5b981c8bd5eec2ec
+8,PARA,22,Status gizi,Dense,6b80c8de6bce1c7b
+8,TPL,23,Biokimia,Dense,007ca21c5156e212
+8,PARA,23,Biokimia,Dense,71888e14f3e17107
+8,TPL,24,PES,Dense,d0124982b63eb8ec
+8,PARA,24,PES,Dense,b88beea172c35abe
+8,TPL,25,Tujuan diet,Dense,8998899ac7381019
+8,PARA,25,Tujuan diet,Dense,1eefb0d15aa3a605
+8,TPL,26,Prinsip diet,Dense,d6f8ea0d83aa0615
+8,PARA,26,Prinsip diet,Dense,effd557fa1cc67ba
+8,TPL,27,Syarat diet,Dense,ff3597f67e6805a0
+8,PARA,27,Syarat diet,Dense,c9b8289d182d9e07
+8,TPL,42,Skrining,Dense,426ac2232ef91817
+8,PARA,42,Skrining,Dense,c652cca1701ce723
+8,TPL,43,Status gizi,Dense,8f26b13ce8d45b06
+8,PARA,43,Status gizi,Dense,f85653b2bf9a3499
+8,TPL,44,Biokimia,Dense,e18a6ad1d51aa19c
+8,PARA,44,Biokimia,Dense,f9ba6482980e322a
+8,TPL,45,PES,Dense,c51586deeeb5285f
+8,PARA,45,PES,Dense,87efa046fe61c55e
+8,TPL,46,Tujuan diet,Dense,e867453b1f64ff4f
+8,PARA,46,Tujuan diet,Dense,db9d5c166b15934b
+8,TPL,47,Prinsip diet,Dense,05c290889bacd6c9
+8,PARA,47,Prinsip diet,Dense,6f9c05b7af86727a
+8,TPL,48,Syarat diet,Dense,5adef75c9d851a08
+8,PARA,48,Syarat diet,Dense,7b53fea8e3cbf7d1
+8,TPL,63,Skrining,Dense,ae890b90c6432387
+8,PARA,63,Skrining,Dense,ab9a0d603687534d
+8,TPL,64,Status gizi,Dense,cc74102e643a763e
+8,PARA,64,Status gizi,Dense,63dcc3ccaea4ae8b
+8,TPL,65,Biokimia,Dense,54795bd874230a54
+8,PARA,65,Biokimia,Dense,f9c0173fb95746fb
+8,TPL,66,PES,Dense,3f8451b2aa70ab1e
+8,PARA,66,PES,Dense,30be2377835d4ed6
+8,TPL,67,Tujuan diet,Dense,c338c9f13098b31b
+8,PARA,67,Tujuan diet,Dense,6137775f07505edc
+8,TPL,68,Prinsip diet,Dense,7fcd8b8174533acd
+8,PARA,68,Prinsip diet,Dense,bb940f9c831dadc0
+8,TPL,69,Syarat diet,Dense,d6617d76997225ea
+8,PARA,69,Syarat diet,Dense,a69d9559daa4e4bb
+8,TPL,83,Skrining,Dense,0ad2fec31b21a25f
+8,PARA,83,Skrining,Dense,756133b826cf77bf
+8,TPL,84,Status gizi,Dense,5455fe218209edd8
+8,PARA,84,Status gizi,Dense,1e9b51d733a69557
+8,TPL,85,Biokimia,Dense,4757694a0b6a6e63
+8,PARA,85,Biokimia,Dense,f54f536d4d9143b3
+8,TPL,86,PES,Dense,cb4dfb81483217d0
+8,PARA,86,PES,Dense,727ad7b152ebd772
+8,TPL,87,Tujuan diet,Dense,7d99fb9f127a56a7
+8,PARA,87,Tujuan diet,Dense,af4f0fead87893b3
+8,TPL,88,Prinsip diet,Dense,98954214a237f461
+8,PARA,88,Prinsip diet,Dense,07e0548be4d353a5
+8,TPL,89,Syarat diet,Dense,9fd3fec6d2fa9843
+8,PARA,89,Syarat diet,Dense,62022e42d55c5dbe
+8,TPL,118,Skrining,Dense,aa381d4946da80a2
+8,PARA,118,Skrining,Dense,b4c5fc7a23bd8cf5
+8,TPL,119,Status gizi,Dense,8c1a4fdd6325c8e4
+8,PARA,119,Status gizi,Dense,8fc25d0b2def9240
+8,TPL,120,Biokimia,Dense,723b04eb227e3899
+8,PARA,120,Biokimia,Dense,d49bc6842b1505f2
+8,TPL,121,PES,Dense,e46e3e02880625e8
+8,PARA,121,PES,Dense,da2e39935da8ec72
+8,TPL,122,Tujuan diet,Dense,49c511b4671f096a
+8,PARA,122,Tujuan diet,Dense,80fcbd70dc28c240
+8,TPL,123,Prinsip diet,Dense,f0ae4093c1dfba44
+8,PARA,123,Prinsip diet,Dense,9e1aa663919e8fd0
+8,TPL,124,Syarat diet,Dense,263d7f7218d7c59c
+8,PARA,124,Syarat diet,Dense,1fd37e5aca20b2d9
+8,TPL,132,Skrining,Dense,38de2445aa6820a4
+8,PARA,132,Skrining,Dense,2f953233c6ca5229
+8,TPL,133,Status gizi,Dense,1ec6340aa032c9f7
+8,PARA,133,Status gizi,Dense,37199cc0e895c52b
+8,TPL,134,Biokimia,Dense,365197c136dcc916
+8,PARA,134,Biokimia,Dense,ce2cf35dd385eddb
+8,TPL,135,PES,Dense,1a2446b6343c5d58
+8,PARA,135,PES,Dense,825564e28a11c47a
+8,TPL,136,Tujuan diet,Dense,f2642c74026a462e
+8,PARA,136,Tujuan diet,Dense,a7640b2c09bda7d2
+8,TPL,137,Prinsip diet,Dense,c05f73c9c79aee3a
+8,PARA,137,Prinsip diet,Dense,abade29b6faaa3d1
+8,TPL,138,Syarat diet,Dense,b886ba36bc720a8b
+8,PARA,138,Syarat diet,Dense,e6c9916a51edf92a
+8,TPL,154,Skrining,Dense,7531dcd31d0b0855
+8,PARA,154,Skrining,Dense,bd5b0a7af4085ad5
+8,TPL,155,Status gizi,Dense,46366fc1dd60e055
+8,PARA,155,Status gizi,Dense,ecdc2cf7f1898f69
+8,TPL,156,Biokimia,Dense,e166f894f75adaff
+8,PARA,156,Biokimia,Dense,2704f19e4da3f50d
+8,TPL,157,PES,Dense,c2b9e5d0b944f875
+8,PARA,157,PES,Dense,10f0567a624d038c
+8,TPL,158,Tujuan diet,Dense,4ad34ea09377b48e
+8,PARA,158,Tujuan diet,Dense,1f78f53e48e93a19
+8,TPL,159,Prinsip diet,Dense,dd141690cfcb1a8c
+8,PARA,159,Prinsip diet,Dense,549fd51c41ee6977
+8,TPL,160,Syarat diet,Dense,1684d1ac6f3dc7f4
+8,PARA,160,Syarat diet,Dense,61b990886f351107
+8,TPL,161,Pedoman,Dense,9e23032db8984c9e
+8,PARA,161,Pedoman,Dense,cd95710f2170b73b
+8,TPL,169,Skrining,Dense,bc2100a51474be78
+8,PARA,169,Skrining,Dense,0677c5e4ffab74ce
+8,TPL,170,Status gizi,Dense,67db63c6ffd173d8
+8,PARA,170,Status gizi,Dense,3731b568e1fd9565
+8,TPL,171,Biokimia,Dense,62a970ba1f55b121
+8,PARA,171,Biokimia,Dense,36f90c8cedb3db5d
+8,TPL,172,PES,Dense,e9ff4aeef3417fa3
+8,PARA,172,PES,Dense,c40fee0f8451ad59
+8,TPL,173,Tujuan diet,Dense,4eaf0ce195527aab
+8,PARA,173,Tujuan diet,Dense,140a7a4588ee1fd5
+8,TPL,174,Prinsip diet,Dense,c56c7c1a835f82c7
+8,PARA,174,Prinsip diet,Dense,1cd9bc66ceb613f2
+8,TPL,175,Syarat diet,Dense,b660ab2ff1f2cd43
+8,PARA,175,Syarat diet,Dense,7a692f4af84717ac
+8,TPL,184,Skrining,Dense,842837d150d628e9
+8,PARA,184,Skrining,Dense,de9cf14441e561e7
+8,TPL,185,Status gizi,Dense,168f62fcd0dc1cb3
+8,PARA,185,Status gizi,Dense,96f1ae9c73dfbb5e
+8,TPL,186,Biokimia,Dense,25d5c31d1f0d258e
+8,PARA,186,Biokimia,Dense,76495aad950d1eac
+8,TPL,187,PES,Dense,19f364478ba52fe6
+8,PARA,187,PES,Dense,3de27a445a77cf3c
+8,TPL,188,Tujuan diet,Dense,1bcb4d4142738a2a
+8,PARA,188,Tujuan diet,Dense,0005d82dd74d7d03
+8,TPL,189,Prinsip diet,Dense,39d75d353ed82abb
+8,PARA,189,Prinsip diet,Dense,807cb49c2bf328b5
+8,TPL,190,Syarat diet,Dense,a89cd50a02be177e
+8,PARA,190,Syarat diet,Dense,f07b8bba84492c55
+8,TPL,286,Skrining,Dense,f5b626a9d2c7b88d
+8,PARA,286,Skrining,Dense,286261493cbc24be
+8,TPL,287,Status gizi,Dense,88e0466ce80903e6
+8,PARA,287,Status gizi,Dense,508b17e1a09db15d
+8,TPL,288,Biokimia,Dense,b2bbfd11d712ee5d
+8,PARA,288,Biokimia,Dense,ac87cf4a84f1616c
+8,TPL,289,PES,Dense,caa2e71ce7acce4c
+8,PARA,289,PES,Dense,1b81437218053852
+8,TPL,290,Tujuan diet,Dense,68ad06875a886b31
+8,PARA,290,Tujuan diet,Dense,3ebe60ab82d50220
+8,TPL,291,Prinsip diet,Dense,23c99728613eaf06
+8,PARA,291,Prinsip diet,Dense,72639f924cd2c065
+8,TPL,292,Syarat diet,Dense,fe13598e0b41b849
+8,PARA,292,Syarat diet,Dense,95a0bf910d61a82f
+8,TPL,359,Skrining,Dense,1da60f0ee85f2512
+8,PARA,359,Skrining,Dense,7b19c8eea7a0e6c2
+8,TPL,360,Status gizi,Dense,f94b0d0c9f9b5235
+8,PARA,360,Status gizi,Dense,c9ceb9e5fc1aa5f6
+8,TPL,361,Biokimia,Dense,36b1d8fac81b4c47
+8,PARA,361,Biokimia,Dense,bc5682e12bd8a4f2
+8,TPL,362,PES,Dense,24a86b3ec417405f
+8,PARA,362,PES,Dense,0028cc741f867a64
+8,TPL,363,Tujuan diet,Dense,e219eca1c3a3a466
+8,PARA,363,Tujuan diet,Dense,684f7ee88e972d45
+8,TPL,364,Prinsip diet,Dense,cbcc7e2e50432f0c
+8,PARA,364,Prinsip diet,Dense,99d367e9164f762a
+8,TPL,365,Syarat diet,Dense,747d3f1b876fb553
+8,PARA,365,Syarat diet,Dense,ae119adaaee1b853
+8,TPL,459,Skrining,Dense,ad9ca38b048c2653
+8,PARA,459,Skrining,Dense,db108f7cb8e7dc57
+8,TPL,460,Status gizi,Dense,89c36eeeb23045f7
+8,PARA,460,Status gizi,Dense,28577d4f7301bfc6
+8,TPL,461,Biokimia,Dense,b2c658e6442c4fbf
+8,PARA,461,Biokimia,Dense,e27cee045dd35e9f
+8,TPL,462,PES,Dense,0a4b5d72c371fb31
+8,PARA,462,PES,Dense,cd25bf8bba77d9d3
+8,TPL,463,Tujuan diet,Dense,065f36e82f9b76bb
+8,PARA,463,Tujuan diet,Dense,60563f369956cd74
+8,TPL,464,Prinsip diet,Dense,2e8317d95626568f
+8,PARA,464,Prinsip diet,Dense,30395a4d65d99024
+8,TPL,465,Syarat diet,Dense,e00d8bde5fd3c21e
+8,PARA,465,Syarat diet,Dense,1256998f206c30ff
+8,TPL,519,Skrining,Dense,ea176d274febb229
+8,PARA,519,Skrining,Dense,cd3f671e61ae8355
+8,TPL,520,Status gizi,Dense,802b4e4ade67d16c
+8,PARA,520,Status gizi,Dense,7545c9180d908a91
+8,TPL,521,Biokimia,Dense,0013ef3be3b1344e
+8,PARA,521,Biokimia,Dense,1d244b5294dc653f
+8,TPL,522,PES,Dense,2c2e0e5af1c1f399
+8,PARA,522,PES,Dense,ad2812836737c923
+8,TPL,523,Tujuan diet,Dense,e31cbf8b359a4aa5
+8,PARA,523,Tujuan diet,Dense,66867a0c223e0c85
+8,TPL,524,Prinsip diet,Dense,d99a9727b1ce0119
+8,PARA,524,Prinsip diet,Dense,e1e5cd17a2980785
+8,TPL,525,Syarat diet,Dense,bcdb4a4c815c0ec1
+8,PARA,525,Syarat diet,Dense,e10161e78afb3d65
+8,TPL,561,Skrining,Dense,ca32e214852b2cdd
+8,PARA,561,Skrining,Dense,01456dcb480a01ac
+8,TPL,562,Status gizi,Dense,adb203ee4b1b0798
+8,PARA,562,Status gizi,Dense,bba1c1fae8dae2cc
+8,TPL,563,Biokimia,Dense,e4de95bdad4eeff5
+8,PARA,563,Biokimia,Dense,5ffe8de098d4fdb9
+8,TPL,564,PES,Dense,5e708f99ee0fd3a8
+8,PARA,564,PES,Dense,1e1f5f7532d28f5c
+8,TPL,565,Tujuan diet,Dense,e55d1d8d08a77ba5
+8,PARA,565,Tujuan diet,Dense,f2445a3324e3eeda
+8,TPL,566,Prinsip diet,Dense,9859c267e612ec70
+8,PARA,566,Prinsip diet,Dense,9176b3b9dc75f18d
+8,TPL,567,Syarat diet,Dense,ba4069bc0626d714
+8,PARA,567,Syarat diet,Dense,994c2f7b2617f7a7
+8,TPL,575,Skrining,Dense,64add07701a2fffc
+8,PARA,575,Skrining,Dense,c0c54571942f71ca
+8,TPL,576,Status gizi,Dense,260f238afa011b13
+8,PARA,576,Status gizi,Dense,dba420afce26863e
+8,TPL,577,Biokimia,Dense,60d718da7bdf80b1
+8,PARA,577,Biokimia,Dense,0d8f7ccaaa6193fd
+8,TPL,578,PES,Dense,a09b4e3e5d7f0bfe
+8,PARA,578,PES,Dense,7ba7036db0307f7d
+8,TPL,579,Tujuan diet,Dense,d2f8817520c4d6a2
+8,PARA,579,Tujuan diet,Dense,710cf3acd1c3ac99
+8,TPL,580,Prinsip diet,Dense,83a6c3c26db4c9f1
+8,PARA,580,Prinsip diet,Dense,1475b9ddddf40ee5
+8,TPL,581,Syarat diet,Dense,c3d9c454d88f0bb0
+8,PARA,581,Syarat diet,Dense,8752368981c202cc
+8,TPL,596,Skrining,Dense,8362322840f60b1b
+8,PARA,596,Skrining,Dense,12c49eb6a84cdea8
+8,TPL,597,Status gizi,Dense,2316c66088f1252f
+8,PARA,597,Status gizi,Dense,d58cb215a6b08df4
+8,TPL,598,Biokimia,Dense,4caed59580d80650
+8,PARA,598,Biokimia,Dense,d687d93f3d95f54e
+8,TPL,599,PES,Dense,2bf8ba5eb470ff78
+8,PARA,599,PES,Dense,d74a8e481f154aa4
+8,TPL,600,Tujuan diet,Dense,1086475a8b091c56
+8,PARA,600,Tujuan diet,Dense,2d1761fe174c04f0
+8,TPL,601,Prinsip diet,Dense,bb321ab2299b36a2
+8,PARA,601,Prinsip diet,Dense,8ef51d49b6c8ecc2
+8,TPL,602,Syarat diet,Dense,2f72caf91b4b1496
+8,PARA,602,Syarat diet,Dense,d81e4f18bf03d587
+8,TPL,603,Pedoman,Dense,6998a598870c4788
+8,PARA,603,Pedoman,Dense,6112659883305737
+8,TPL,687,Skrining,Dense,3384ccf36acde413
+8,PARA,687,Skrining,Dense,0d8753fcf9a2de43
+8,TPL,688,Status gizi,Dense,40cc02b60847d6f2
+8,PARA,688,Status gizi,Dense,54b4832d939c9f5a
+8,TPL,689,Biokimia,Dense,2ef732d6d5e3d706
+8,PARA,689,Biokimia,Dense,00a9be01737f170e
+8,TPL,690,PES,Dense,32565c66181684ee
+8,PARA,690,PES,Dense,67e9e6a3b422bda2
+8,TPL,691,Tujuan diet,Dense,53a13fb1ad142c44
+8,PARA,691,Tujuan diet,Dense,9a7154cb6e0df5e9
+8,TPL,692,Prinsip diet,Dense,3ccf1654e494b638
+8,PARA,692,Prinsip diet,Dense,ca062ec55066798f
+8,TPL,693,Syarat diet,Dense,d2949fb9ace77812
+8,PARA,693,Syarat diet,Dense,19a95a02fd9375e1
+8,TPL,694,Pedoman,Dense,ed7ce1db74cb5a14
+8,PARA,694,Pedoman,Dense,26a882b1a97ca690
+8,TPL,723,Skrining,Dense,d7b91ba672c0ea8c
+8,PARA,723,Skrining,Dense,853d55a4c9fd2438
+8,TPL,724,Status gizi,Dense,e90c1d9b92aea17b
+8,PARA,724,Status gizi,Dense,82b9a371233c02ac
+8,TPL,725,Biokimia,Dense,d61eea1c7a6aaaa1
+8,PARA,725,Biokimia,Dense,f4687d7194af8800
+8,TPL,726,PES,Dense,9a1fe64c43ab828b
+8,PARA,726,PES,Dense,3d08424aa810b2be
+8,TPL,727,Tujuan diet,Dense,6b03d81637458b1c
+8,PARA,727,Tujuan diet,Dense,e77732ec606ffde4
+8,TPL,728,Prinsip diet,Dense,e33b1374ea92279d
+8,PARA,728,Prinsip diet,Dense,4a7ddaeaaca68291
+8,TPL,729,Syarat diet,Dense,a29044c6c16a0db1
+8,PARA,729,Syarat diet,Dense,f3c637920d9b1a19
+8,TPL,730,Skrining,Dense,445e9cbf84c3d169
+8,PARA,730,Skrining,Dense,70655f2314dafae6
+8,TPL,731,Status gizi,Dense,9340a0e02c7bd499
+8,PARA,731,Status gizi,Dense,3ee119bb7621db0d
+8,TPL,732,PES,Dense,5bc7e33a4b52f7b1
+8,PARA,732,PES,Dense,849417b09daef742
+8,TPL,733,Tujuan diet,Dense,e47af1c5d68b97e5
+8,PARA,733,Tujuan diet,Dense,ceab9c597e30952c
+8,TPL,734,Prinsip diet,Dense,e4ae3e68ed2ce718
+8,PARA,734,Prinsip diet,Dense,e6cee609c9659d99
+8,TPL,735,Syarat diet,Dense,15ff658c06d4ef28
+8,PARA,735,Syarat diet,Dense,902a31f1d4a4ef80
+8,TPL,736,Skrining,Dense,d72cfab63d86486f
+8,PARA,736,Skrining,Dense,1a83eebcde4a6876
+8,TPL,737,Status gizi,Dense,2843c268b83df0ab
+8,PARA,737,Status gizi,Dense,3cdcb80eb3e68657
+8,TPL,738,Biokimia,Dense,645eed8225fc4cfb
+8,PARA,738,Biokimia,Dense,009e834108dfb43d
+8,TPL,739,PES,Dense,c789d4d70a34b583
+8,PARA,739,PES,Dense,dc3a83922bd1e01e
+8,TPL,740,Tujuan diet,Dense,322011b36c9515b5
+8,PARA,740,Tujuan diet,Dense,6e285dd3cab9e5ff
+8,TPL,741,Prinsip diet,Dense,66c7fd1e4a57e057
+8,PARA,741,Prinsip diet,Dense,c2793ea17e776a97
+8,TPL,742,Syarat diet,Dense,62388d2a3c6cfb30
+8,PARA,742,Syarat diet,Dense,ddea44d2dfdb241b
+8,TPL,750,Skrining,Dense,3bee53d54142da29
+8,PARA,750,Skrining,Dense,d3aa1e2318f4f9cf
+8,TPL,751,Status gizi,Dense,8c127f7289d86175
+8,PARA,751,Status gizi,Dense,30e6df5ae7918d1c
+8,TPL,752,Biokimia,Dense,8065fd5eac8b15a1
+8,PARA,752,Biokimia,Dense,cbd479f9a34682fa
+8,TPL,753,PES,Dense,c0bd8f47a9e10a05
+8,PARA,753,PES,Dense,aaafc940fe134de1
+8,TPL,754,Tujuan diet,Dense,d09971b1dc94e3a7
+8,PARA,754,Tujuan diet,Dense,0b252c2712ccefe1
+8,TPL,755,Prinsip diet,Dense,ea4f3c740bacdf42
+8,PARA,755,Prinsip diet,Dense,48790c1a4691f438
+8,TPL,756,Syarat diet,Dense,f4f5e97003219c76
+8,PARA,756,Syarat diet,Dense,8cb4e14ee22eb847
+8,TPL,771,Skrining,Dense,dbd05a566278ab94
+8,PARA,771,Skrining,Dense,4596fab5b91d2e23
+8,TPL,772,Status gizi,Dense,0417a483049e7bc6
+8,PARA,772,Status gizi,Dense,2ac6a1d8eaf23a1e
+8,TPL,773,Biokimia,Dense,3763686fd568757e
+8,PARA,773,Biokimia,Dense,eeabe76f22f86554
+8,TPL,774,PES,Dense,eb982f16014b1557
+8,PARA,774,PES,Dense,0a05cedcc53c5117
+8,TPL,775,Tujuan diet,Dense,714a5395736f0dd4
+8,PARA,775,Tujuan diet,Dense,49399eddf4395ef3
+8,TPL,776,Prinsip diet,Dense,8f4c6c0e812e2b2c
+8,PARA,776,Prinsip diet,Dense,16668d06b740ee99
+8,TPL,777,Syarat diet,Dense,21c0f366dfd1c2d1
+8,PARA,777,Syarat diet,Dense,373c8e878bc7adb6
+8,TPL,848,Skrining,Dense,1959405c1e8e4393
+8,PARA,848,Skrining,Dense,0e835d0982512ba1
+8,TPL,849,Status gizi,Dense,538221e9a843bb8b
+8,PARA,849,Status gizi,Dense,e007bc5bf82e70e5
+8,TPL,850,Biokimia,Dense,13d8a9346af80dab
+8,PARA,850,Biokimia,Dense,b7dccdafb8921d69
+8,TPL,851,PES,Dense,0b1dbd7ae1c197f8
+8,PARA,851,PES,Dense,0487866b227adb1b
+8,TPL,852,Tujuan diet,Dense,36c50af5d71dd9d5
+8,PARA,852,Tujuan diet,Dense,03378b1d06ef95bb
+8,TPL,853,Prinsip diet,Dense,27c98e6aa03deb1e
+8,PARA,853,Prinsip diet,Dense,861929708584d0fd
+8,TPL,854,Syarat diet,Dense,b416aab45255a97f
+8,PARA,854,Syarat diet,Dense,f7bb4fbe48286838
+8,TPL,897,Skrining,Dense,3aabca106c17d63b
+8,PARA,897,Skrining,Dense,af7088b9493fa574
+8,TPL,898,Status gizi,Dense,fde576cb20086fd6
+8,PARA,898,Status gizi,Dense,cc415517b22f35c7
+8,TPL,899,Biokimia,Dense,6f58496f8e689080
+8,PARA,899,Biokimia,Dense,c748eced6230ce79
+8,TPL,900,PES,Dense,7ff88b045940d140
+8,PARA,900,PES,Dense,cc2d127808931b43
+8,TPL,901,Tujuan diet,Dense,fa741e0a32a8a9b4
+8,PARA,901,Tujuan diet,Dense,b58c688e6a65de34
+8,TPL,902,Prinsip diet,Dense,4ba219dd95759daa
+8,PARA,902,Prinsip diet,Dense,ff4225c8ecfc86a4
+8,TPL,903,Syarat diet,Dense,2552cb773298312f
+8,PARA,903,Syarat diet,Dense,c3fa9323af8acb83
+9,TPL,56,Skrining,Dense,fd95e41c89d72d94
+9,PARA,56,Skrining,Dense,a59adb174abe3c1d
+9,TPL,57,Status gizi,Dense,637e484907df9256
+9,PARA,57,Status gizi,Dense,7d539391e60e8677
+9,TPL,58,Biokimia,Dense,add08a64eeb5a0c1
+9,PARA,58,Biokimia,Dense,bab972f40082feee
+9,TPL,59,PES,Dense,e674a4e800c9b8a4
+9,PARA,59,PES,Dense,bb7b73e8ed9c5bd6
+9,TPL,60,Tujuan diet,Dense,8ac59ed4fb509223
+9,PARA,60,Tujuan diet,Dense,e4567e4868d20b2e
+9,TPL,61,Prinsip diet,Dense,609e09b086db309e
+9,PARA,61,Prinsip diet,Dense,ee237b8dd803d58d
+9,TPL,62,Syarat diet,Dense,c840365a35105097
+9,PARA,62,Syarat diet,Dense,711c6bf76224e250
+9,TPL,97,Skrining,Dense,e870b24be5bb849d
+9,PARA,97,Skrining,Dense,7cc27a5d8a109e30
+9,TPL,98,Status gizi,Dense,9c475c01c954d593
+9,PARA,98,Status gizi,Dense,14402927cebc54d1
+9,TPL,99,Biokimia,Dense,04f0c4f0e6caa416
+9,PARA,99,Biokimia,Dense,bdec7c4fe494ebb1
+9,TPL,100,PES,Dense,3eba9d0c4ac6ad43
+9,PARA,100,PES,Dense,2a2adaa1e0c09f18
+9,TPL,101,Tujuan diet,Dense,daabd5b703c914b7
+9,PARA,101,Tujuan diet,Dense,46365e50fcaef5d8
+9,TPL,102,Prinsip diet,Dense,47ea511cf76fe978
+9,PARA,102,Prinsip diet,Dense,a77b3f34e44c3657
+9,TPL,103,Syarat diet,Dense,45cd2339ae9731ac
+9,PARA,103,Syarat diet,Dense,0c84d0ae3379be55
+9,TPL,111,Skrining,Dense,9d255d10ad7818c6
+9,PARA,111,Skrining,Dense,b2b4eabf0d03e268
+9,TPL,112,Status gizi,Dense,797f334bb9f85bcc
+9,PARA,112,Status gizi,Dense,0a56ba54eee419a0
+9,TPL,113,Biokimia,Dense,8fe249f7d6f91741
+9,PARA,113,Biokimia,Dense,4dfc6c1295c9d85f
+9,TPL,114,PES,Dense,b6e104666cc35196
+9,PARA,114,PES,Dense,746e9478e83a88d4
+9,TPL,115,Tujuan diet,Dense,60cc4d2b7b5b3150
+9,PARA,115,Tujuan diet,Dense,49af3bc4b4c17c40
+9,TPL,116,Prinsip diet,Dense,38620c8c290d2236
+9,PARA,116,Prinsip diet,Dense,a9288b56c51de352
+9,TPL,117,Syarat diet,Dense,497ac7d457da9058
+9,PARA,117,Syarat diet,Dense,2089d09504827359
+9,TPL,125,Skrining,Dense,77666eb5d7dd9569
+9,PARA,125,Skrining,Dense,6a8e6d9d8a493740
+9,TPL,126,Status gizi,Dense,3e767456ae30c0cc
+9,PARA,126,Status gizi,Dense,bbd56ac458bf2326
+9,TPL,127,Biokimia,Dense,9f8a55e02c8fced0
+9,PARA,127,Biokimia,Dense,8ec6d94e4b90ca27
+9,TPL,128,PES,Dense,16a43a4eefa90ce9
+9,PARA,128,PES,Dense,a7f3d38d76c20211
+9,TPL,129,Tujuan diet,Dense,9b3ad737dccda3b4
+9,PARA,129,Tujuan diet,Dense,97e8ac3753d0c5b2
+9,TPL,130,Prinsip diet,Dense,3b8840b933734688
+9,PARA,130,Prinsip diet,Dense,47666061ff479ce0
+9,TPL,131,Syarat diet,Dense,0b8a6bbb7dd796de
+9,PARA,131,Syarat diet,Dense,b07aa2dbb6f6bb34
+9,TPL,206,Skrining,Dense,3049e4be5d9a5109
+9,PARA,206,Skrining,Dense,e8e8a7ed6c2216b3
+9,TPL,207,Status gizi,Dense,ed30c0c3f5829dd1
+9,PARA,207,Status gizi,Dense,62843b77028be543
+9,TPL,208,Biokimia,Dense,e4d03253c5e8889b
+9,PARA,208,Biokimia,Dense,00651d6f7e3cff47
+9,TPL,209,PES,Dense,88c750e4670174b7
+9,PARA,209,PES,Dense,d6274a866694595f
+9,TPL,210,Tujuan diet,Dense,1958956863a9ebdf
+9,PARA,210,Tujuan diet,Dense,6d886a2a6ee78bf1
+9,TPL,211,Prinsip diet,Dense,f5e837646bc36156
+9,PARA,211,Prinsip diet,Dense,96fee13b7237bf6e
+9,TPL,212,Syarat diet,Dense,bd650fd7e44161e5
+9,PARA,212,Syarat diet,Dense,755f9ee9d2b3427d
+9,TPL,286,Skrining,Dense,f5b626a9d2c7b88d
+9,PARA,286,Skrining,Dense,322bf46bd80e3fc1
+9,TPL,287,Status gizi,Dense,88e0466ce80903e6
+9,PARA,287,Status gizi,Dense,864a7f102406bbcc
+9,TPL,288,Biokimia,Dense,b2bbfd11d712ee5d
+9,PARA,288,Biokimia,Dense,0045820e327553e9
+9,TPL,289,PES,Dense,caa2e71ce7acce4c
+9,PARA,289,PES,Dense,959b8aee9746c580
+9,TPL,290,Tujuan diet,Dense,68ad06875a886b31
+9,PARA,290,Tujuan diet,Dense,3d1f229cccc35b8a
+9,TPL,291,Prinsip diet,Dense,23c99728613eaf06
+9,PARA,291,Prinsip diet,Dense,86ae6c78308a4c5d
+9,TPL,292,Syarat diet,Dense,fe13598e0b41b849
+9,PARA,292,Syarat diet,Dense,410387398ed35546
+9,TPL,322,Skrining,Dense,c75efb0a36d60e91
+9,PARA,322,Skrining,Dense,be6153a3897a4bf6
+9,TPL,323,Status gizi,Dense,778e1fca1f64138b
+9,PARA,323,Status gizi,Dense,4ea57836b6e5b24a
+9,TPL,324,Biokimia,Dense,dbc3cca04a26cf83
+9,PARA,324,Biokimia,Dense,2b8f4dd873857b64
+9,TPL,325,PES,Dense,33a9ce311604c02b
+9,PARA,325,PES,Dense,7ca00fc2e3782815
+9,TPL,326,Tujuan diet,Dense,5f8b12a7b3b94991
+9,PARA,326,Tujuan diet,Dense,564e3de47089d7cd
+9,TPL,327,Prinsip diet,Dense,ffa8af30c148a008
+9,PARA,327,Prinsip diet,Dense,97a52e5fa7c95bf9
+9,TPL,328,Syarat diet,Dense,55d63cd2cbb11625
+9,PARA,328,Syarat diet,Dense,cf5776e7a217b8b5
+9,TPL,431,Skrining,Dense,4caf35cbdf33855f
+9,PARA,431,Skrining,Dense,38e432661f8a0364
+9,TPL,432,Status gizi,Dense,d2b9144121c27505
+9,PARA,432,Status gizi,Dense,3877b97f7449ed74
+9,TPL,433,Biokimia,Dense,549cbe3b7a1bf1db
+9,PARA,433,Biokimia,Dense,323ea07df1fa2c55
+9,TPL,434,PES,Dense,2d50e9da9a1126c4
+9,PARA,434,PES,Dense,212d43e241f67804
+9,TPL,435,Tujuan diet,Dense,5781bf8798c3dd34
+9,PARA,435,Tujuan diet,Dense,cd51b7d4beebe641
+9,TPL,436,Prinsip diet,Dense,bb628707ed4cb81c
+9,PARA,436,Prinsip diet,Dense,0d75ab9ee40c2125
+9,TPL,437,Syarat diet,Dense,bd17bdfb7e5e718c
+9,PARA,437,Syarat diet,Dense,244b0131b2a1bf3a
+9,TPL,484,Skrining,Dense,bb2395431336a287
+9,PARA,484,Skrining,Dense,242b26d6764c3969
+9,TPL,485,Status gizi,Dense,9b322ec1bc9e8b5c
+9,PARA,485,Status gizi,Dense,5e232ab967c04204
+9,TPL,486,Biokimia,Dense,92ed431124c4db18
+9,PARA,486,Biokimia,Dense,0d4630108102a6d9
+9,TPL,487,PES,Dense,531cb1beb130ff66
+9,PARA,487,PES,Dense,6257ae3be988598d
+9,TPL,488,Tujuan diet,Dense,0e9b87013ac18703
+9,PARA,488,Tujuan diet,Dense,33959850d714b7aa
+9,TPL,489,Prinsip diet,Dense,6ab0c1c10f8e7e6a
+9,PARA,489,Prinsip diet,Dense,2fca1891af8ad9ec
+9,TPL,490,Syarat diet,Dense,16637c3ea3461bbc
+9,PARA,490,Syarat diet,Dense,da3e5f77b4ed2449
+9,TPL,491,Skrining,Dense,574b6f82e8face07
+9,PARA,491,Skrining,Dense,57e161b1dc200d48
+9,TPL,492,Status gizi,Dense,184dce47160a5635
+9,PARA,492,Status gizi,Dense,985b90ef34a2b020
+9,TPL,493,Biokimia,Dense,3645fd16e75a2b5c
+9,PARA,493,Biokimia,Dense,fa46d1708cf66b0e
+9,TPL,494,PES,Dense,c0a352fb80910687
+9,PARA,494,PES,Dense,7b3c8f1d1fb2e686
+9,TPL,495,Tujuan diet,Dense,56e04c874fb44414
+9,PARA,495,Tujuan diet,Dense,f746b754659e6696
+9,TPL,496,Prinsip diet,Dense,9965783730dc01c3
+9,PARA,496,Prinsip diet,Dense,ab7f5a38fc37eb7b
+9,TPL,497,Syarat diet,Dense,ed2cbeb8981ccf8c
+9,PARA,497,Syarat diet,Dense,0623555103188f1f
+9,TPL,498,Skrining,Dense,331d7415abdc62c3
+9,PARA,498,Skrining,Dense,8074d5d2da4239dc
+9,TPL,499,Status gizi,Dense,b790d87e40e60f82
+9,PARA,499,Status gizi,Dense,b1dc60b5062b83a0
+9,TPL,500,Biokimia,Dense,27bd27c64417ba91
+9,PARA,500,Biokimia,Dense,6d7a32b3537148c3
+9,TPL,501,PES,Dense,557bde40a45f919c
+9,PARA,501,PES,Dense,01a1853c4d095a48
+9,TPL,502,Tujuan diet,Dense,862d2dbb896a95bb
+9,PARA,502,Tujuan diet,Dense,df247d2dbc397e13
+9,TPL,503,Prinsip diet,Dense,5654070669d8e90c
+9,PARA,503,Prinsip diet,Dense,9c63516aa2abb77a
+9,TPL,504,Syarat diet,Dense,697a557cbdcc2681
+9,PARA,504,Syarat diet,Dense,b5b6019607a3d3ef
+9,TPL,519,Skrining,Dense,ea176d274febb229
+9,PARA,519,Skrining,Dense,7aff902b682daba4
+9,TPL,520,Status gizi,Dense,802b4e4ade67d16c
+9,PARA,520,Status gizi,Dense,99ac5adc001befb5
+9,TPL,521,Biokimia,Dense,0013ef3be3b1344e
+9,PARA,521,Biokimia,Dense,8fad7c501b4e7a2e
+9,TPL,522,PES,Dense,2c2e0e5af1c1f399
+9,PARA,522,PES,Dense,4781ac565c943627
+9,TPL,523,Tujuan diet,Dense,e31cbf8b359a4aa5
+9,PARA,523,Tujuan diet,Dense,47ea36925ba4b98a
+9,TPL,524,Prinsip diet,Dense,d99a9727b1ce0119
+9,PARA,524,Prinsip diet,Dense,b204f986fe5ee66f
+9,TPL,525,Syarat diet,Dense,bcdb4a4c815c0ec1
+9,PARA,525,Syarat diet,Dense,2832ac8f74e3c566
+9,TPL,526,Skrining,Dense,1a4e79ee213953ad
+9,PARA,526,Skrining,Dense,8edc5a8adffe7a9d
+9,TPL,527,Status gizi,Dense,877370209a15ee25
+9,PARA,527,Status gizi,Dense,026285cd7f68471a
+9,TPL,528,Biokimia,Dense,9f5e818aa26ccfff
+9,PARA,528,Biokimia,Dense,0044dbc30cab8d89
+9,TPL,529,PES,Dense,286856b65d0d195e
+9,PARA,529,PES,Dense,cf79419974403403
+9,TPL,530,Tujuan diet,Dense,b2c7973bfcd6fadc
+9,PARA,530,Tujuan diet,Dense,ab24f0538c58ee85
+9,TPL,531,Prinsip diet,Dense,431cf37db07d8dc9
+9,PARA,531,Prinsip diet,Dense,b107105d41b67811
+9,TPL,532,Syarat diet,Dense,a7f25ab763799f67
+9,PARA,532,Syarat diet,Dense,edcfe3bbd443da0f
+9,TPL,561,Skrining,Dense,ca32e214852b2cdd
+9,PARA,561,Skrining,Dense,8302178b2d413efb
+9,TPL,562,Status gizi,Dense,adb203ee4b1b0798
+9,PARA,562,Status gizi,Dense,ee3dca79e8c3bee4
+9,TPL,563,Biokimia,Dense,e4de95bdad4eeff5
+9,PARA,563,Biokimia,Dense,42d613d664f7d8e5
+9,TPL,564,PES,Dense,5e708f99ee0fd3a8
+9,PARA,564,PES,Dense,3bd604ea3e5ef4b0
+9,TPL,565,Tujuan diet,Dense,e55d1d8d08a77ba5
+9,PARA,565,Tujuan diet,Dense,6fb1cd7cf23d38ee
+9,TPL,566,Prinsip diet,Dense,9859c267e612ec70
+9,PARA,566,Prinsip diet,Dense,9176b3b9dc75f18d
+9,TPL,567,Syarat diet,Dense,ba4069bc0626d714
+9,PARA,567,Syarat diet,Dense,e9dd3bcf312765ce
+9,TPL,596,Skrining,Dense,8362322840f60b1b
+9,PARA,596,Skrining,Dense,5115c72f1f686fd3
+9,TPL,597,Status gizi,Dense,2316c66088f1252f
+9,PARA,597,Status gizi,Dense,d58cb215a6b08df4
+9,TPL,598,Biokimia,Dense,4caed59580d80650
+9,PARA,598,Biokimia,Dense,2ab67c7482355e1d
+9,TPL,599,PES,Dense,2bf8ba5eb470ff78
+9,PARA,599,PES,Dense,5828d2977649079b
+9,TPL,600,Tujuan diet,Dense,1086475a8b091c56
+9,PARA,600,Tujuan diet,Dense,df7d049a26f7f7dd
+9,TPL,601,Prinsip diet,Dense,bb321ab2299b36a2
+9,PARA,601,Prinsip diet,Dense,4b21ba16149f4d2b
+9,TPL,602,Syarat diet,Dense,2f72caf91b4b1496
+9,PARA,602,Syarat diet,Dense,d81e4f18bf03d587
+9,TPL,603,Pedoman,Dense,6998a598870c4788
+9,PARA,603,Pedoman,Dense,6112659883305737
+9,TPL,618,Skrining,Dense,bd06d6035dceb5ac
+9,PARA,618,Skrining,Dense,e80e25251faa9c73
+9,TPL,619,Status gizi,Dense,1a76c85a46745e0f
+9,PARA,619,Status gizi,Dense,9584a4a6d8dc62f8
+9,TPL,620,Biokimia,Dense,c4fb5a30fb11bc27
+9,PARA,620,Biokimia,Dense,bed88579bceaaf2f
+9,TPL,621,PES,Dense,dfb582ce0e3cb3b9
+9,PARA,621,PES,Dense,2d1438420200eecc
+9,TPL,622,Tujuan diet,Dense,21d56e44bf3ebc09
+9,PARA,622,Tujuan diet,Dense,335340f1c70e9163
+9,TPL,623,Prinsip diet,Dense,0475e7e2943eb2e9
+9,PARA,623,Prinsip diet,Dense,64c3fed0eb276d42
+9,TPL,624,Syarat diet,Dense,bc62016669dd97b0
+9,PARA,624,Syarat diet,Dense,1cc73b8caeb8c96f
+9,TPL,640,Skrining,Dense,cae469ce15529a38
+9,PARA,640,Skrining,Dense,ac60adedbb112159
+9,TPL,641,Status gizi,Dense,ce596a9737bb0cf9
+9,PARA,641,Status gizi,Dense,5074feca716a21fb
+9,TPL,642,Biokimia,Dense,2a8154922671b7d9
+9,PARA,642,Biokimia,Dense,f8cb3261ccb19c57
+9,TPL,643,PES,Dense,061e3f287bc450bc
+9,PARA,643,PES,Dense,0672c1f052bc3920
+9,TPL,644,Tujuan diet,Dense,577afd20a7d4d34c
+9,PARA,644,Tujuan diet,Dense,41a20298957caec6
+9,TPL,645,Prinsip diet,Dense,7a286ea4a735ae50
+9,PARA,645,Prinsip diet,Dense,a65c4f26e493e46c
+9,TPL,646,Syarat diet,Dense,2b4cdaf16fef293f
+9,PARA,646,Syarat diet,Dense,7d526ff7715634aa
+9,TPL,647,Pedoman,Dense,1b90990c073fc637
+9,PARA,647,Pedoman,Dense,4cba07bea24299a3
+9,TPL,672,Skrining,Dense,8c67b630ef069c4d
+9,PARA,672,Skrining,Dense,eeda5f24167aec9f
+9,TPL,673,Status gizi,Dense,62a9a4577ddaecac
+9,PARA,673,Status gizi,Dense,de808621bdf19384
+9,TPL,674,Biokimia,Dense,63413b5200d8e129
+9,PARA,674,Biokimia,Dense,07458691acab48e4
+9,TPL,675,PES,Dense,e0f58bd0f14b22a6
+9,PARA,675,PES,Dense,11b72df609248fbb
+9,TPL,676,Tujuan diet,Dense,4aaf1d762a41a51a
+9,PARA,676,Tujuan diet,Dense,c260be5502a47c95
+9,TPL,677,Prinsip diet,Dense,087ac0e41678c3c4
+9,PARA,677,Prinsip diet,Dense,14fba4de6ae9ddd2
+9,TPL,678,Syarat diet,Dense,08674d6ee95458e3
+9,PARA,678,Syarat diet,Dense,22dcb06a51173007
+9,TPL,702,Skrining,Dense,22d6f2c6bc001717
+9,PARA,702,Skrining,Dense,2e396161f9576825
+9,TPL,703,Status gizi,Dense,17ad38c90b6db0e8
+9,PARA,703,Status gizi,Dense,db8ca224836cafc1
+9,TPL,704,Biokimia,Dense,c0de11d64029410b
+9,PARA,704,Biokimia,Dense,4566d895f6e7a242
+9,TPL,705,PES,Dense,e42f48b20f356ea9
+9,PARA,705,PES,Dense,838a30cf9f5768ea
+9,TPL,706,Tujuan diet,Dense,3ddf0f084679a777
+9,PARA,706,Tujuan diet,Dense,8a872f24e51a14d7
+9,TPL,707,Prinsip diet,Dense,b5593040179cb2c3
+9,PARA,707,Prinsip diet,Dense,8eeb8b94b5ef6106
+9,TPL,708,Syarat diet,Dense,b3aa7a7429bf79d5
+9,PARA,708,Syarat diet,Dense,5821bb3bf18f30b0
+9,TPL,709,Skrining,Dense,d48d6c323941befd
+9,PARA,709,Skrining,Dense,72fb86a5c21827ce
+9,TPL,710,Status gizi,Dense,9b10ea599ed5268f
+9,PARA,710,Status gizi,Dense,de63b63aab3cfc9d
+9,TPL,711,Biokimia,Dense,28d12396329480b4
+9,PARA,711,Biokimia,Dense,189a0ef701ddec22
+9,TPL,712,PES,Dense,0afa0f6395beb25e
+9,PARA,712,PES,Dense,c7ea99e5af944228
+9,TPL,713,Tujuan diet,Dense,aed2852c37c1471b
+9,PARA,713,Tujuan diet,Dense,18e251f1c22861a9
+9,TPL,714,Prinsip diet,Dense,f4988973ce7b9a11
+9,PARA,714,Prinsip diet,Dense,24cea8944bc9fc8a
+9,TPL,715,Syarat diet,Dense,1fee205067deb7e8
+9,PARA,715,Syarat diet,Dense,bc78fea5d4630137
+9,TPL,716,Skrining,Dense,5ce3751d9255426e
+9,PARA,716,Skrining,Dense,2187d28aaf303247
+9,TPL,717,Status gizi,Dense,4af40ddc7f71025a
+9,PARA,717,Status gizi,Dense,10c7f23971ef586d
+9,TPL,718,Biokimia,Dense,d1d87213ae6da93d
+9,PARA,718,Biokimia,Dense,a487c4261595fab6
+9,TPL,719,PES,Dense,f055d25feadbd0d9
+9,PARA,719,PES,Dense,dc74cde6d4a31bd2
+9,TPL,720,Tujuan diet,Dense,f94c0116f203eda0
+9,PARA,720,Tujuan diet,Dense,81f910c23ee60fa2
+9,TPL,721,Prinsip diet,Dense,98d7d3dcf7e83732
+9,PARA,721,Prinsip diet,Dense,a36e32a13e4e16f6
+9,TPL,722,Syarat diet,Dense,b40dce88f1b38e80
+9,PARA,722,Syarat diet,Dense,761f861bb0ebbb85
+9,TPL,743,Skrining,Dense,b729fe2527e80819
+9,PARA,743,Skrining,Dense,68e4e7c7f6accaff
+9,TPL,744,Status gizi,Dense,d5a999baa6a50da3
+9,PARA,744,Status gizi,Dense,5ae6759d65d53b1b
+9,TPL,745,Biokimia,Dense,2c609a7b37779ae4
+9,PARA,745,Biokimia,Dense,4d0c63a684752e06
+9,TPL,746,PES,Dense,5a6f64bb83e8d040
+9,PARA,746,PES,Dense,dc2f1d6149de676a
+9,TPL,747,Tujuan diet,Dense,e2f0c976a5d858f5
+9,PARA,747,Tujuan diet,Dense,55002dc60a266985
+9,TPL,748,Prinsip diet,Dense,31dd59f31393c898
+9,PARA,748,Prinsip diet,Dense,b90253ad28ae7a0f
+9,TPL,749,Syarat diet,Dense,314cc5daf6fe216a
+9,PARA,749,Syarat diet,Dense,3cdbc046e064f8a8
+9,TPL,793,Skrining,Dense,24647ac93abd0b83
+9,PARA,793,Skrining,Dense,ccc213d6063c69d4
+9,TPL,794,Status gizi,Dense,fd852b81aa73579e
+9,PARA,794,Status gizi,Dense,2d2bd9b420fcb0f9
+9,TPL,795,Biokimia,Dense,8e5d6e7dd7c4b74e
+9,PARA,795,Biokimia,Dense,9390e2f72ce2a488
+9,TPL,796,PES,Dense,f68cf51ef40490c2
+9,PARA,796,PES,Dense,7e04834472d7bb93
+9,TPL,797,Tujuan diet,Dense,f491feec0790fadc
+9,PARA,797,Tujuan diet,Dense,82985948d9779c4a
+9,TPL,798,Prinsip diet,Dense,dc57c101f313aea2
+9,PARA,798,Prinsip diet,Dense,e19f67b00d3f4e6f
+9,TPL,799,Syarat diet,Dense,1f6480a2653c882f
+9,PARA,799,Syarat diet,Dense,cc4be69797f445cb
+9,TPL,897,Skrining,Dense,3aabca106c17d63b
+9,PARA,897,Skrining,Dense,c81148bba9688b6c
+9,TPL,898,Status gizi,Dense,fde576cb20086fd6
+9,PARA,898,Status gizi,Dense,8c16b244832352a9
+9,TPL,899,Biokimia,Dense,6f58496f8e689080
+9,PARA,899,Biokimia,Dense,b8a59b9e18067d36
+9,TPL,900,PES,Dense,7ff88b045940d140
+9,PARA,900,PES,Dense,cc2d127808931b43
+9,TPL,901,Tujuan diet,Dense,fa741e0a32a8a9b4
+9,PARA,901,Tujuan diet,Dense,f40b0b9de2246f31
+9,TPL,902,Prinsip diet,Dense,4ba219dd95759daa
+9,PARA,902,Prinsip diet,Dense,667935860de8cffd
+9,TPL,903,Syarat diet,Dense,2552cb773298312f
+9,PARA,903,Syarat diet,Dense,702e39799747652a
+10,TPL,0,Skrining,Dense,dc75193d799462c4
+10,PARA,0,Skrining,Dense,90cde1915b1db545
+10,TPL,1,Status gizi,Dense,6cad193aef94764d
+10,PARA,1,Status gizi,Dense,65d0d41c2a219cc9
+10,TPL,2,Biokimia,Dense,fb17bb4e4bc03ed5
+10,PARA,2,Biokimia,Dense,73c6f04519da9a87
+10,TPL,3,PES,Dense,191f12e28deef905
+10,PARA,3,PES,Dense,64e8153722fd9a5f
+10,TPL,4,Tujuan diet,Dense,9b4730067af61e0e
+10,PARA,4,Tujuan diet,Dense,e73529f8caa6d841
+10,TPL,5,Prinsip diet,Dense,31b43954be26a717
+10,PARA,5,Prinsip diet,Dense,7bde991ab3a3068f
+10,TPL,6,Syarat diet,Dense,705b33f5de6b2556
+10,PARA,6,Syarat diet,Dense,dd9a5dbc6d7442c8
+10,TPL,49,Skrining,Dense,7571a047ec7108ac
+10,PARA,49,Skrining,Dense,432fa636aa670ea6
+10,TPL,50,Status gizi,Dense,10e37d6f761c7ae9
+10,PARA,50,Status gizi,Dense,3db9f5d5cd9aa0ba
+10,TPL,51,Biokimia,Dense,5278606f9b8122ea
+10,PARA,51,Biokimia,Dense,9359ca7f8f9b0bd2
+10,TPL,52,PES,Dense,090fa3c7f7b5cc83
+10,PARA,52,PES,Dense,2c11de2d0d73b415
+10,TPL,53,Tujuan diet,Dense,c8bc7b0aed0196a0
+10,PARA,53,Tujuan diet,Dense,144cf42e9a7f1a4b
+10,TPL,54,Prinsip diet,Dense,af39a9499d7f4171
+10,PARA,54,Prinsip diet,Dense,fd2519ea0e8c308f
+10,TPL,55,Syarat diet,Dense,4c8da10862262a68
+10,PARA,55,Syarat diet,Dense,240ce8c14eb25b3f
+10,TPL,104,Skrining,Dense,722dee5debb37a77
+10,PARA,104,Skrining,Dense,389349f02a8363b1
+10,TPL,105,Status gizi,Dense,6605d7cbe4b6f0a4
+10,PARA,105,Status gizi,Dense,1160448b52851a48
+10,TPL,106,Biokimia,Dense,b7a875ae36dad5ce
+10,PARA,106,Biokimia,Dense,a46c419dfd9dd129
+10,TPL,107,PES,Dense,6541efe7d64bb58d
+10,PARA,107,PES,Dense,3487470a373b5813
+10,TPL,108,Tujuan diet,Dense,4421bd6212732ff2
+10,PARA,108,Tujuan diet,Dense,49a1cf54d522bf1b
+10,TPL,109,Prinsip diet,Dense,a1536c03a7093ac4
+10,PARA,109,Prinsip diet,Dense,6c5d4ab496e9ac04
+10,TPL,110,Syarat diet,Dense,dcd94a6daf1f5c8d
+10,PARA,110,Syarat diet,Dense,1a50f2a49c866768
+10,TPL,146,Skrining,Dense,ef0e71489ae6300d
+10,PARA,146,Skrining,Dense,83165ea89c34636d
+10,TPL,147,Status gizi,Dense,3224966c212f9672
+10,PARA,147,Status gizi,Dense,b056bfd448700a7d
+10,TPL,148,Biokimia,Dense,51de4a76d9123941
+10,PARA,148,Biokimia,Dense,0b461f766e0023e5
+10,TPL,149,PES,Dense,6eea30d3b74bea37
+10,PARA,149,PES,Dense,4d41e85ba0db1f75
+10,TPL,150,Tujuan diet,Dense,79b10c8528525e08
+10,PARA,150,Tujuan diet,Dense,039ad7ae614d3fe6
+10,TPL,151,Prinsip diet,Dense,d67c2bb54b825e1a
+10,PARA,151,Prinsip diet,Dense,ccc1cc6ce6ceb1d2
+10,TPL,152,Syarat diet,Dense,7a7b95c9b33c0a6e
+10,PARA,152,Syarat diet,Dense,728c608c4df9f8fd
+10,TPL,153,Pedoman,Dense,6283a248adcd1b90
+10,PARA,153,Pedoman,Dense,79cff346747b3752
+10,TPL,184,Skrining,Dense,842837d150d628e9
+10,PARA,184,Skrining,Dense,69c938211e4cef92
+10,TPL,185,Status gizi,Dense,168f62fcd0dc1cb3
+10,PARA,185,Status gizi,Dense,0bc56fc663699e7d
+10,TPL,186,Biokimia,Dense,25d5c31d1f0d258e
+10,PARA,186,Biokimia,Dense,7f8ef4a7b2b4eabb
+10,TPL,187,PES,Dense,19f364478ba52fe6
+10,PARA,187,PES,Dense,55ea1aee84bd04d6
+10,TPL,188,Tujuan diet,Dense,1bcb4d4142738a2a
+10,PARA,188,Tujuan diet,Dense,387571b0bbafc72b
+10,TPL,189,Prinsip diet,Dense,39d75d353ed82abb
+10,PARA,189,Prinsip diet,Dense,8b3ecccfa3914acb
+10,TPL,190,Syarat diet,Dense,a89cd50a02be177e
+10,PARA,190,Syarat diet,Dense,4e2fae83737a9266
+10,TPL,250,Skrining,Dense,a747e515d646184e
+10,PARA,250,Skrining,Dense,be13c9099a1fb3dd
+10,TPL,251,Status gizi,Dense,8670d79483e99010
+10,PARA,251,Status gizi,Dense,673edb63cfbf57f2
+10,TPL,252,Biokimia,Dense,90dd951c872f9c4c
+10,PARA,252,Biokimia,Dense,2490e1a3cf8e2874
+10,TPL,253,PES,Dense,2b1c4d9744989b5b
+10,PARA,253,PES,Dense,a682fd1207e14110
+10,TPL,254,Tujuan diet,Dense,007f15f60215e63d
+10,PARA,254,Tujuan diet,Dense,a615e8733e18d4dd
+10,TPL,255,Prinsip diet,Dense,9d6a0208ec3840ff
+10,PARA,255,Prinsip diet,Dense,1bc3921db83240f0
+10,TPL,256,Syarat diet,Dense,687ee788766a01f3
+10,PARA,256,Syarat diet,Dense,5c7b77c4c1827750
+10,TPL,307,Skrining,Dense,43832ba3694f3805
+10,PARA,307,Skrining,Dense,c6ed7e12885b80aa
+10,TPL,308,Status gizi,Dense,1a90b1ce9f0e1f19
+10,PARA,308,Status gizi,Dense,dac777518fbd0635
+10,TPL,309,Biokimia,Dense,ed090c70767838b9
+10,PARA,309,Biokimia,Dense,1cfcdecfdb79a6d1
+10,TPL,310,PES,Dense,1476f99d657c9aaf
+10,PARA,310,PES,Dense,1cf15a519847d91a
+10,TPL,311,Tujuan diet,Dense,5668f9e30e41cf6d
+10,PARA,311,Tujuan diet,Dense,75536a8e0c09a74a
+10,TPL,312,Prinsip diet,Dense,e3aa47fb93dbe7a1
+10,PARA,312,Prinsip diet,Dense,402da32908dc7239
+10,TPL,313,Syarat diet,Dense,22f479035fe06519
+10,PARA,313,Syarat diet,Dense,4eb348ed98ed5894
+10,TPL,314,Skrining,Dense,bd619b77562a94f4
+10,PARA,314,Skrining,Dense,015510fa9528d121
+10,TPL,315,Status gizi,Dense,35d873973dd2727d
+10,PARA,315,Status gizi,Dense,20e5f9500e48aa81
+10,TPL,316,Biokimia,Dense,b4ae37994fa18261
+10,PARA,316,Biokimia,Dense,394d642c1b8e579b
+10,TPL,317,PES,Dense,ad9adea3f5dfa28f
+10,PARA,317,PES,Dense,ba41055832a359e1
+10,TPL,318,Tujuan diet,Dense,7bcbdc8b6b3e007b
+10,PARA,318,Tujuan diet,Dense,d93edf7e512e9f4d
+10,TPL,319,Prinsip diet,Dense,5cf74bccf7db66dd
+10,PARA,319,Prinsip diet,Dense,4d5c4dcaf5b6afc3
+10,TPL,320,Syarat diet,Dense,e2b4d1cd9b020306
+10,PARA,320,Syarat diet,Dense,07ed7898834e4d31
+10,TPL,321,Pedoman,Dense,7110d53f44e72d90
+10,PARA,321,Pedoman,Dense,d055228642ab969b
+10,TPL,337,Skrining,Dense,9e0e21328e6b8636
+10,PARA,337,Skrining,Dense,8dffaa54633d330a
+10,TPL,338,Status gizi,Dense,dfd01516ca882ce0
+10,PARA,338,Status gizi,Dense,c267441a903277a6
+10,TPL,339,Biokimia,Dense,81a765ff945840e8
+10,PARA,339,Biokimia,Dense,d33d28602729a710
+10,TPL,340,PES,Dense,a9981ed3b672018d
+10,PARA,340,PES,Dense,26116b4379aa44d3
+10,TPL,341,Tujuan diet,Dense,e6ccea654cca076e
+10,PARA,341,Tujuan diet,Dense,ef87c6cc87457600
+10,TPL,342,Prinsip diet,Dense,2ffe8467c69a5845
+10,PARA,342,Prinsip diet,Dense,13fd148772a06ebf
+10,TPL,343,Syarat diet,Dense,e62a9e47c95fc03e
+10,PARA,343,Syarat diet,Dense,453558d2471a05ba
+10,TPL,344,Pedoman,Dense,85c67beb41c7766c
+10,PARA,344,Pedoman,Dense,44a105054f6ecb1e
+10,TPL,402,Skrining,Dense,b2f7f22b438e9f2f
+10,PARA,402,Skrining,Dense,24308d105a18daea
+10,TPL,403,Status gizi,Dense,f3bd6b6c662386da
+10,PARA,403,Status gizi,Dense,4ecb27026b4eae1c
+10,TPL,404,Biokimia,Dense,5d20dc169095c726
+10,PARA,404,Biokimia,Dense,72cf65c257314856
+10,TPL,405,PES,Dense,c3a4ef957a7faa7c
+10,PARA,405,PES,Dense,4e3fb8d8b1b39de1
+10,TPL,406,Tujuan diet,Dense,e99734c14ac6626f
+10,PARA,406,Tujuan diet,Dense,42e76e1164827d6f
+10,TPL,407,Prinsip diet,Dense,3a27daccc8b8fb91
+10,PARA,407,Prinsip diet,Dense,3cab055314be64c6
+10,TPL,408,Syarat diet,Dense,7e3100dc2904e40f
+10,PARA,408,Syarat diet,Dense,481f2e869016ef52
+10,TPL,484,Skrining,Dense,bb2395431336a287
+10,PARA,484,Skrining,Dense,ddb14562bfe15af1
+10,TPL,485,Status gizi,Dense,9b322ec1bc9e8b5c
+10,PARA,485,Status gizi,Dense,d25b4e5177f0cfcd
+10,TPL,486,Biokimia,Dense,92ed431124c4db18
+10,PARA,486,Biokimia,Dense,7eb812000d22be1f
+10,TPL,487,PES,Dense,531cb1beb130ff66
+10,PARA,487,PES,Dense,a52c4dc371899c2d
+10,TPL,488,Tujuan diet,Dense,0e9b87013ac18703
+10,PARA,488,Tujuan diet,Dense,1847c66abaa6a67c
+10,TPL,489,Prinsip diet,Dense,6ab0c1c10f8e7e6a
+10,PARA,489,Prinsip diet,Dense,1ffbc368ddd9f708
+10,TPL,490,Syarat diet,Dense,16637c3ea3461bbc
+10,PARA,490,Syarat diet,Dense,23dbe6d1602373f5
+10,TPL,512,Skrining,Dense,c092207a837dfca3
+10,PARA,512,Skrining,Dense,353df11b1e3f3210
+10,TPL,513,Status gizi,Dense,15971307dc70540e
+10,PARA,513,Status gizi,Dense,1197a008008680a4
+10,TPL,514,Biokimia,Dense,02488e3678c38a35
+10,PARA,514,Biokimia,Dense,b8de94c21729d18f
+10,TPL,515,PES,Dense,324741037b456ec1
+10,PARA,515,PES,Dense,0bd061c6c2dc9e99
+10,TPL,516,Tujuan diet,Dense,a19de4bc39c32b48
+10,PARA,516,Tujuan diet,Dense,cd9a60486033695e
+10,TPL,517,Prinsip diet,Dense,c4d8334d6402e70a
+10,PARA,517,Prinsip diet,Dense,c8e7c32a16a81911
+10,TPL,518,Syarat diet,Dense,e23033ddc62b9604
+10,PARA,518,Syarat diet,Dense,419f8113f0a5cfab
+10,TPL,540,Skrining,Dense,9fd131ce208d265f
+10,PARA,540,Skrining,Dense,3a489a2508c0954c
+10,TPL,541,Status gizi,Dense,980be2e12a090d87
+10,PARA,541,Status gizi,Dense,a7480724b4d0df5c
+10,TPL,542,Biokimia,Dense,3c620cdb5ef2d68e
+10,PARA,542,Biokimia,Dense,aa06c35d0520af37
+10,TPL,543,PES,Dense,dfe90f2ec32a86d3
+10,PARA,543,PES,Dense,1f7e19bb04898e06
+10,TPL,544,Tujuan diet,Dense,b65c274daf6becd3
+10,PARA,544,Tujuan diet,Dense,3969e8a73e59ff73
+10,TPL,545,Prinsip diet,Dense,68105770cd72f597
+10,PARA,545,Prinsip diet,Dense,524a19ed196548fc
+10,TPL,546,Syarat diet,Dense,015c8c04e3e6ce97
+10,PARA,546,Syarat diet,Dense,fb368761349d753c
+10,TPL,554,Skrining,Dense,ec93dcd5d99e2dd8
+10,PARA,554,Skrining,Dense,89d7cc0ceefd5775
+10,TPL,555,Status gizi,Dense,282a58fbff8854e6
+10,PARA,555,Status gizi,Dense,fdb369faaaafce8d
+10,TPL,556,Biokimia,Dense,bb73141e7e3fde7c
+10,PARA,556,Biokimia,Dense,bcc29ea9f6553c50
+10,TPL,557,PES,Dense,0d69fd84c115eec6
+10,PARA,557,PES,Dense,2843c9f2e14cd1f2
+10,TPL,558,Tujuan diet,Dense,e309a6b9e256e970
+10,PARA,558,Tujuan diet,Dense,aec473793aa762ec
+10,TPL,559,Prinsip diet,Dense,81554aa2b9c8c7ee
+10,PARA,559,Prinsip diet,Dense,0334995df4910bd4
+10,TPL,560,Syarat diet,Dense,97ac4a3f77688f8f
+10,PARA,560,Syarat diet,Dense,8195f3a25a54143e
+10,TPL,561,Skrining,Dense,ca32e214852b2cdd
+10,PARA,561,Skrining,Dense,01456dcb480a01ac
+10,TPL,562,Status gizi,Dense,adb203ee4b1b0798
+10,PARA,562,Status gizi,Dense,bba1c1fae8dae2cc
+10,TPL,563,Biokimia,Dense,e4de95bdad4eeff5
+10,PARA,563,Biokimia,Dense,5c7d0bfc2dd6c65c
+10,TPL,564,PES,Dense,5e708f99ee0fd3a8
+10,PARA,564,PES,Dense,d2b04a82ce96bc76
+10,TPL,565,Tujuan diet,Dense,e55d1d8d08a77ba5
+10,PARA,565,Tujuan diet,Dense,7cc8dedb3340acf9
+10,TPL,566,Prinsip diet,Dense,9859c267e612ec70
+10,PARA,566,Prinsip diet,Dense,b02a4bd6fa666cf6
+10,TPL,567,Syarat diet,Dense,ba4069bc0626d714
+10,PARA,567,Syarat diet,Dense,b59bef31afe665c3
+10,TPL,596,Skrining,Dense,8362322840f60b1b
+10,PARA,596,Skrining,Dense,f14c833268b73348
+10,TPL,597,Status gizi,Dense,2316c66088f1252f
+10,PARA,597,Status gizi,Dense,fc963806d1b1abb4
+10,TPL,598,Biokimia,Dense,4caed59580d80650
+10,PARA,598,Biokimia,Dense,9df12dec57d9abb4
+10,TPL,599,PES,Dense,2bf8ba5eb470ff78
+10,PARA,599,PES,Dense,5828d2977649079b
+10,TPL,600,Tujuan diet,Dense,1086475a8b091c56
+10,PARA,600,Tujuan diet,Dense,2d1761fe174c04f0
+10,TPL,601,Prinsip diet,Dense,bb321ab2299b36a2
+10,PARA,601,Prinsip diet,Dense,8ef51d49b6c8ecc2
+10,TPL,602,Syarat diet,Dense,2f72caf91b4b1496
+10,PARA,602,Syarat diet,Dense,400afcb357ae7c4e
+10,TPL,603,Pedoman,Dense,6998a598870c4788
+10,PARA,603,Pedoman,Dense,6112659883305737
+10,TPL,611,Skrining,Dense,b32360942e2e7f6e
+10,PARA,611,Skrining,Dense,9a755910d033399c
+10,TPL,612,Status gizi,Dense,629635e7d2f10c40
+10,PARA,612,Status gizi,Dense,0f444b3b9a97f948
+10,TPL,613,Biokimia,Dense,26d4a5754d315669
+10,PARA,613,Biokimia,Dense,5b65a92d6c2c0e62
+10,TPL,614,PES,Dense,2d1e8a9b453d48e0
+10,PARA,614,PES,Dense,93df53b1d59d4149
+10,TPL,615,Tujuan diet,Dense,1c28b8305ee34660
+10,PARA,615,Tujuan diet,Dense,c0512390c041ac8a
+10,TPL,616,Prinsip diet,Dense,3e43b8b2d6c8e23f
+10,PARA,616,Prinsip diet,Dense,d48e6f53f1a92b51
+10,TPL,617,Syarat diet,Dense,c52cbaf4911a4d58
+10,PARA,617,Syarat diet,Dense,f61586d73882c1af
+10,TPL,618,Skrining,Dense,bd06d6035dceb5ac
+10,PARA,618,Skrining,Dense,65cb6c0ff71cd803
+10,TPL,619,Status gizi,Dense,1a76c85a46745e0f
+10,PARA,619,Status gizi,Dense,9584a4a6d8dc62f8
+10,TPL,620,Biokimia,Dense,c4fb5a30fb11bc27
+10,PARA,620,Biokimia,Dense,f08f253c7cdc7e27
+10,TPL,621,PES,Dense,dfb582ce0e3cb3b9
+10,PARA,621,PES,Dense,2a623ecbf3dc4a8b
+10,TPL,622,Tujuan diet,Dense,21d56e44bf3ebc09
+10,PARA,622,Tujuan diet,Dense,fd875a569ab32fe6
+10,TPL,623,Prinsip diet,Dense,0475e7e2943eb2e9
+10,PARA,623,Prinsip diet,Dense,8a23be6dac8dd45f
+10,TPL,624,Syarat diet,Dense,bc62016669dd97b0
+10,PARA,624,Syarat diet,Dense,19086f62783f6519
+10,TPL,664,Skrining,Dense,ca0f7f3e708ffaef
+10,PARA,664,Skrining,Dense,0caf8a55fb19e264
+10,TPL,665,Status gizi,Dense,676fabb98b47b503
+10,PARA,665,Status gizi,Dense,c3dc339be5d21edc
+10,TPL,666,Biokimia,Dense,cdd865c39b43b10e
+10,PARA,666,Biokimia,Dense,6d2fe0e788650303
+10,TPL,667,PES,Dense,f5833ff8fc81ca77
+10,PARA,667,PES,Dense,41d029047d1e3ec7
+10,TPL,668,Tujuan diet,Dense,f15e7af41bf49495
+10,PARA,668,Tujuan diet,Dense,8064f691528d1feb
+10,TPL,669,Prinsip diet,Dense,712810017123d949
+10,PARA,669,Prinsip diet,Dense,62fa4063f3833fa9
+10,TPL,670,Syarat diet,Dense,2f0580a2a83115ff
+10,PARA,670,Syarat diet,Dense,41a30200ee60ae33
+10,TPL,671,Pedoman,Dense,d4c7a9fdc388f7d6
+10,PARA,671,Pedoman,Dense,86997a26242a13b4
+10,TPL,757,Skrining,Dense,bd6a77ff43973ba6
+10,PARA,757,Skrining,Dense,750f151ebd8b5914
+10,TPL,758,Status gizi,Dense,df88fc04d8deac73
+10,PARA,758,Status gizi,Dense,b8169e5cb711ba59
+10,TPL,759,Biokimia,Dense,a6a2543241263d0f
+10,PARA,759,Biokimia,Dense,e19b3abde70d1c59
+10,TPL,760,PES,Dense,acb39c8e4410f24b
+10,PARA,760,PES,Dense,5c826c026587524a
+10,TPL,761,Tujuan diet,Dense,353a762ab41f96bc
+10,PARA,761,Tujuan diet,Dense,f3e91e0fb3cbc9b0
+10,TPL,762,Prinsip diet,Dense,2ae8c3e08ef8b7cf
+10,PARA,762,Prinsip diet,Dense,d3b922b78d1a6a1e
+10,TPL,763,Syarat diet,Dense,b9e3e1da9af45b0d
+10,PARA,763,Syarat diet,Dense,9e8cb77786624f7c
+10,TPL,764,Skrining,Dense,b1f28cef7ab11786
+10,PARA,764,Skrining,Dense,582016bcc75ee5b0
+10,TPL,765,Status gizi,Dense,03b7df6204127204
+10,PARA,765,Status gizi,Dense,5dcba153249859e9
+10,TPL,766,Biokimia,Dense,ea72bfb3becd0269
+10,PARA,766,Biokimia,Dense,2b433ea25fe2ed64
+10,TPL,767,PES,Dense,4c030e5ec3606642
+10,PARA,767,PES,Dense,83b86b81256c91d4
+10,TPL,768,Tujuan diet,Dense,d1be41cb01b92087
+10,PARA,768,Tujuan diet,Dense,b879f9b64906c9b2
+10,TPL,769,Prinsip diet,Dense,ddcd3b4c164fa13b
+10,PARA,769,Prinsip diet,Dense,fb00ac68498565d4
+10,TPL,770,Syarat diet,Dense,8a7c52e41096ae36
+10,PARA,770,Syarat diet,Dense,3180e7dd3df2f31c
+10,TPL,778,Skrining,Dense,4cbe8c0cc7eaaf9b
+10,PARA,778,Skrining,Dense,8fd917cbff14796d
+10,TPL,779,Status gizi,Dense,bc642e42a4a67f07
+10,PARA,779,Status gizi,Dense,09136d7d0f73fc52
+10,TPL,780,Biokimia,Dense,3a5903a78d509389
+10,PARA,780,Biokimia,Dense,9d20fb0a1d2d24c7
+10,TPL,781,PES,Dense,b56c10a3023d1f4a
+10,PARA,781,PES,Dense,652ac6f4d8334472
+10,TPL,782,Tujuan diet,Dense,96b610d77ab75006
+10,PARA,782,Tujuan diet,Dense,53653effb8e6476b
+10,TPL,783,Prinsip diet,Dense,46f264a4f4ecc61e
+10,PARA,783,Prinsip diet,Dense,36b77e5c421c0dfa
+10,TPL,784,Syarat diet,Dense,4e2350c831dca88a
+10,PARA,784,Syarat diet,Dense,e9e3a048077a3851
+10,TPL,785,Skrining,Dense,214768786b801c60
+10,PARA,785,Skrining,Dense,cc4e8f87dec56c3e
+10,TPL,786,Status gizi,Dense,b65335b587caa14a
+10,PARA,786,Status gizi,Dense,743fba218c640ce4
+10,TPL,787,Biokimia,Dense,325385cdb7336977
+10,PARA,787,Biokimia,Dense,3d19b1c9f5fe59c5
+10,TPL,788,PES,Dense,0e0018a064bead74
+10,PARA,788,PES,Dense,06712e2c87dde76a
+10,TPL,789,Tujuan diet,Dense,a7ac6e577f5f951e
+10,PARA,789,Tujuan diet,Dense,e69880579ebbe2dd
+10,TPL,790,Prinsip diet,Dense,131e34b4a547c261
+10,PARA,790,Prinsip diet,Dense,7794885c048b1605
+10,TPL,791,Syarat diet,Dense,af2770149b1bef88
+10,PARA,791,Syarat diet,Dense,f771d4deb0d8a388
+10,TPL,792,Pedoman,Dense,726eea6e5f1867d7
+10,PARA,792,Pedoman,Dense,88109ee5a0c6ea14
+10,TPL,821,Skrining,Dense,c22a67257ed7b7e1
+10,PARA,821,Skrining,Dense,40bce7a4dcffbdf0
+10,TPL,822,Status gizi,Dense,f23b0c220c79902f
+10,PARA,822,Status gizi,Dense,61b37700f820bc51
+10,TPL,823,Biokimia,Dense,1139942dd5db80de
+10,PARA,823,Biokimia,Dense,57b402c7bcd77a86
+10,TPL,824,PES,Dense,8367973b0e13945f
+10,PARA,824,PES,Dense,41944176132ee5bd
+10,TPL,825,Tujuan diet,Dense,d36444eaa5df49cb
+10,PARA,825,Tujuan diet,Dense,ceaa3513cb3d087b
+10,TPL,826,Prinsip diet,Dense,e9992ed58c3e1921
+10,PARA,826,Prinsip diet,Dense,bf70264b18fac645
+10,TPL,827,Syarat diet,Dense,df48c3c16ac4dd84
+10,PARA,827,Syarat diet,Dense,828d32cac40d65b8

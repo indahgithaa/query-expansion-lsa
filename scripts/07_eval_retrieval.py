@@ -20,11 +20,11 @@ def load_wide(df: pd.DataFrame) -> pd.DataFrame:
     return wide.sort_values(["seed", "scenario", "qid"]).reset_index(drop=True)
 
 
-def report(wide: pd.DataFrame) -> dict:
+def report(wide: pd.DataFrame, methods=METHODS, pairs=config.PAIRS) -> dict:
     out = {"n_units": len(wide), "overall": {}, "per_scenario": defaultdict(dict), "per_qtype": defaultdict(dict),
            "robustness": {}, "significance": []}
 
-    for m in METHODS:
+    for m in methods:
         out["overall"][m] = aggregate(wide[m])
         for scen in ("TPL", "PARA"):
             out["per_scenario"][scen][m] = aggregate(wide.loc[wide.scenario == scen, m])
@@ -35,10 +35,10 @@ def report(wide: pd.DataFrame) -> dict:
         out["robustness"][m] = {"mrr_tpl": tpl["mrr"], "mrr_para": para["mrr"], "gap": tpl["mrr"] - para["mrr"],
                                 "fail_tpl": tpl["fail_rate"], "fail_para": para["fail_rate"]}
 
-    rr = {m: 1.0 / wide[m].to_numpy(dtype=float) for m in METHODS}
+    rr = {m: 1.0 / wide[m].to_numpy(dtype=float) for m in methods}
     strata = (wide["seed"].astype(str) + "|" + wide["scenario"]).to_numpy()
     tests = []
-    for a, b in config.PAIRS:
+    for a, b in pairs:
         d = rr[a] - rr[b]
         lo, hi = stratified_bootstrap(d, strata)
         tests.append({"pair": f"{a} vs {b}", "delta_mrr": float(d.mean()), "ci95": [lo, hi],

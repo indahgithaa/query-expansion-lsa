@@ -1,0 +1,35 @@
+Faithfulness Dense tersedia: 3444 unit
+== clean_C1: 1894 unit per metode
+   Baseline Faith 0.9626 BERTScore 0.6989 BLEU 0.1390 ROUGE-L 0.2908 tidak-tersedia 0.090
+   RM3      Faith 0.9542 BERTScore 0.6967 BLEU 0.1372 ROUGE-L 0.2874 tidak-tersedia 0.121
+   LSA-QE   Faith 0.9658 BERTScore 0.7007 BLEU 0.1447 ROUGE-L 0.2978 tidak-tersedia 0.089
+   Dense    Faith 0.9570 BERTScore 0.7077 BLEU 0.1627 ROUGE-L 0.3166 tidak-tersedia 0.078
+   [faithfulness] Dense vs Baseline: delta -0.0057 CI [-0.0136, +0.0024] p_Holm 0.744 signifikan False
+   [faithfulness] LSA-QE vs Dense: delta +0.0088 CI [+0.0018, +0.0160] p_Holm 0.55 signifikan False
+   [faithfulness] RM3 vs Dense: delta -0.0028 CI [-0.0115, +0.0059] p_Holm 0.884 signifikan False
+   [bertscore_f1] Dense vs Baseline: delta +0.0088 CI [+0.0058, +0.0118] p_Holm 5.01e-06 signifikan True
+   [bertscore_f1] LSA-QE vs Dense: delta -0.0070 CI [-0.0101, -0.0039] p_Holm 1.83e-05 signifikan True
+   [bertscore_f1] RM3 vs Dense: delta -0.0111 CI [-0.0142, -0.0079] p_Holm 1.01e-09 signifikan True
+   [bleu] Dense vs Baseline: delta +0.0237 CI [+0.0169, +0.0307] p_Holm 1.41e-06 signifikan True
+   [bleu] LSA-QE vs Dense: delta -0.0180 CI [-0.0249, -0.0111] p_Holm 0.000317 signifikan True
+   [bleu] RM3 vs Dense: delta -0.0255 CI [-0.0327, -0.0184] p_Holm 3.15e-07 signifikan True
+   [rouge_l] Dense vs Baseline: delta +0.0257 CI [+0.0169, +0.0348] p_Holm 1.34e-05 signifikan True
+   [rouge_l] LSA-QE vs Dense: delta -0.0188 CI [-0.0277, -0.0098] p_Holm 0.000887 signifikan True
+   [rouge_l] RM3 vs Dense: delta -0.0292 CI [-0.0385, -0.0198] p_Holm 1.57e-05 signifikan True
+== all_units: 3444 unit per metode
+   Baseline Faith 0.9612 BERTScore 0.6984 BLEU 0.1417 ROUGE-L 0.2950 tidak-tersedia 0.093
+   RM3      Faith 0.9542 BERTScore 0.6966 BLEU 0.1391 ROUGE-L 0.2916 tidak-tersedia 0.120
+   LSA-QE   Faith 0.9638 BERTScore 0.7003 BLEU 0.1459 ROUGE-L 0.3003 tidak-tersedia 0.100
+   Dense    Faith 0.9659 BERTScore 0.7072 BLEU 0.1645 ROUGE-L 0.3196 tidak-tersedia 0.080
+   [faithfulness] Dense vs Baseline: delta +0.0047 CI [-0.0013, +0.0106] p_Holm 0.144 signifikan False
+   [faithfulness] LSA-QE vs Dense: delta -0.0023 CI [-0.0076, +0.0030] p_Holm 0.144 signifikan False
+   [faithfulness] RM3 vs Dense: delta -0.0117 CI [-0.0180, -0.0053] p_Holm 0.0076 signifikan True
+   [bertscore_f1] Dense vs Baseline: delta +0.0088 CI [+0.0065, +0.0112] p_Holm 4.1e-12 signifikan True
+   [bertscore_f1] LSA-QE vs Dense: delta -0.0069 CI [-0.0093, -0.0046] p_Holm 5.62e-07 signifikan True
+   [bertscore_f1] RM3 vs Dense: delta -0.0106 CI [-0.0132, -0.0081] p_Holm 6.85e-14 signifikan True
+   [bleu] Dense vs Baseline: delta +0.0229 CI [+0.0175, +0.0284] p_Holm 3.8e-10 signifikan True
+   [bleu] LSA-QE vs Dense: delta -0.0186 CI [-0.0242, -0.0133] p_Holm 2.91e-05 signifikan True
+   [bleu] RM3 vs Dense: delta -0.0254 CI [-0.0313, -0.0196] p_Holm 7.72e-09 signifikan True
+   [rouge_l] Dense vs Baseline: delta +0.0246 CI [+0.0176, +0.0319] p_Holm 1.98e-09 signifikan True
+   [rouge_l] LSA-QE vs Dense: delta -0.0193 CI [-0.0267, -0.0123] p_Holm 0.000176 signifikan True
+   [rouge_l] RM3 vs Dense: delta -0.0280 CI [-0.0358, -0.0206] p_Holm 3.8e-07 signifikan True

@@ -19,16 +19,16 @@ from qe_lsa.pipeline import METHODS
 from qe_lsa.split import split_documents
 
 
-def doc_level(wide: pd.DataFrame) -> dict:
-    rr = wide.assign(**{m: 1.0 / wide[m].astype(float) for m in METHODS})
-    per_doc = rr.groupby("doc_id", sort=True)[list(METHODS)].mean()
+def doc_level(wide: pd.DataFrame, methods=METHODS, pairs=config.PAIRS) -> dict:
+    rr = wide.assign(**{m: 1.0 / wide[m].astype(float) for m in methods})
+    per_doc = rr.groupby("doc_id", sort=True)[list(methods)].mean()
     out = {"n_docs": int(len(per_doc)), "n_units": int(len(wide)),
            "units_per_doc": {"min": int(wide.groupby("doc_id").size().min()),
                              "median": float(wide.groupby("doc_id").size().median()),
                              "max": int(wide.groupby("doc_id").size().max())},
-           "mrr_macro_by_doc": {m: float(per_doc[m].mean()) for m in METHODS}, "significance": []}
+           "mrr_macro_by_doc": {m: float(per_doc[m].mean()) for m in methods}, "significance": []}
     tests = []
-    for a, b in config.PAIRS:
+    for a, b in pairs:
         d = (per_doc[a] - per_doc[b]).to_numpy()
         lo, hi = stratified_bootstrap(d, np.zeros(len(d), dtype=int))
         tests.append({"pair": f"{a} vs {b}", "delta_mrr": float(d.mean()), "ci95": [lo, hi],

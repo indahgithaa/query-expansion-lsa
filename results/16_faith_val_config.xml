@@ -1,0 +1,25 @@
+<View>
+<Header value="Jawaban $answer_id, pernyataan $statement_no dari $n_statements" size="3"/>
+<View style="border:1px solid #c9c9c9; border-radius:6px; padding:12px; margin-bottom:16px; background:#fff8e6">
+<Header value="Pernyataan yang dinilai" size="5"/><Text name="statement" value="$statement"/>
+<Header value="Apakah pernyataan ini didukung oleh konteks di bawah?" size="6"/>
+<Choices name="support" toName="statement" choice="single-radio" showInline="true" required="true"
+ requiredMessage="Penilaian pernyataan belum diisi">
+<Choice value="Didukung konteks"/><Choice value="Tidak didukung konteks"/><Choice value="Tidak dapat dinilai"/>
+</Choices>
+<Header value="Catatan (opsional)" size="6"/>
+<TextArea name="catatan" toName="statement" rows="2" maxSubmissions="1" editable="true"/>
+</View>
+<View style="border:1px solid #c9c9c9; border-radius:6px; padding:12px; margin-bottom:16px; background:#f4f6fb">
+<Header value="Pertanyaan" size="5"/><Text name="question" value="$question"/>
+<Header value="Jawaban sistem (untuk rujukan)" size="5"/><Text name="answer" value="$answer"/>
+</View>
+<View style="border:1px solid #c9c9c9; border-radius:6px; padding:12px; margin-bottom:16px">
+<Header value="Konteks: lima potongan laporan yang diberikan kepada sistem" size="4"/>
+<Header value="[1]" size="6"/><Text name="ctx1" value="$ctx1"/>
+<Header value="[2]" size="6"/><Text name="ctx2" value="$ctx2"/>
+<Header value="[3]" size="6"/><Text name="ctx3" value="$ctx3"/>
+<Header value="[4]" size="6"/><Text name="ctx4" value="$ctx4"/>
+<Header value="[5]" size="6"/><Text name="ctx5" value="$ctx5"/>
+</View>
+</View>

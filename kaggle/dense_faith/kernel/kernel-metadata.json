@@ -1,0 +1,15 @@
+{
+  "id": "indahgithaa/qe-lsa-dense-faithfulness",
+  "title": "qe-lsa-dense-faithfulness",
+  "code_file": "faithfulness_ragas.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "indahgithaa/qe-lsa-dense-faith-inputs"
+  ],
+  "kernel_sources": [],
+  "competition_sources": []
+}

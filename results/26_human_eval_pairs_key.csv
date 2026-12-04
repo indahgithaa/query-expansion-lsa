@@ -1,0 +1,81 @@
+item_id,label,method,pid,pair,seed,scenario,qid,qtype
+S01,A,LSA-QE,061a74f3676fef43,LSA-QE vs Dense,4,TPL,709,Skrining
+S01,B,Dense,d48d6c323941befd,LSA-QE vs Dense,4,TPL,709,Skrining
+S02,A,Baseline,05e6d9504ac5e515,LSA-QE vs Baseline,7,TPL,366,Skrining
+S02,B,LSA-QE,ba089f19117c7b3e,LSA-QE vs Baseline,7,TPL,366,Skrining
+S03,A,Dense,8362322840f60b1b,LSA-QE vs Dense,10,TPL,596,Skrining
+S03,B,LSA-QE,b5f92d13eba5c3c5,LSA-QE vs Dense,10,TPL,596,Skrining
+S04,A,LSA-QE,f17be58794618113,LSA-QE vs Dense,1,PARA,272,Skrining
+S04,B,Dense,6ed4fcec306973e4,LSA-QE vs Dense,1,PARA,272,Skrining
+S05,A,Baseline,a3e7cd2eeec0becd,LSA-QE vs Baseline,5,PARA,7,Skrining
+S05,B,LSA-QE,4bed5fc98f626efb,LSA-QE vs Baseline,5,PARA,7,Skrining
+S06,A,LSA-QE,232a3dc0e9d18ac0,LSA-QE vs Baseline,3,TPL,808,Status gizi
+S06,B,Baseline,8f36792b52f465e2,LSA-QE vs Baseline,3,TPL,808,Status gizi
+S07,A,LSA-QE,5585a9adba43fe32,LSA-QE vs Dense,10,TPL,50,Status gizi
+S07,B,Dense,10e37d6f761c7ae9,LSA-QE vs Dense,10,TPL,50,Status gizi
+S08,A,Baseline,c0610f2a70b1a444,LSA-QE vs Baseline,10,PARA,597,Status gizi
+S08,B,LSA-QE,c87e53bf747e2781,LSA-QE vs Baseline,10,PARA,597,Status gizi
+S09,A,LSA-QE,8c90bb3b35d2120d,LSA-QE vs Dense,6,PARA,112,Status gizi
+S09,B,Dense,ac3931602a0907c6,LSA-QE vs Dense,6,PARA,112,Status gizi
+S10,A,LSA-QE,5befbb6a8cb704e4,LSA-QE vs Baseline,7,PARA,576,Status gizi
+S10,B,Baseline,5818775b499aaddf,LSA-QE vs Baseline,7,PARA,576,Status gizi
+S11,A,LSA-QE,25aaac727c4e1b51,LSA-QE vs Baseline,3,TPL,186,Biokimia
+S11,B,Baseline,24a9de6011b41ad2,LSA-QE vs Baseline,3,TPL,186,Biokimia
+S12,A,Baseline,1eb54ef04e0dfb21,LSA-QE vs Baseline,7,TPL,745,Biokimia
+S12,B,LSA-QE,fe9e882c0d6a6ffb,LSA-QE vs Baseline,7,TPL,745,Biokimia
+S13,A,LSA-QE,2d8cc9ec145137d0,LSA-QE vs Dense,9,TPL,493,Biokimia
+S13,B,Dense,3645fd16e75a2b5c,LSA-QE vs Dense,9,TPL,493,Biokimia
+S14,A,Dense,5ffe8de098d4fdb9,LSA-QE vs Dense,8,PARA,563,Biokimia
+S14,B,LSA-QE,f6596a1c3df40a13,LSA-QE vs Dense,8,PARA,563,Biokimia
+S15,A,Dense,0d4630108102a6d9,LSA-QE vs Dense,9,PARA,486,Biokimia
+S15,B,LSA-QE,863a05c7f8c54301,LSA-QE vs Dense,9,PARA,486,Biokimia
+S16,A,LSA-QE,20b37bb0a4befc43,LSA-QE vs Baseline,6,TPL,17,PES
+S16,B,Baseline,4dc259b23e6d9741,LSA-QE vs Baseline,6,TPL,17,PES
+S17,A,Dense,19f364478ba52fe6,LSA-QE vs Dense,3,TPL,187,PES
+S17,B,LSA-QE,3f7e1cc7acb5b164,LSA-QE vs Dense,3,TPL,187,PES
+S18,A,Baseline,3a5e0ae5c148f1b0,LSA-QE vs Baseline,2,PARA,900,PES
+S18,B,LSA-QE,f1ef20a3fdc183e7,LSA-QE vs Baseline,2,PARA,900,PES
+S19,A,LSA-QE,66bfa67d019a8d44,LSA-QE vs Dense,2,PARA,223,PES
+S19,B,Dense,056cac268d1f08e3,LSA-QE vs Dense,2,PARA,223,PES
+S20,A,LSA-QE,f2df008f1699db1d,LSA-QE vs Dense,8,PARA,289,PES
+S20,B,Dense,1b81437218053852,LSA-QE vs Dense,8,PARA,289,PES
+S21,A,LSA-QE,d684e2949ad1d895,LSA-QE vs Baseline,8,TPL,87,Tujuan diet
+S21,B,Baseline,7e830994bd49d31b,LSA-QE vs Baseline,8,TPL,87,Tujuan diet
+S22,A,LSA-QE,6abb802b96a3f1d4,LSA-QE vs Dense,10,TPL,565,Tujuan diet
+S22,B,Dense,e55d1d8d08a77ba5,LSA-QE vs Dense,10,TPL,565,Tujuan diet
+S23,A,Dense,b1e63668ab94b556,LSA-QE vs Dense,4,TPL,143,Tujuan diet
+S23,B,LSA-QE,870729322138ceb4,LSA-QE vs Dense,4,TPL,143,Tujuan diet
+S24,A,LSA-QE,552a08f3bc491adc,LSA-QE vs Baseline,5,PARA,166,Tujuan diet
+S24,B,Baseline,7db549aa7f7b95ea,LSA-QE vs Baseline,5,PARA,166,Tujuan diet
+S25,A,Baseline,62f1fde5c60cf011,LSA-QE vs Baseline,7,PARA,180,Tujuan diet
+S25,B,LSA-QE,0bd7da3936326e68,LSA-QE vs Baseline,7,PARA,180,Tujuan diet
+S26,A,LSA-QE,7d3ba729f5418532,LSA-QE vs Baseline,3,TPL,269,Prinsip diet
+S26,B,Baseline,8f92976204eeccab,LSA-QE vs Baseline,3,TPL,269,Prinsip diet
+S27,A,LSA-QE,224dcacfab8ad3a7,LSA-QE vs Baseline,7,TPL,371,Prinsip diet
+S27,B,Baseline,c957da133fb05775,LSA-QE vs Baseline,7,TPL,371,Prinsip diet
+S28,A,Dense,0071a1b2ba617967,LSA-QE vs Dense,5,PARA,211,Prinsip diet
+S28,B,LSA-QE,55c11ccfd7e8a665,LSA-QE vs Dense,5,PARA,211,Prinsip diet
+S29,A,Dense,8a02493cbe73f3eb,LSA-QE vs Dense,3,PARA,357,Prinsip diet
+S29,B,LSA-QE,3332fcbbd63c575d,LSA-QE vs Dense,3,PARA,357,Prinsip diet
+S30,A,Dense,1bc3921db83240f0,LSA-QE vs Dense,10,PARA,255,Prinsip diet
+S30,B,LSA-QE,facfd4e2b1c1b264,LSA-QE vs Dense,10,PARA,255,Prinsip diet
+S31,A,LSA-QE,4fd35ea204cf2a74,LSA-QE vs Dense,3,TPL,670,Syarat diet
+S31,B,Dense,2f0580a2a83115ff,LSA-QE vs Dense,3,TPL,670,Syarat diet
+S32,A,Dense,08674d6ee95458e3,LSA-QE vs Dense,4,TPL,678,Syarat diet
+S32,B,LSA-QE,8b9687f7de4fe754,LSA-QE vs Dense,4,TPL,678,Syarat diet
+S33,A,LSA-QE,8fd136770e823876,LSA-QE vs Baseline,8,TPL,742,Syarat diet
+S33,B,Baseline,50c967eb3e447a85,LSA-QE vs Baseline,8,TPL,742,Syarat diet
+S34,A,Baseline,9e9f45d9a654af5b,LSA-QE vs Baseline,2,PARA,69,Syarat diet
+S34,B,LSA-QE,b1369089d61882c4,LSA-QE vs Baseline,2,PARA,69,Syarat diet
+S35,A,Baseline,3bf56b062bdfdbf7,LSA-QE vs Baseline,9,PARA,749,Syarat diet
+S35,B,LSA-QE,b68c297b98400445,LSA-QE vs Baseline,9,PARA,749,Syarat diet
+S36,A,LSA-QE,d30eeb6d635ef275,LSA-QE vs Baseline,10,TPL,153,Pedoman
+S36,B,Baseline,8f7cf978da0d52b3,LSA-QE vs Baseline,10,TPL,153,Pedoman
+S37,A,LSA-QE,4ef6d22460c70f7d,LSA-QE vs Dense,3,TPL,205,Pedoman
+S37,B,Dense,f063bc5d6de3a838,LSA-QE vs Dense,3,TPL,205,Pedoman
+S38,A,Baseline,33add0f470efa931,LSA-QE vs Baseline,6,PARA,792,Pedoman
+S38,B,LSA-QE,b01245b25c03e20a,LSA-QE vs Baseline,6,PARA,792,Pedoman
+S39,A,Baseline,e56514513c6a4bd9,LSA-QE vs Baseline,8,PARA,694,Pedoman
+S39,B,LSA-QE,dd864bde24fb96a8,LSA-QE vs Baseline,8,PARA,694,Pedoman
+S40,A,Dense,4cba07bea24299a3,LSA-QE vs Dense,9,PARA,647,Pedoman
+S40,B,LSA-QE,b88aab28687a1260,LSA-QE vs Dense,9,PARA,647,Pedoman

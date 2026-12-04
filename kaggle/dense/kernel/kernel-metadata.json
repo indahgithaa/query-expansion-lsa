@@ -1,0 +1,15 @@
+{
+  "id": "indahgithaa/qe-lsa-dense-embed",
+  "title": "qe-lsa-dense-embed",
+  "code_file": "dense_embed.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "indahgithaa/qe-lsa-dense-inputs"
+  ],
+  "kernel_sources": [],
+  "competition_sources": []
+}

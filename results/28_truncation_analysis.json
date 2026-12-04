@@ -1,0 +1,118 @@
+{
+  "n_embedded_chunks": 12953,
+  "n_truncated_embedded": 337,
+  "kaggle_n_truncated": 337,
+  "max_tokens_embedded": 656,
+  "clean_C1": {
+    "groups": {
+      "acuan_terpotong": {
+        "n_units": 0,
+        "n_ref_chunks": 0,
+        "mrr": {
+          "Baseline": null,
+          "RM3": null,
+          "LSA-QE": null,
+          "Dense": null
+        }
+      },
+      "acuan_tidak_terpotong": {
+        "n_units": 1894,
+        "n_ref_chunks": 353,
+        "mrr": {
+          "Baseline": 0.2827951119937147,
+          "RM3": 0.2801396841750216,
+          "LSA-QE": 0.31239033415093487,
+          "Dense": 0.31296642934947705
+        }
+      }
+    },
+    "tests": [
+      {
+        "group": "acuan_tidak_terpotong",
+        "pair": "LSA-QE vs Dense",
+        "n": 1894,
+        "delta_mrr": -0.0005760951985422401,
+        "ci95": [
+          -0.016607257798449553,
+          0.01556601062640649
+        ],
+        "wins": 856,
+        "losses": 802,
+        "ties": 236,
+        "n_nonzero": 1658,
+        "w_plus": 704871.0,
+        "w_minus": 670440.0,
+        "statistic": 670440.0,
+        "p": 0.3772384296555683,
+        "p_holm": 0.3772384296555683,
+        "significant": false
+      }
+    ]
+  },
+  "all_units": {
+    "groups": {
+      "acuan_terpotong": {
+        "n_units": 2,
+        "n_ref_chunks": 1,
+        "mrr": {
+          "Baseline": 0.04904306220095694,
+          "RM3": 0.26666666666666666,
+          "LSA-QE": 0.075,
+          "Dense": 0.04096989966555184
+        }
+      },
+      "acuan_tidak_terpotong": {
+        "n_units": 3442,
+        "n_ref_chunks": 677,
+        "mrr": {
+          "Baseline": 0.2764049907365199,
+          "RM3": 0.28058356478431457,
+          "LSA-QE": 0.31071359900424084,
+          "Dense": 0.30588434027343353
+        }
+      }
+    },
+    "tests": [
+      {
+        "group": "acuan_terpotong",
+        "pair": "LSA-QE vs Dense",
+        "n": 2,
+        "delta_mrr": 0.03403010033444816,
+        "ci95": [
+          0.03403010033444816,
+          0.03403010033444816
+        ],
+        "wins": 2,
+        "losses": 0,
+        "ties": 0,
+        "n_nonzero": 2,
+        "w_plus": 3.0,
+        "w_minus": 0.0,
+        "statistic": 0.0,
+        "p": 0.5,
+        "p_holm": 0.5,
+        "significant": false
+      },
+      {
+        "group": "acuan_tidak_terpotong",
+        "pair": "LSA-QE vs Dense",
+        "n": 3442,
+        "delta_mrr": 0.004829258730807372,
+        "ci95": [
+          -0.007082098360905351,
+          0.016835765875651356
+        ],
+        "wins": 1612,
+        "losses": 1452,
+        "ties": 378,
+        "n_nonzero": 3064,
+        "w_plus": 2450282.0,
+        "w_minus": 2245298.0,
+        "statistic": 2245298.0,
+        "p": 0.0363519347447603,
+        "p_holm": 0.0727038694895206,
+        "significant": false
+      }
+    ]
+  }
+}

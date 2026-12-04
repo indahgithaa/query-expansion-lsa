@@ -1,0 +1,16 @@
+{
+  "n_pids": 2247,
+  "bertscore_hash": "bert-base-multilingual-cased_L9_no-idf_version=0.3.12(hug_trans=5.17.0)",
+  "bertscore_seconds": 594.5,
+  "n_texts_truncated_512": 135,
+  "check_vs_09": {
+    "n_pids": 20,
+    "max_abs_diff": 1.7881393432617188e-07
+  },
+  "versions": {
+    "bert-score": "0.3.13",
+    "sacrebleu": "2.6.0",
+    "torch": "2.14.0",
+    "transformers": "5.17.0"
+  }
+}

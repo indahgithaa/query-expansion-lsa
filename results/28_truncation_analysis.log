@@ -1,0 +1,11 @@
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (564 > 512). Running this sequence through the model will result in indexing errors
+chunk di-embed: 12953, terpotong 337 (Kaggle 337), token maks 656
+== clean_C1
+   acuan_terpotong: 0 unit, 0 chunk acuan, MRR Baseline -, RM3 -, LSA-QE -, Dense -
+   acuan_tidak_terpotong: 1894 unit, 353 chunk acuan, MRR Baseline 0.2828, RM3 0.2801, LSA-QE 0.3124, Dense 0.3130
+   [acuan_tidak_terpotong] LSA-QE vs Dense: delta -0.0006 CI [-0.0166, +0.0156] menang/kalah/seri 856/802/236 p_Holm 0.377 signifikan False
+== all_units
+   acuan_terpotong: 2 unit, 1 chunk acuan, MRR Baseline 0.0490, RM3 0.2667, LSA-QE 0.0750, Dense 0.0410
+   acuan_tidak_terpotong: 3442 unit, 677 chunk acuan, MRR Baseline 0.2764, RM3 0.2806, LSA-QE 0.3107, Dense 0.3059
+   [acuan_terpotong] LSA-QE vs Dense: delta +0.0340 CI [+0.0340, +0.0340] menang/kalah/seri 2/0/0 p_Holm 0.5 signifikan False
+   [acuan_tidak_terpotong] LSA-QE vs Dense: delta +0.0048 CI [-0.0071, +0.0168] menang/kalah/seri 1612/1452/378 p_Holm 0.0727 signifikan False
