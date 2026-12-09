@@ -170,24 +170,20 @@ F_BERT = 2 x 0,5791 x 0,7257 / (0,5791 + 0,7257) = **0,6442** (file hasil: 0,644
 
 ## Faithfulness
 
-Langkah 1 dan 2 dikerjakan juri LLM (Qwen3.8-27B INT4, RAGAS 0.4.3): jawaban dipecah menjadi pernyataan, lalu setiap pernyataan diberi vonis 1 (didukung lima chunk konteks) atau 0. Keluaran juri berbahasa Inggris; terjemahan di bawah dibuat penulis.
+Langkah 1 dan 2 dikerjakan juri LLM (Claude Haiku 5.5, prompt RAGAS 0.4.3): jawaban dipecah menjadi 2 pernyataan, lalu setiap pernyataan diberi vonis 1 (didukung lima chunk konteks) atau 0. Pernyataan dikutip apa adanya dari keluaran juri.
 
-| No | Pernyataan (terjemahan) | Pernyataan asli | Vonis |
-|---|---|---|---|
-| 1 | Metode skrining status gizi yang direkomendasikan dalam konteks adalah StrongKidz. | The recommended nutritional status screening method in the given context is StrongKidz. | 0 |
-| 2 | StrongKidz digunakan sebagai alat skrining utama untuk anak di rumah sakit. | StrongKidz is used as the primary screening tool for children in hospitals. | 1 |
-| 3 | Paediatrics Yorkhill Malnutrition Score (PYMS) digunakan sebagai alat pembanding skrining status gizi. | The Paediatrics Yorkhill Malnutrition Score (PYMS) is used as a comparison tool for nutritional status screening. | 1 |
+| No | Pernyataan | Vonis |
+|---|---|---|
+| 1 | Metode skrining status gizi yang digunakan adalah StrongKidz sebagai alat skrining utama untuk anak di rumah sakit. | 1 |
+| 2 | Metode skrining status gizi yang digunakan adalah Paediatrics Yorkhill Malnutrition Score (PYMS) sebagai pembanding. | 1 |
 
-Faithfulness = pernyataan didukung / seluruh pernyataan = 2/3 = **0,6667**
+Faithfulness = pernyataan didukung / seluruh pernyataan = 2/2 = **1,0000** (file hasil: 1,0000).
 
-Alasan juri untuk pernyataan bervonis 0 (dikutip apa adanya):
-
-> The context states that screening is performed using two tools: StrongKidz and PYMS. It notes that StrongKidz has 100% sensitivity but very low specificity (7.7%), while PYMS has high sensitivity (95.32%) and higher specificity (76.92%). The text also mentions that PYMS is considered practical and does not produce many false positives. While StrongKidz is used, the text does not explicitly state it is the single 'recommended' method over PYMS; rather, both are used, with PYMS often highlighted for its better balance of metrics in the discussion of validity and false positives. However, looking closely at the sentence 'StrongKidz merupakan alat skrining yang valid untuk skrining risiko gizi pada anak-anak yang dirawat di rumah sakit' (StrongKidz is a valid screening tool...), it is presented as a valid tool. But is it *the* recommended one? The text presents both. More importantly, the statement implies a singular recommendation. The text says 'dilakukan screening menggunakan 2 screening tools' (screening is done using 2 screening tools). It does not single out StrongKidz as the primary recommendation over PYMS, especially given the criticism of StrongKidz's low specificity and high false negatives in the comparison with Lestari (2017). Therefore, stating it is *the* recommended method is an overgeneralization or misinterpretation of the comparative analysis.
 
 ## Rekapitulasi ketiga metode pada unit yang sama
 
 | Metode | Peringkat chunk acuan | Faithfulness | BERTScore F1 | BLEU | ROUGE-L |
 |---|---|---|---|---|---|
-| Baseline | 20 | 0,6667 | 0,6410 | 0,0172 | 0,1333 |
+| Baseline | 20 | 1,0000 | 0,6410 | 0,0172 | 0,1333 |
 | RM3 | 3 | 1,0000 | 0,6425 | 0,0267 | 0,1250 |
-| LSA-QE | 1 | 0,6667 | 0,6442 | 0,0153 | 0,1212 |
+| LSA-QE | 1 | 1,0000 | 0,6442 | 0,0153 | 0,1212 |
