@@ -4,9 +4,12 @@ Setiap soal: satu pertanyaan, satu jawaban acuan, dua jawaban sistem A/B sesuai 
 results/25_human_eval_pairs.csv (LSA-QE dan BM25 atau Dense). Per jawaban: Kebenaran (1-5), Kelengkapan (1-5),
 Keamanan Klinis; per soal: preferensi A lebih baik / B lebih baik / Sama. Pertanyaan dan jawaban acuan sama dengan
 results/11_human_eval_items.csv; tanda markdown "**" dihapus dari jawaban seperti pada scripts/11_human_eval_sample.py.
+Setiap soal juga menampilkan rincian kasus (kode laporan, diagnosis medis, dan data antropometri dari dataset QA) agar
+soal dengan kalimat pertanyaan yang sama dapat dibedakan. Konteks hasil retrieval tidak ditampilkan karena berbeda
+antara A dan B.
 
 Masukan : results/25_human_eval_pairs.csv, results/11_human_eval_items.csv, results/11_human_eval_key.csv,
-          results/22_dense_prompt_map.csv, results/generation/{answers,dense_answers}.jsonl
+          results/22_dense_prompt_map.csv, results/generation/{answers,dense_answers}.jsonl, dataset QA
 Keluaran: results/26_human_eval_pairs_tasks.json        (40 task, diunggah ke Label Studio)
           results/26_human_eval_pairs_config.xml        (Settings > Labeling Interface > Code)
           results/26_human_eval_pairs_instructions.html (Settings > Annotation > Labeling Instructions)
@@ -19,6 +22,7 @@ from xml.sax.saxutils import escape
 import pandas as pd
 
 from qe_lsa import config
+from qe_lsa.data import load_corpus
 
 LABELS = "AB"
 PREFS = ["A lebih baik", "B lebih baik", "Sama"]
@@ -56,6 +60,7 @@ def build_config():
     parts = ['<View>',
              '<Header value="Soal $item_id ($qtype)" size="3"/>',
              f'<View style="{BOX}; background:#f4f6fb">',
+             '<Header value="Rincian kasus" size="5"/><Text name="case" value="$case"/>',
              '<Header value="Pertanyaan" size="5"/><Text name="question" value="$question"/>',
              '<Header value="Jawaban acuan (dari laporan asuhan gizi)" size="5"/>'
              '<Text name="reference" value="$reference"/>',
@@ -88,7 +93,9 @@ def build_instructions():
 jawaban sistem berlabel A dan B. Kedua jawaban berasal dari dua variasi sistem yang berbeda. Variasi yang
 dibandingkan dan urutannya diacak per soal, sehingga label tidak menunjukkan variasi tertentu.</p>
 <ol>
-<li>Baca pertanyaan dan jawaban acuan, lalu nilai jawaban A dan B satu per satu.</li>
+<li>Baca rincian kasus, pertanyaan, dan jawaban acuan, lalu nilai jawaban A dan B satu per satu.</li>
+<li>Beberapa soal memiliki kalimat pertanyaan yang sama karena berasal dari pasien yang berbeda. Nilai setiap soal
+berdasarkan rincian kasus dan jawaban acuan pada soal tersebut.</li>
 <li>Setelah itu, pilih jawaban yang secara keseluruhan lebih baik pada bagian Perbandingan, kemudian klik Submit.</li>
 <li>Jawaban acuan menjadi patokan utama. Informasi tambahan yang benar secara klinis tetapi tidak ada di jawaban
 acuan tidak mengurangi nilai Kebenaran.</li>
@@ -106,8 +113,24 @@ def jsonl(path):
     return [json.loads(l) for l in path.open(encoding="utf-8")]
 
 
+def case_details() -> dict[int, str]:
+    """qid -> teks rincian kasus: kode laporan, diagnosis medis, dan data antropometri."""
+    doc_of = {qa.qid: qa.doc_id for qa in load_corpus().qas}
+    raw = {int(r["id"]): r for r in json.loads(config.QA_PATH.read_text(encoding="utf-8"))}
+    out = {}
+    for qid, doc_id in doc_of.items():
+        r = raw[int(qid)]
+        clean = {k: r[k].replace("⁠", "").replace("\r\n", "\n").strip() or "-"
+                 for k in ("medical_diagnosis", "anthropometric_assessment")}
+        out[int(qid)] = (f"Kasus {doc_id}\n"
+                         f"Diagnosis medis: {clean['medical_diagnosis']}\n"
+                         f"Antropometri: {clean['anthropometric_assessment']}")
+    return out
+
+
 def main():
     R, G = config.RESULTS_DIR, config.RESULTS_DIR / "generation"
+    cases = case_details()
     pairs = pd.read_csv(R / "25_human_eval_pairs.csv")
     items = pd.read_csv(R / "11_human_eval_items.csv").drop_duplicates("item_id").set_index("item_id")
     key11 = pd.read_csv(R / "11_human_eval_key.csv", dtype={"pid": str})
@@ -123,7 +146,8 @@ def main():
     tasks, key = [], []
     for r in pairs.sort_values("item_id").itertuples():
         it = items.loc[r.item_id]
-        data = {"item_id": r.item_id, "qtype": r.qtype, "question": it.question, "reference": it.reference}
+        data = {"item_id": r.item_id, "qtype": r.qtype, "case": cases[int(r.qid)], "question": it.question,
+                "reference": it.reference.replace("\r\n", "\n")}
         for lab, meth in zip(LABELS, (r.method_A, r.method_B)):
             pid = pid_of[(r.item_id, meth)]
             data[f"answer_{lab.lower()}"] = answers[pid]

@@ -65,98 +65,119 @@ unit per seed: {1: 218, 2: 190, 3: 236, 4: 232, 5: 176, 6: 184, 7: 170, 8: 142, 
  "answers_overall": {
   "Baseline": {
    "n_units": 1894,
-   "faithfulness": 0.9626497586153723,
-   "faithfulness_n": 1894,
+   "faithfulness": 0.9356876055183989,
+   "faithfulness_n": 1837,
    "bertscore_f1": 0.6989190401912617,
    "bertscore_f1_n": 1894,
    "bleu": 0.1389733406671482,
    "bleu_n": 1894,
    "rouge_l": 0.2908481417179095,
    "rouge_l_n": 1894,
-   "abstain_rate": 0.09028511087645195
+   "faithfulness_incl_abstain": 0.9075280524484156,
+   "faithfulness_incl_abstain_n": 1894,
+   "faithfulness_qwen": 0.9682953961989739,
+   "faithfulness_qwen_n": 1837,
+   "faithfulness_qwen_incl_abstain": 0.9626497586153723,
+   "faithfulness_qwen_incl_abstain_n": 1894,
+   "abstain_rate": 0.09028511087645195,
+   "abstain_only_n": 57
   },
   "RM3": {
    "n_units": 1894,
-   "faithfulness": 0.9542460232645031,
-   "faithfulness_n": 1890,
+   "faithfulness": 0.9332025174000498,
+   "faithfulness_n": 1806,
    "bertscore_f1": 0.6966642758158973,
    "bertscore_f1_n": 1894,
    "bleu": 0.1371513408344963,
    "bleu_n": 1894,
    "rouge_l": 0.2873606289386746,
    "rouge_l_n": 1894,
-   "abstain_rate": 0.12143611404435058
+   "faithfulness_incl_abstain": 0.8898435831174709,
+   "faithfulness_incl_abstain_n": 1894,
+   "faithfulness_qwen": 0.9653301797835243,
+   "faithfulness_qwen_n": 1802,
+   "faithfulness_qwen_incl_abstain": 0.9542460232645031,
+   "faithfulness_qwen_incl_abstain_n": 1890,
+   "abstain_rate": 0.12143611404435058,
+   "abstain_only_n": 88
   },
   "LSA-QE": {
    "n_units": 1894,
-   "faithfulness": 0.9657894220918742,
-   "faithfulness_n": 1894,
+   "faithfulness": 0.9361378553875986,
+   "faithfulness_n": 1834,
    "bertscore_f1": 0.7007428597434647,
    "bertscore_f1_n": 1894,
    "bleu": 0.14470955417409403,
    "bleu_n": 1894,
    "rouge_l": 0.29782038038240155,
    "rouge_l_n": 1894,
-   "abstain_rate": 0.08870116156282999
+   "faithfulness_incl_abstain": 0.9064819571176642,
+   "faithfulness_incl_abstain_n": 1894,
+   "faithfulness_qwen": 0.966305978976014,
+   "faithfulness_qwen_n": 1834,
+   "faithfulness_qwen_incl_abstain": 0.9657894220918742,
+   "faithfulness_qwen_incl_abstain_n": 1894,
+   "abstain_rate": 0.08870116156282999,
+   "abstain_only_n": 60
   }
  },
  "answers_significance": {
   "faithfulness": [
    {
     "pair": "RM3 vs Baseline",
-    "n": 1890,
-    "delta": -0.0084208873171547,
+    "n": 1794,
+    "delta": -0.0031648373724318013,
     "ci95": [
-     -0.015752556522683737,
-     -0.0010488895344908638
+     -0.01083906931402415,
+     0.004431285702740624
     ],
-    "wins": 203,
-    "losses": 215,
-    "ties": 1472,
-    "n_nonzero": 418,
-    "w_plus": 39865.5,
-    "w_minus": 47705.5,
-    "statistic": 39865.5,
-    "p": 0.11255093488366053,
-    "p_holm": 0.3376528046509816,
+    "wins": 303,
+    "losses": 284,
+    "ties": 1207,
+    "n_nonzero": 587,
+    "w_plus": 85248.5,
+    "w_minus": 87329.5,
+    "statistic": 85248.5,
+    "p": 0.8001373450320948,
+    "p_holm": 1.0,
     "significant": false
    },
    {
     "pair": "LSA-QE vs Baseline",
-    "n": 1894,
-    "delta": 0.0031396634765018783,
+    "n": 1818,
+    "delta": 6.223316171692952e-05,
     "ci95": [
-     -0.003612396251915934,
-     0.009999733930291866
+     -0.007894553914513464,
+     0.007840576090002464
     ],
-    "wins": 212,
-    "losses": 215,
-    "ties": 1467,
-    "n_nonzero": 427,
-    "w_plus": 46492.5,
-    "w_minus": 44885.5,
-    "statistic": 44885.5,
-    "p": 0.7527540354083327,
-    "p_holm": 0.7527540354083327,
+    "wins": 338,
+    "losses": 314,
+    "ties": 1166,
+    "n_nonzero": 652,
+    "w_plus": 107352.5,
+    "w_minus": 105525.5,
+    "statistic": 105525.5,
+    "p": 0.8493805487028268,
+    "p_holm": 1.0,
     "significant": false
    },
    {
     "pair": "LSA-QE vs RM3",
-    "n": 1890,
-    "delta": 0.011647362330916452,
+    "n": 1787,
+    "delta": 0.003117040326489624,
     "ci95": [
-     0.00397441036024483,
-     0.01917001684161709
+     -0.005367048000790448,
+     0.01182362567017599
     ],
-    "wins": 231,
-    "losses": 219,
-    "ties": 1440,
-    "n_nonzero": 450,
-    "w_plus": 54794.5,
-    "w_minus": 46680.5,
-    "statistic": 46680.5,
-    "p": 0.14151221626925867,
-    "p_holm": 0.3376528046509816,
+    "wins": 329,
+    "losses": 353,
+    "ties": 1105,
+    "n_nonzero": 682,
+    "w_plus": 117118.0,
+    "w_minus": 115785.0,
+    "statistic": 115785.0,
+    "p": 0.8969448784514058,
+    "p_holm": 1.0,
     "significant": false
    }
   ],
@@ -334,6 +355,183 @@ unit per seed: {1: 218, 2: 190, 3: 236, 4: 232, 5: 176, 6: 184, 7: 170, 8: 142, 
     "statistic": 551167.5,
     "p": 0.3590871660591366,
     "p_holm": 0.7181743321182732,
+    "significant": false
+   }
+  ],
+  "faithfulness_incl_abstain": [
+   {
+    "pair": "RM3 vs Baseline",
+    "n": 1894,
+    "delta": -0.017684469330944728,
+    "ci95": [
+     -0.02717042038990714,
+     -0.00823043224177623
+    ],
+    "wins": 314,
+    "losses": 327,
+    "ties": 1253,
+    "n_nonzero": 641,
+    "w_plus": 91878.5,
+    "w_minus": 113882.5,
+    "statistic": 91878.5,
+    "p": 0.01897051037523983,
+    "p_holm": 0.05691153112571949,
+    "significant": false
+   },
+   {
+    "pair": "LSA-QE vs Baseline",
+    "n": 1894,
+    "delta": -0.0010460953307513546,
+    "ci95": [
+     -0.010320179004407822,
+     0.008319195231062653
+    ],
+    "wins": 354,
+    "losses": 333,
+    "ties": 1207,
+    "n_nonzero": 687,
+    "w_plus": 118092.0,
+    "w_minus": 118236.0,
+    "statistic": 118092.0,
+    "p": 0.9889580648609643,
+    "p_holm": 0.9889580648609643,
+    "significant": false
+   },
+   {
+    "pair": "LSA-QE vs RM3",
+    "n": 1894,
+    "delta": 0.016638374000193374,
+    "ci95": [
+     0.005694858926030795,
+     0.02763861292017329
+    ],
+    "wins": 376,
+    "losses": 372,
+    "ties": 1146,
+    "n_nonzero": 748,
+    "w_plus": 150852.0,
+    "w_minus": 129274.0,
+    "statistic": 129274.0,
+    "p": 0.06792554713660261,
+    "p_holm": 0.13585109427320521,
+    "significant": false
+   }
+  ],
+  "faithfulness_qwen": [
+   {
+    "pair": "RM3 vs Baseline",
+    "n": 1790,
+    "delta": -0.0037831431484757505,
+    "ci95": [
+     -0.010081893361515246,
+     0.002517135350964934
+    ],
+    "wins": 192,
+    "losses": 195,
+    "ties": 1403,
+    "n_nonzero": 387,
+    "w_plus": 35838.5,
+    "w_minus": 39239.5,
+    "statistic": 35838.5,
+    "p": 0.43975977411005573,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "pair": "LSA-QE vs Baseline",
+    "n": 1818,
+    "delta": -0.0009252193641786969,
+    "ci95": [
+     -0.007137118075752477,
+     0.005205842300687101
+    ],
+    "wins": 198,
+    "losses": 213,
+    "ties": 1407,
+    "n_nonzero": 411,
+    "w_plus": 41130.5,
+    "w_minus": 43535.5,
+    "statistic": 41130.5,
+    "p": 0.6176335548624531,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "pair": "LSA-QE vs RM3",
+    "n": 1783,
+    "delta": 0.002319093312877548,
+    "ci95": [
+     -0.0040324287032601006,
+     0.008927407019884268
+    ],
+    "wins": 208,
+    "losses": 214,
+    "ties": 1361,
+    "n_nonzero": 422,
+    "w_plus": 44609.0,
+    "w_minus": 44644.0,
+    "statistic": 44609.0,
+    "p": 0.9944289213873111,
+    "p_holm": 1.0,
+    "significant": false
+   }
+  ],
+  "faithfulness_qwen_incl_abstain": [
+   {
+    "pair": "RM3 vs Baseline",
+    "n": 1890,
+    "delta": -0.0084208873171547,
+    "ci95": [
+     -0.015752556522683737,
+     -0.0010488895344908638
+    ],
+    "wins": 203,
+    "losses": 215,
+    "ties": 1472,
+    "n_nonzero": 418,
+    "w_plus": 39865.5,
+    "w_minus": 47705.5,
+    "statistic": 39865.5,
+    "p": 0.11255093488366053,
+    "p_holm": 0.3376528046509816,
+    "significant": false
+   },
+   {
+    "pair": "LSA-QE vs Baseline",
+    "n": 1894,
+    "delta": 0.0031396634765018783,
+    "ci95": [
+     -0.003612396251915934,
+     0.009999733930291866
+    ],
+    "wins": 212,
+    "losses": 215,
+    "ties": 1467,
+    "n_nonzero": 427,
+    "w_plus": 46492.5,
+    "w_minus": 44885.5,
+    "statistic": 44885.5,
+    "p": 0.7527540354083327,
+    "p_holm": 0.7527540354083327,
+    "significant": false
+   },
+   {
+    "pair": "LSA-QE vs RM3",
+    "n": 1890,
+    "delta": 0.011647362330916452,
+    "ci95": [
+     0.00397441036024483,
+     0.01917001684161709
+    ],
+    "wins": 231,
+    "losses": 219,
+    "ties": 1440,
+    "n_nonzero": 450,
+    "w_plus": 54794.5,
+    "w_minus": 46680.5,
+    "statistic": 46680.5,
+    "p": 0.14151221626925867,
+    "p_holm": 0.3376528046509816,
     "significant": false
    }
   ]

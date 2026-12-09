@@ -47,6 +47,7 @@ def main():
     ans = _script("10_eval_answers")
     df = ans.load().merge(clean_units[keys], on=keys, how="inner")
     out["answers"] = ans.report(df)
+    out["answers"]["judge_agreement"] = ans.judge_agreement(df)
 
     path = config.RESULTS_DIR / "13_clean_subset.json"
     path.write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")

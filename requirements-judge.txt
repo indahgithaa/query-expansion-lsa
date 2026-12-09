@@ -1,0 +1,5 @@
+# Python 3.12.10 (venv .venv-judge) — hanya untuk juri Faithfulness Claude (scripts/29_claude_faithfulness.py)
+# ragas dipasang dengan --no-deps: hanya modul prompt Faithfulness yang dimuat
+anthropic==2.18.0
+pydantic==2.14.4
+ragas==0.4.3

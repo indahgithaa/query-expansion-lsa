@@ -1,0 +1,16 @@
+{
+  "anthropic": "2.18.0",
+  "ragas": "0.4.3",
+  "pydantic": "2.14.4",
+  "python": "3.12.10",
+  "model": "claude-haiku-5-5",
+  "resolved_models": [
+    "claude-haiku-5-5"
+  ],
+  "effort": "medium",
+  "thinking": "disabled",
+  "max_tokens": 8192,
+  "temperature": "tidak dikirim (bawaan)",
+  "concurrency": 16,
+  "written_utc": "2026-12-09T08:15:02+00:00"
+}

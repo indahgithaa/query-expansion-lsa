@@ -14,3 +14,4 @@ kaggle/dense_gen/out_*/
 kaggle/dense_faith/input/faith_inputs.jsonl
 kaggle/dense_faith/input/faithfulness.jsonl
 kaggle/dense_faith/out_*/
+.venv-judge/

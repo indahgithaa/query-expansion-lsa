@@ -390,116 +390,179 @@
     "overall": {
       "Baseline": {
         "n_units": 1894,
-        "faithfulness": 0.9626497586153723,
-        "faithfulness_n": 1894,
+        "faithfulness": 0.9356876055183989,
+        "faithfulness_n": 1837,
         "bertscore_f1": 0.6989190401912617,
         "bertscore_f1_n": 1894,
         "bleu": 0.1389733406671482,
         "bleu_n": 1894,
         "rouge_l": 0.2908481417179095,
         "rouge_l_n": 1894,
-        "abstain_rate": 0.09028511087645195
+        "faithfulness_incl_abstain": 0.9075280524484156,
+        "faithfulness_incl_abstain_n": 1894,
+        "faithfulness_qwen": 0.9682953961989739,
+        "faithfulness_qwen_n": 1837,
+        "faithfulness_qwen_incl_abstain": 0.9626497586153723,
+        "faithfulness_qwen_incl_abstain_n": 1894,
+        "abstain_rate": 0.09028511087645195,
+        "abstain_only_n": 57
       },
       "RM3": {
         "n_units": 1894,
-        "faithfulness": 0.9542460232645031,
-        "faithfulness_n": 1890,
+        "faithfulness": 0.9332025174000498,
+        "faithfulness_n": 1806,
         "bertscore_f1": 0.6966642758158973,
         "bertscore_f1_n": 1894,
         "bleu": 0.1371513408344963,
         "bleu_n": 1894,
         "rouge_l": 0.2873606289386746,
         "rouge_l_n": 1894,
-        "abstain_rate": 0.12143611404435058
+        "faithfulness_incl_abstain": 0.8898435831174709,
+        "faithfulness_incl_abstain_n": 1894,
+        "faithfulness_qwen": 0.9653301797835243,
+        "faithfulness_qwen_n": 1802,
+        "faithfulness_qwen_incl_abstain": 0.9542460232645031,
+        "faithfulness_qwen_incl_abstain_n": 1890,
+        "abstain_rate": 0.12143611404435058,
+        "abstain_only_n": 88
       },
       "LSA-QE": {
         "n_units": 1894,
-        "faithfulness": 0.9657894220918742,
-        "faithfulness_n": 1894,
+        "faithfulness": 0.9361378553875986,
+        "faithfulness_n": 1834,
         "bertscore_f1": 0.7007428597434647,
         "bertscore_f1_n": 1894,
         "bleu": 0.14470955417409403,
         "bleu_n": 1894,
         "rouge_l": 0.29782038038240155,
         "rouge_l_n": 1894,
-        "abstain_rate": 0.08870116156282999
+        "faithfulness_incl_abstain": 0.9064819571176642,
+        "faithfulness_incl_abstain_n": 1894,
+        "faithfulness_qwen": 0.966305978976014,
+        "faithfulness_qwen_n": 1834,
+        "faithfulness_qwen_incl_abstain": 0.9657894220918742,
+        "faithfulness_qwen_incl_abstain_n": 1894,
+        "abstain_rate": 0.08870116156282999,
+        "abstain_only_n": 60
       }
     },
     "per_scenario": {
       "TPL": {
         "Baseline": {
           "n_units": 947,
-          "faithfulness": 0.9688691171788215,
-          "faithfulness_n": 947,
+          "faithfulness": 0.9481767716475219,
+          "faithfulness_n": 917,
           "bertscore_f1": 0.7063547569192324,
           "bertscore_f1_n": 947,
           "bleu": 0.15680421882979204,
           "bleu_n": 947,
           "rouge_l": 0.31308637015773044,
           "rouge_l_n": 947,
-          "abstain_rate": 0.07602956705385427
+          "faithfulness_incl_abstain": 0.9181394927146542,
+          "faithfulness_incl_abstain_n": 947,
+          "faithfulness_qwen": 0.9754842464213129,
+          "faithfulness_qwen_n": 917,
+          "faithfulness_qwen_incl_abstain": 0.9688691171788215,
+          "faithfulness_qwen_incl_abstain_n": 947,
+          "abstain_rate": 0.07602956705385427,
+          "abstain_only_n": 30
         },
         "RM3": {
           "n_units": 947,
-          "faithfulness": 0.9567156620218922,
-          "faithfulness_n": 947,
+          "faithfulness": 0.9526511194790181,
+          "faithfulness_n": 900,
           "bertscore_f1": 0.7047186025596345,
           "bertscore_f1_n": 947,
           "bleu": 0.15789204436055126,
           "bleu_n": 947,
           "rouge_l": 0.31477052253426097,
           "rouge_l_n": 947,
-          "abstain_rate": 0.10982048574445617
+          "faithfulness_incl_abstain": 0.9053706520919919,
+          "faithfulness_incl_abstain_n": 947,
+          "faithfulness_qwen": 0.9722330354830354,
+          "faithfulness_qwen_n": 900,
+          "faithfulness_qwen_incl_abstain": 0.9567156620218922,
+          "faithfulness_qwen_incl_abstain_n": 947,
+          "abstain_rate": 0.10982048574445617,
+          "abstain_only_n": 47
         },
         "LSA-QE": {
           "n_units": 947,
-          "faithfulness": 0.9695593852075138,
-          "faithfulness_n": 947,
+          "faithfulness": 0.9441671805157312,
+          "faithfulness_n": 919,
           "bertscore_f1": 0.7077525241070337,
           "bertscore_f1_n": 947,
           "bleu": 0.1623358993676291,
           "bleu_n": 947,
           "rouge_l": 0.3192545289484231,
           "rouge_l_n": 947,
-          "abstain_rate": 0.06969376979936642
+          "faithfulness_incl_abstain": 0.916250938641982,
+          "faithfulness_incl_abstain_n": 947,
+          "faithfulness_qwen": 0.9686319236033902,
+          "faithfulness_qwen_n": 919,
+          "faithfulness_qwen_incl_abstain": 0.9695593852075138,
+          "faithfulness_qwen_incl_abstain_n": 947,
+          "abstain_rate": 0.06969376979936642,
+          "abstain_only_n": 28
         }
       },
       "PARA": {
         "Baseline": {
           "n_units": 947,
-          "faithfulness": 0.9564304000519229,
-          "faithfulness_n": 947,
+          "faithfulness": 0.9232391649310016,
+          "faithfulness_n": 920,
           "bertscore_f1": 0.6914833234632909,
           "bertscore_f1_n": 947,
           "bleu": 0.12114246250450439,
           "bleu_n": 947,
           "rouge_l": 0.2686099132780886,
           "rouge_l_n": 947,
-          "abstain_rate": 0.10454065469904963
+          "faithfulness_incl_abstain": 0.8969166121821769,
+          "faithfulness_incl_abstain_n": 947,
+          "faithfulness_qwen": 0.9611299878795337,
+          "faithfulness_qwen_n": 920,
+          "faithfulness_qwen_incl_abstain": 0.9564304000519229,
+          "faithfulness_qwen_incl_abstain_n": 947,
+          "abstain_rate": 0.10454065469904963,
+          "abstain_only_n": 27
         },
         "RM3": {
           "n_units": 947,
-          "faithfulness": 0.9517659088390019,
-          "faithfulness_n": 943,
+          "faithfulness": 0.913882714010346,
+          "faithfulness_n": 906,
           "bertscore_f1": 0.6886099490721601,
           "bertscore_f1_n": 947,
           "bleu": 0.11641063730844133,
           "bleu_n": 947,
           "rouge_l": 0.2599507353430882,
           "rouge_l_n": 947,
-          "abstain_rate": 0.133051742344245
+          "faithfulness_incl_abstain": 0.8743165141429499,
+          "faithfulness_incl_abstain_n": 947,
+          "faithfulness_qwen": 0.9584426297507527,
+          "faithfulness_qwen_n": 902,
+          "faithfulness_qwen_incl_abstain": 0.9517659088390019,
+          "faithfulness_qwen_incl_abstain_n": 943,
+          "abstain_rate": 0.133051742344245,
+          "abstain_only_n": 41
         },
         "LSA-QE": {
           "n_units": 947,
-          "faithfulness": 0.9620194589762345,
-          "faithfulness_n": 947,
+          "faithfulness": 0.9280734293845891,
+          "faithfulness_n": 915,
           "bertscore_f1": 0.6937331953798956,
           "bertscore_f1_n": 947,
           "bleu": 0.12708320898055897,
           "bleu_n": 947,
           "rouge_l": 0.27638623181638,
           "rouge_l_n": 947,
-          "abstain_rate": 0.10770855332629356
+          "faithfulness_incl_abstain": 0.8967129755933465,
+          "faithfulness_incl_abstain_n": 947,
+          "faithfulness_qwen": 0.963969866284693,
+          "faithfulness_qwen_n": 915,
+          "faithfulness_qwen_incl_abstain": 0.9620194589762345,
+          "faithfulness_qwen_incl_abstain_n": 947,
+          "abstain_rate": 0.10770855332629356,
+          "abstain_only_n": 32
         }
       }
     },
@@ -507,45 +570,66 @@
       "Skrining": {
         "Baseline": {
           "n_units": 262,
-          "faithfulness": 0.9486005089058525,
-          "faithfulness_n": 262,
+          "faithfulness": 0.9255306521435552,
+          "faithfulness_n": 248,
           "bertscore_f1": 0.654502583369044,
           "bertscore_f1_n": 262,
           "bleu": 0.039119642791681966,
           "bleu_n": 262,
           "rouge_l": 0.13747261259344987,
           "rouge_l_n": 262,
-          "abstain_rate": 0.0916030534351145
+          "faithfulness_incl_abstain": 0.8760748157694722,
+          "faithfulness_incl_abstain_n": 262,
+          "faithfulness_qwen": 0.9577956989247312,
+          "faithfulness_qwen_n": 248,
+          "faithfulness_qwen_incl_abstain": 0.9486005089058525,
+          "faithfulness_qwen_incl_abstain_n": 262,
+          "abstain_rate": 0.0916030534351145,
+          "abstain_only_n": 14
         },
         "RM3": {
           "n_units": 262,
-          "faithfulness": 0.9271719374772809,
-          "faithfulness_n": 262,
+          "faithfulness": 0.922076133233158,
+          "faithfulness_n": 242,
           "bertscore_f1": 0.6533846504815662,
           "bertscore_f1_n": 262,
           "bleu": 0.03666940664825533,
           "bleu_n": 262,
           "rouge_l": 0.13093564613211822,
           "rouge_l_n": 262,
-          "abstain_rate": 0.14122137404580154
+          "faithfulness_incl_abstain": 0.8516886421466574,
+          "faithfulness_incl_abstain_n": 262,
+          "faithfulness_qwen": 0.9459464777646596,
+          "faithfulness_qwen_n": 242,
+          "faithfulness_qwen_incl_abstain": 0.9271719374772809,
+          "faithfulness_qwen_incl_abstain_n": 262,
+          "abstain_rate": 0.14122137404580154,
+          "abstain_only_n": 20
         },
         "LSA-QE": {
           "n_units": 262,
-          "faithfulness": 0.955057251908397,
-          "faithfulness_n": 262,
+          "faithfulness": 0.9328807292662714,
+          "faithfulness_n": 249,
           "bertscore_f1": 0.652728068464585,
           "bertscore_f1_n": 262,
           "bleu": 0.032313064935739766,
           "bleu_n": 262,
           "rouge_l": 0.13077426162121605,
           "rouge_l_n": 262,
-          "abstain_rate": 0.08396946564885496
+          "faithfulness_incl_abstain": 0.886592754150006,
+          "faithfulness_incl_abstain_n": 262,
+          "faithfulness_qwen": 0.952710843373494,
+          "faithfulness_qwen_n": 249,
+          "faithfulness_qwen_incl_abstain": 0.955057251908397,
+          "faithfulness_qwen_incl_abstain_n": 262,
+          "abstain_rate": 0.08396946564885496,
+          "abstain_only_n": 13
         }
       },
       "Status gizi": {
         "Baseline": {
           "n_units": 262,
-          "faithfulness": 0.9877361400262163,
+          "faithfulness": 0.9613621217628852,
           "faithfulness_n": 262,
           "bertscore_f1": 0.7000773917627698,
           "bertscore_f1_n": 262,
@@ -553,37 +637,58 @@
           "bleu_n": 262,
           "rouge_l": 0.26747684154383106,
           "rouge_l_n": 262,
-          "abstain_rate": 0.05725190839694656
+          "faithfulness_incl_abstain": 0.9613621217628852,
+          "faithfulness_incl_abstain_n": 262,
+          "faithfulness_qwen": 0.9877361400262163,
+          "faithfulness_qwen_n": 262,
+          "faithfulness_qwen_incl_abstain": 0.9877361400262163,
+          "faithfulness_qwen_incl_abstain_n": 262,
+          "abstain_rate": 0.05725190839694656,
+          "abstain_only_n": 0
         },
         "RM3": {
           "n_units": 262,
-          "faithfulness": 0.9816449422702228,
-          "faithfulness_n": 262,
+          "faithfulness": 0.960220161080485,
+          "faithfulness_n": 260,
           "bertscore_f1": 0.6985807744146303,
           "bertscore_f1_n": 262,
           "bleu": 0.10283971014665812,
           "bleu_n": 262,
           "rouge_l": 0.26969762397918223,
           "rouge_l_n": 262,
-          "abstain_rate": 0.06870229007633588
+          "faithfulness_incl_abstain": 0.9528902361867407,
+          "faithfulness_incl_abstain_n": 262,
+          "faithfulness_qwen": 0.9815037495184554,
+          "faithfulness_qwen_n": 260,
+          "faithfulness_qwen_incl_abstain": 0.9816449422702228,
+          "faithfulness_qwen_incl_abstain_n": 262,
+          "abstain_rate": 0.06870229007633588,
+          "abstain_only_n": 2
         },
         "LSA-QE": {
           "n_units": 262,
-          "faithfulness": 0.9789060176464754,
-          "faithfulness_n": 262,
+          "faithfulness": 0.9593316432396891,
+          "faithfulness_n": 261,
           "bertscore_f1": 0.7033457569493592,
           "bertscore_f1_n": 262,
           "bleu": 0.11013382627296366,
           "bleu_n": 262,
           "rouge_l": 0.27414984885994853,
           "rouge_l_n": 262,
-          "abstain_rate": 0.05725190839694656
+          "faithfulness_incl_abstain": 0.9556700720822858,
+          "faithfulness_incl_abstain_n": 262,
+          "faithfulness_qwen": 0.9788251977907151,
+          "faithfulness_qwen_n": 261,
+          "faithfulness_qwen_incl_abstain": 0.9789060176464754,
+          "faithfulness_qwen_incl_abstain_n": 262,
+          "abstain_rate": 0.05725190839694656,
+          "abstain_only_n": 1
         }
       },
       "Biokimia": {
         "Baseline": {
           "n_units": 262,
-          "faithfulness": 0.9671048760814546,
+          "faithfulness": 0.9181336363083106,
           "faithfulness_n": 262,
           "bertscore_f1": 0.6374956005402194,
           "bertscore_f1_n": 262,
@@ -591,23 +696,37 @@
           "bleu_n": 262,
           "rouge_l": 0.14656800731720546,
           "rouge_l_n": 262,
-          "abstain_rate": 0.06870229007633588
+          "faithfulness_incl_abstain": 0.9181336363083106,
+          "faithfulness_incl_abstain_n": 262,
+          "faithfulness_qwen": 0.9671048760814546,
+          "faithfulness_qwen_n": 262,
+          "faithfulness_qwen_incl_abstain": 0.9671048760814546,
+          "faithfulness_qwen_incl_abstain_n": 262,
+          "abstain_rate": 0.06870229007633588,
+          "abstain_only_n": 0
         },
         "RM3": {
           "n_units": 262,
-          "faithfulness": 0.97753662126249,
-          "faithfulness_n": 259,
+          "faithfulness": 0.9545804187105105,
+          "faithfulness_n": 260,
           "bertscore_f1": 0.6356761048313315,
           "bertscore_f1_n": 262,
           "bleu": 0.0329861494293458,
           "bleu_n": 262,
           "rouge_l": 0.1478586009962053,
           "rouge_l_n": 262,
-          "abstain_rate": 0.07251908396946564
+          "faithfulness_incl_abstain": 0.9472935452852393,
+          "faithfulness_incl_abstain_n": 262,
+          "faithfulness_qwen": 0.977361808976595,
+          "faithfulness_qwen_n": 257,
+          "faithfulness_qwen_incl_abstain": 0.97753662126249,
+          "faithfulness_qwen_incl_abstain_n": 259,
+          "abstain_rate": 0.07251908396946564,
+          "abstain_only_n": 2
         },
         "LSA-QE": {
           "n_units": 262,
-          "faithfulness": 0.9826255577686216,
+          "faithfulness": 0.9243905050191995,
           "faithfulness_n": 262,
           "bertscore_f1": 0.6321506454744412,
           "bertscore_f1_n": 262,
@@ -615,75 +734,117 @@
           "bleu_n": 262,
           "rouge_l": 0.1413768307124799,
           "rouge_l_n": 262,
-          "abstain_rate": 0.04198473282442748
+          "faithfulness_incl_abstain": 0.9243905050191995,
+          "faithfulness_incl_abstain_n": 262,
+          "faithfulness_qwen": 0.9826255577686216,
+          "faithfulness_qwen_n": 262,
+          "faithfulness_qwen_incl_abstain": 0.9826255577686216,
+          "faithfulness_qwen_incl_abstain_n": 262,
+          "abstain_rate": 0.04198473282442748,
+          "abstain_only_n": 0
         }
       },
       "PES": {
         "Baseline": {
           "n_units": 262,
-          "faithfulness": 0.9405696462193731,
-          "faithfulness_n": 262,
+          "faithfulness": 0.8798459004605635,
+          "faithfulness_n": 225,
           "bertscore_f1": 0.6679289905169538,
           "bertscore_f1_n": 262,
           "bleu": 0.12904153202742996,
           "bleu_n": 262,
           "rouge_l": 0.24753751135970042,
           "rouge_l_n": 262,
-          "abstain_rate": 0.36259541984732824
+          "faithfulness_incl_abstain": 0.7555928534489573,
+          "faithfulness_incl_abstain_n": 262,
+          "faithfulness_qwen": 0.9463522102643367,
+          "faithfulness_qwen_n": 225,
+          "faithfulness_qwen_incl_abstain": 0.9405696462193731,
+          "faithfulness_qwen_incl_abstain_n": 262,
+          "abstain_rate": 0.36259541984732824,
+          "abstain_only_n": 37
         },
         "RM3": {
           "n_units": 262,
-          "faithfulness": 0.9150956862624107,
-          "faithfulness_n": 262,
+          "faithfulness": 0.8464904330470367,
+          "faithfulness_n": 212,
           "bertscore_f1": 0.6577526440147226,
           "bertscore_f1_n": 262,
           "bleu": 0.10920865914957627,
           "bleu_n": 262,
           "rouge_l": 0.22214613751041823,
           "rouge_l_n": 262,
-          "abstain_rate": 0.4618320610687023
+          "faithfulness_incl_abstain": 0.6849464572747015,
+          "faithfulness_incl_abstain_n": 262,
+          "faithfulness_qwen": 0.9328069330224131,
+          "faithfulness_qwen_n": 212,
+          "faithfulness_qwen_incl_abstain": 0.9150956862624107,
+          "faithfulness_qwen_incl_abstain_n": 262,
+          "abstain_rate": 0.4618320610687023,
+          "abstain_only_n": 50
         },
         "LSA-QE": {
           "n_units": 262,
-          "faithfulness": 0.9433125605933755,
-          "faithfulness_n": 262,
+          "faithfulness": 0.8728657858718565,
+          "faithfulness_n": 216,
           "bertscore_f1": 0.6655254480037981,
           "bertscore_f1_n": 262,
           "bleu": 0.1303428741593404,
           "bleu_n": 262,
           "rouge_l": 0.2423565926249965,
           "rouge_l_n": 262,
-          "abstain_rate": 0.3969465648854962
+          "faithfulness_incl_abstain": 0.719614541024126,
+          "faithfulness_incl_abstain_n": 262,
+          "faithfulness_qwen": 0.9451291244234463,
+          "faithfulness_qwen_n": 216,
+          "faithfulness_qwen_incl_abstain": 0.9433125605933755,
+          "faithfulness_qwen_incl_abstain_n": 262,
+          "abstain_rate": 0.3969465648854962,
+          "abstain_only_n": 46
         }
       },
       "Tujuan diet": {
         "Baseline": {
           "n_units": 262,
-          "faithfulness": 0.9557915578907944,
-          "faithfulness_n": 262,
+          "faithfulness": 0.9644511858797573,
+          "faithfulness_n": 259,
           "bertscore_f1": 0.8110576397135058,
           "bertscore_f1_n": 262,
           "bleu": 0.39351701107848513,
           "bleu_n": 262,
           "rouge_l": 0.5710237629048698,
           "rouge_l_n": 262,
-          "abstain_rate": 0.026717557251908396
+          "faithfulness_incl_abstain": 0.9534078516902944,
+          "faithfulness_incl_abstain_n": 262,
+          "faithfulness_qwen": 0.9668625025767882,
+          "faithfulness_qwen_n": 259,
+          "faithfulness_qwen_incl_abstain": 0.9557915578907944,
+          "faithfulness_qwen_incl_abstain_n": 262,
+          "abstain_rate": 0.026717557251908396,
+          "abstain_only_n": 3
         },
         "RM3": {
           "n_units": 262,
-          "faithfulness": 0.9798800436205015,
-          "faithfulness_n": 262,
+          "faithfulness": 0.9552590945587054,
+          "faithfulness_n": 257,
           "bertscore_f1": 0.8109268129781912,
           "bertscore_f1_n": 262,
           "bleu": 0.3989542489942354,
           "bleu_n": 262,
           "rouge_l": 0.5728812072996148,
           "rouge_l_n": 262,
-          "abstain_rate": 0.03435114503816794
+          "faithfulness_incl_abstain": 0.9370289591663636,
+          "faithfulness_incl_abstain_n": 262,
+          "faithfulness_qwen": 0.9872707059477488,
+          "faithfulness_qwen_n": 257,
+          "faithfulness_qwen_incl_abstain": 0.9798800436205015,
+          "faithfulness_qwen_incl_abstain_n": 262,
+          "abstain_rate": 0.03435114503816794,
+          "abstain_only_n": 5
         },
         "LSA-QE": {
           "n_units": 262,
-          "faithfulness": 0.9740296599075224,
+          "faithfulness": 0.9592475166902648,
           "faithfulness_n": 262,
           "bertscore_f1": 0.8211674374023467,
           "bertscore_f1_n": 262,
@@ -691,13 +852,20 @@
           "bleu_n": 262,
           "rouge_l": 0.603340580236118,
           "rouge_l_n": 262,
-          "abstain_rate": 0.019083969465648856
+          "faithfulness_incl_abstain": 0.9592475166902648,
+          "faithfulness_incl_abstain_n": 262,
+          "faithfulness_qwen": 0.9740296599075224,
+          "faithfulness_qwen_n": 262,
+          "faithfulness_qwen_incl_abstain": 0.9740296599075224,
+          "faithfulness_qwen_incl_abstain_n": 262,
+          "abstain_rate": 0.019083969465648856,
+          "abstain_only_n": 0
         }
       },
       "Prinsip diet": {
         "Baseline": {
           "n_units": 258,
-          "faithfulness": 0.9855614707529893,
+          "faithfulness": 0.9526261744285001,
           "faithfulness_n": 258,
           "bertscore_f1": 0.7172951335592788,
           "bertscore_f1_n": 258,
@@ -705,11 +873,18 @@
           "bleu_n": 258,
           "rouge_l": 0.36348187202625326,
           "rouge_l_n": 258,
-          "abstain_rate": 0.011627906976744186
+          "faithfulness_incl_abstain": 0.9526261744285001,
+          "faithfulness_incl_abstain_n": 258,
+          "faithfulness_qwen": 0.9855614707529893,
+          "faithfulness_qwen_n": 258,
+          "faithfulness_qwen_incl_abstain": 0.9855614707529893,
+          "faithfulness_qwen_incl_abstain_n": 258,
+          "abstain_rate": 0.011627906976744186,
+          "abstain_only_n": 0
         },
         "RM3": {
           "n_units": 258,
-          "faithfulness": 0.9659331446127652,
+          "faithfulness": 0.9442597346667113,
           "faithfulness_n": 258,
           "bertscore_f1": 0.7174859855526178,
           "bertscore_f1_n": 258,
@@ -717,11 +892,18 @@
           "bleu_n": 258,
           "rouge_l": 0.36893693190470717,
           "rouge_l_n": 258,
-          "abstain_rate": 0.015503875968992248
+          "faithfulness_incl_abstain": 0.9442597346667113,
+          "faithfulness_incl_abstain_n": 258,
+          "faithfulness_qwen": 0.9659331446127652,
+          "faithfulness_qwen_n": 258,
+          "faithfulness_qwen_incl_abstain": 0.9659331446127652,
+          "faithfulness_qwen_incl_abstain_n": 258,
+          "abstain_rate": 0.015503875968992248,
+          "abstain_only_n": 0
         },
         "LSA-QE": {
           "n_units": 258,
-          "faithfulness": 0.9728809740950644,
+          "faithfulness": 0.9563263717333483,
           "faithfulness_n": 258,
           "bertscore_f1": 0.7236003859560619,
           "bertscore_f1_n": 258,
@@ -729,37 +911,58 @@
           "bleu_n": 258,
           "rouge_l": 0.38298959853522235,
           "rouge_l_n": 258,
-          "abstain_rate": 0.007751937984496124
+          "faithfulness_incl_abstain": 0.9563263717333483,
+          "faithfulness_incl_abstain_n": 258,
+          "faithfulness_qwen": 0.9728809740950644,
+          "faithfulness_qwen_n": 258,
+          "faithfulness_qwen_incl_abstain": 0.9728809740950644,
+          "faithfulness_qwen_incl_abstain_n": 258,
+          "abstain_rate": 0.007751937984496124,
+          "abstain_only_n": 0
         }
       },
       "Syarat diet": {
         "Baseline": {
           "n_units": 262,
-          "faithfulness": 0.9711046096441838,
-          "faithfulness_n": 262,
+          "faithfulness": 0.95991376504544,
+          "faithfulness_n": 259,
           "bertscore_f1": 0.7162134738368843,
           "bertscore_f1_n": 262,
           "bleu": 0.15385774659671178,
           "bleu_n": 262,
           "rouge_l": 0.3458259473588829,
           "rouge_l_n": 262,
-          "abstain_rate": 0.03435114503816794
+          "faithfulness_incl_abstain": 0.94892238605637,
+          "faithfulness_incl_abstain_n": 262,
+          "faithfulness_qwen": 0.9823529255860083,
+          "faithfulness_qwen_n": 259,
+          "faithfulness_qwen_incl_abstain": 0.9711046096441838,
+          "faithfulness_qwen_incl_abstain_n": 262,
+          "abstain_rate": 0.03435114503816794,
+          "abstain_only_n": 3
         },
         "RM3": {
           "n_units": 262,
-          "faithfulness": 0.9541981873057714,
-          "faithfulness_n": 261,
+          "faithfulness": 0.9597941994943373,
+          "faithfulness_n": 256,
           "bertscore_f1": 0.7110231366321331,
           "bertscore_f1_n": 262,
           "bleu": 0.1557085582359983,
           "bleu_n": 262,
           "rouge_l": 0.33742654258748406,
           "rouge_l_n": 262,
-          "abstain_rate": 0.07251908396946564
+          "faithfulness_incl_abstain": 0.9378141796585892,
+          "faithfulness_incl_abstain_n": 262,
+          "faithfulness_qwen": 0.9727283407325739,
+          "faithfulness_qwen_n": 255,
+          "faithfulness_qwen_incl_abstain": 0.9541981873057714,
+          "faithfulness_qwen_incl_abstain_n": 261,
+          "abstain_rate": 0.07251908396946564,
+          "abstain_only_n": 6
         },
         "LSA-QE": {
           "n_units": 262,
-          "faithfulness": 0.9582562216476439,
+          "faithfulness": 0.9573357706754653,
           "faithfulness_n": 262,
           "bertscore_f1": 0.714915334040882,
           "bertscore_f1_n": 262,
@@ -767,13 +970,20 @@
           "bleu_n": 262,
           "rouge_l": 0.34745372487059467,
           "rouge_l_n": 262,
-          "abstain_rate": 0.03435114503816794
+          "faithfulness_incl_abstain": 0.9573357706754653,
+          "faithfulness_incl_abstain_n": 262,
+          "faithfulness_qwen": 0.9582562216476439,
+          "faithfulness_qwen_n": 262,
+          "faithfulness_qwen_incl_abstain": 0.9582562216476439,
+          "faithfulness_qwen_incl_abstain_n": 262,
+          "abstain_rate": 0.03435114503816794,
+          "abstain_only_n": 0
         }
       },
       "Pedoman": {
         "Baseline": {
           "n_units": 64,
-          "faithfulness": 0.8907196969696969,
+          "faithfulness": 0.8553943452380952,
           "faithfulness_n": 64,
           "bertscore_f1": 0.6503795245662332,
           "bertscore_f1_n": 64,
@@ -781,23 +991,37 @@
           "bleu_n": 64,
           "rouge_l": 0.11751610100823531,
           "rouge_l_n": 64,
-          "abstain_rate": 0.0
+          "faithfulness_incl_abstain": 0.8553943452380952,
+          "faithfulness_incl_abstain_n": 64,
+          "faithfulness_qwen": 0.8907196969696969,
+          "faithfulness_qwen_n": 64,
+          "faithfulness_qwen_incl_abstain": 0.8907196969696969,
+          "faithfulness_qwen_incl_abstain_n": 64,
+          "abstain_rate": 0.0,
+          "abstain_only_n": 0
         },
         "RM3": {
           "n_units": 64,
-          "faithfulness": 0.8670758928571429,
-          "faithfulness_n": 64,
+          "faithfulness": 0.8211358313817331,
+          "faithfulness_n": 61,
           "bertscore_f1": 0.6644780281931162,
           "bertscore_f1_n": 64,
           "bleu": 0.03607036579590531,
           "bleu_n": 64,
           "rouge_l": 0.13542990703311258,
           "rouge_l_n": 64,
-          "abstain_rate": 0.046875
+          "faithfulness_incl_abstain": 0.7826450892857142,
+          "faithfulness_incl_abstain_n": 64,
+          "faithfulness_qwen": 0.9097189695550351,
+          "faithfulness_qwen_n": 61,
+          "faithfulness_qwen_incl_abstain": 0.8670758928571429,
+          "faithfulness_qwen_incl_abstain_n": 64,
+          "abstain_rate": 0.046875,
+          "abstain_only_n": 3
         },
         "LSA-QE": {
           "n_units": 64,
-          "faithfulness": 0.9476376488095237,
+          "faithfulness": 0.8530877976190476,
           "faithfulness_n": 64,
           "bertscore_f1": 0.6684673735871911,
           "bertscore_f1_n": 64,
@@ -805,7 +1029,14 @@
           "bleu_n": 64,
           "rouge_l": 0.14881409724591357,
           "rouge_l_n": 64,
-          "abstain_rate": 0.0
+          "faithfulness_incl_abstain": 0.8530877976190476,
+          "faithfulness_incl_abstain_n": 64,
+          "faithfulness_qwen": 0.9476376488095237,
+          "faithfulness_qwen_n": 64,
+          "faithfulness_qwen_incl_abstain": 0.9476376488095237,
+          "faithfulness_qwen_incl_abstain_n": 64,
+          "abstain_rate": 0.0,
+          "abstain_only_n": 0
         }
       }
     },
@@ -813,59 +1044,59 @@
       "faithfulness": [
         {
           "pair": "RM3 vs Baseline",
-          "n": 1890,
-          "delta": -0.0084208873171547,
+          "n": 1794,
+          "delta": -0.0031648373724318013,
           "ci95": [
-            -0.015752556522683737,
-            -0.0010488895344908638
+            -0.01083906931402415,
+            0.004431285702740624
           ],
-          "wins": 203,
-          "losses": 215,
-          "ties": 1472,
-          "n_nonzero": 418,
-          "w_plus": 39865.5,
-          "w_minus": 47705.5,
-          "statistic": 39865.5,
-          "p": 0.11255093488366053,
-          "p_holm": 0.3376528046509816,
+          "wins": 303,
+          "losses": 284,
+          "ties": 1207,
+          "n_nonzero": 587,
+          "w_plus": 85248.5,
+          "w_minus": 87329.5,
+          "statistic": 85248.5,
+          "p": 0.8001373450320948,
+          "p_holm": 1.0,
           "significant": false
         },
         {
           "pair": "LSA-QE vs Baseline",
-          "n": 1894,
-          "delta": 0.0031396634765018783,
+          "n": 1818,
+          "delta": 6.223316171692952e-05,
           "ci95": [
-            -0.003612396251915934,
-            0.009999733930291866
+            -0.007894553914513464,
+            0.007840576090002464
           ],
-          "wins": 212,
-          "losses": 215,
-          "ties": 1467,
-          "n_nonzero": 427,
-          "w_plus": 46492.5,
-          "w_minus": 44885.5,
-          "statistic": 44885.5,
-          "p": 0.7527540354083327,
-          "p_holm": 0.7527540354083327,
+          "wins": 338,
+          "losses": 314,
+          "ties": 1166,
+          "n_nonzero": 652,
+          "w_plus": 107352.5,
+          "w_minus": 105525.5,
+          "statistic": 105525.5,
+          "p": 0.8493805487028268,
+          "p_holm": 1.0,
           "significant": false
         },
         {
           "pair": "LSA-QE vs RM3",
-          "n": 1890,
-          "delta": 0.011647362330916452,
+          "n": 1787,
+          "delta": 0.003117040326489624,
           "ci95": [
-            0.00397441036024483,
-            0.01917001684161709
+            -0.005367048000790448,
+            0.01182362567017599
           ],
-          "wins": 231,
-          "losses": 219,
-          "ties": 1440,
-          "n_nonzero": 450,
-          "w_plus": 54794.5,
-          "w_minus": 46680.5,
-          "statistic": 46680.5,
-          "p": 0.14151221626925867,
-          "p_holm": 0.3376528046509816,
+          "wins": 329,
+          "losses": 353,
+          "ties": 1105,
+          "n_nonzero": 682,
+          "w_plus": 117118.0,
+          "w_minus": 115785.0,
+          "statistic": 115785.0,
+          "p": 0.8969448784514058,
+          "p_holm": 1.0,
           "significant": false
         }
       ],
@@ -1045,7 +1276,226 @@
           "p_holm": 0.7181743321182732,
           "significant": false
         }
+      ],
+      "faithfulness_incl_abstain": [
+        {
+          "pair": "RM3 vs Baseline",
+          "n": 1894,
+          "delta": -0.017684469330944728,
+          "ci95": [
+            -0.02717042038990714,
+            -0.00823043224177623
+          ],
+          "wins": 314,
+          "losses": 327,
+          "ties": 1253,
+          "n_nonzero": 641,
+          "w_plus": 91878.5,
+          "w_minus": 113882.5,
+          "statistic": 91878.5,
+          "p": 0.01897051037523983,
+          "p_holm": 0.05691153112571949,
+          "significant": false
+        },
+        {
+          "pair": "LSA-QE vs Baseline",
+          "n": 1894,
+          "delta": -0.0010460953307513546,
+          "ci95": [
+            -0.010320179004407822,
+            0.008319195231062653
+          ],
+          "wins": 354,
+          "losses": 333,
+          "ties": 1207,
+          "n_nonzero": 687,
+          "w_plus": 118092.0,
+          "w_minus": 118236.0,
+          "statistic": 118092.0,
+          "p": 0.9889580648609643,
+          "p_holm": 0.9889580648609643,
+          "significant": false
+        },
+        {
+          "pair": "LSA-QE vs RM3",
+          "n": 1894,
+          "delta": 0.016638374000193374,
+          "ci95": [
+            0.005694858926030795,
+            0.02763861292017329
+          ],
+          "wins": 376,
+          "losses": 372,
+          "ties": 1146,
+          "n_nonzero": 748,
+          "w_plus": 150852.0,
+          "w_minus": 129274.0,
+          "statistic": 129274.0,
+          "p": 0.06792554713660261,
+          "p_holm": 0.13585109427320521,
+          "significant": false
+        }
+      ],
+      "faithfulness_qwen": [
+        {
+          "pair": "RM3 vs Baseline",
+          "n": 1790,
+          "delta": -0.0037831431484757505,
+          "ci95": [
+            -0.010081893361515246,
+            0.002517135350964934
+          ],
+          "wins": 192,
+          "losses": 195,
+          "ties": 1403,
+          "n_nonzero": 387,
+          "w_plus": 35838.5,
+          "w_minus": 39239.5,
+          "statistic": 35838.5,
+          "p": 0.43975977411005573,
+          "p_holm": 1.0,
+          "significant": false
+        },
+        {
+          "pair": "LSA-QE vs Baseline",
+          "n": 1818,
+          "delta": -0.0009252193641786969,
+          "ci95": [
+            -0.007137118075752477,
+            0.005205842300687101
+          ],
+          "wins": 198,
+          "losses": 213,
+          "ties": 1407,
+          "n_nonzero": 411,
+          "w_plus": 41130.5,
+          "w_minus": 43535.5,
+          "statistic": 41130.5,
+          "p": 0.6176335548624531,
+          "p_holm": 1.0,
+          "significant": false
+        },
+        {
+          "pair": "LSA-QE vs RM3",
+          "n": 1783,
+          "delta": 0.002319093312877548,
+          "ci95": [
+            -0.0040324287032601006,
+            0.008927407019884268
+          ],
+          "wins": 208,
+          "losses": 214,
+          "ties": 1361,
+          "n_nonzero": 422,
+          "w_plus": 44609.0,
+          "w_minus": 44644.0,
+          "statistic": 44609.0,
+          "p": 0.9944289213873111,
+          "p_holm": 1.0,
+          "significant": false
+        }
+      ],
+      "faithfulness_qwen_incl_abstain": [
+        {
+          "pair": "RM3 vs Baseline",
+          "n": 1890,
+          "delta": -0.0084208873171547,
+          "ci95": [
+            -0.015752556522683737,
+            -0.0010488895344908638
+          ],
+          "wins": 203,
+          "losses": 215,
+          "ties": 1472,
+          "n_nonzero": 418,
+          "w_plus": 39865.5,
+          "w_minus": 47705.5,
+          "statistic": 39865.5,
+          "p": 0.11255093488366053,
+          "p_holm": 0.3376528046509816,
+          "significant": false
+        },
+        {
+          "pair": "LSA-QE vs Baseline",
+          "n": 1894,
+          "delta": 0.0031396634765018783,
+          "ci95": [
+            -0.003612396251915934,
+            0.009999733930291866
+          ],
+          "wins": 212,
+          "losses": 215,
+          "ties": 1467,
+          "n_nonzero": 427,
+          "w_plus": 46492.5,
+          "w_minus": 44885.5,
+          "statistic": 44885.5,
+          "p": 0.7527540354083327,
+          "p_holm": 0.7527540354083327,
+          "significant": false
+        },
+        {
+          "pair": "LSA-QE vs RM3",
+          "n": 1890,
+          "delta": 0.011647362330916452,
+          "ci95": [
+            0.00397441036024483,
+            0.01917001684161709
+          ],
+          "wins": 231,
+          "losses": 219,
+          "ties": 1440,
+          "n_nonzero": 450,
+          "w_plus": 54794.5,
+          "w_minus": 46680.5,
+          "statistic": 46680.5,
+          "p": 0.14151221626925867,
+          "p_holm": 0.3376528046509816,
+          "significant": false
+        }
       ]
+    },
+    "judge_agreement": {
+      "all": {
+        "n_pid": 3847,
+        "haiku": 0.9321569112663659,
+        "qwen": 0.9638545392955727,
+        "qwen_minus_haiku": 0.03169762802920681,
+        "qwen_higher": 838,
+        "haiku_higher": 290,
+        "equal": 2719,
+        "spearman": 0.39914808811201985
+      },
+      "Baseline": {
+        "n_pid": 1176,
+        "haiku": 0.9301439580834133,
+        "qwen": 0.9646068928860475,
+        "qwen_minus_haiku": 0.034462934802634376,
+        "qwen_higher": 266,
+        "haiku_higher": 81,
+        "equal": 829,
+        "spearman": 0.3744489483369051
+      },
+      "RM3": {
+        "n_pid": 1155,
+        "haiku": 0.9271806612375819,
+        "qwen": 0.9609024219293778,
+        "qwen_minus_haiku": 0.03372176069179587,
+        "qwen_higher": 251,
+        "haiku_higher": 91,
+        "equal": 813,
+        "spearman": 0.4051914274962914
+      },
+      "LSA-QE": {
+        "n_pid": 1630,
+        "haiku": 0.9353192152066563,
+        "qwen": 0.9653166095063245,
+        "qwen_minus_haiku": 0.029997394299668072,
+        "qwen_higher": 355,
+        "haiku_higher": 127,
+        "equal": 1148,
+        "spearman": 0.40470392115889176
+      }
     }
   }
 }

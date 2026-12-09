@@ -1,6 +1,7 @@
 <View>
 <Header value="Soal $item_id ($qtype)" size="3"/>
 <View style="border:1px solid #c9c9c9; border-radius:6px; padding:12px; margin-bottom:16px; background:#f4f6fb">
+<Header value="Rincian kasus" size="5"/><Text name="case" value="$case"/>
 <Header value="Pertanyaan" size="5"/><Text name="question" value="$question"/>
 <Header value="Jawaban acuan (dari laporan asuhan gizi)" size="5"/><Text name="reference" value="$reference"/>
 </View>

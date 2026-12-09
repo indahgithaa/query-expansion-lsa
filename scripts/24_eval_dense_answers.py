@@ -1,19 +1,18 @@
 """Kualitas jawaban dengan pembanding Dense (keputusan 2026-12-02 di reports/DECISIONS.md). Analisis tambahan.
 
 Prosedur sama dengan scripts/10_eval_answers.py; keluarga uji Dense: Dense vs Baseline, LSA-QE vs Dense, RM3 vs Dense
-(Holm atas 3 pasangan per metrik). Faithfulness Dense belum dinilai (menunggu keputusan juri), sehingga uji
-Faithfulness yang melibatkan Dense dilewati sampai nilainya tersedia di results/generation/dense_faithfulness.jsonl.
+(Holm atas 3 pasangan per metrik). Faithfulness dan varian sensitivitasnya mengikuti skrip 10 (juri utama Claude
+Haiku 5.5, jawaban abstain murni dikosongkan; keputusan 2026-12-09), termasuk kesepakatan kedua juri.
 Dilaporkan pada subset bersih C1 (utama) dan seluruh data uji (pembanding).
 
 Masukan : results/05_prompt_map.csv, results/22_dense_prompt_map.csv, results/09_answer_scores_local.csv,
-          results/23_dense_answer_scores.csv, results/generation/{answers,dense_answers,faithfulness}.jsonl,
-          results/generation/dense_faithfulness.jsonl (opsional)
+          results/23_dense_answer_scores.csv, results/generation/{answers,dense_answers}.jsonl,
+          results/generation/{faithfulness,dense_faithfulness}{,_haiku}.jsonl
 Keluaran: results/24_dense_answer_metrics.json
 """
 import importlib.util
 import json
 
-import numpy as np
 import pandas as pd
 
 from qe_lsa import config
@@ -39,18 +38,11 @@ def load(ans_mod) -> pd.DataFrame:
                    for f in ("09_answer_scores_local.csv", "23_dense_answer_scores.csv")], ignore_index=True)
     assert not s.pid.duplicated().any()
     df = m.merge(s, on="pid", how="left", validate="many_to_one")
-    faith = [pd.read_json(G / f, lines=True, dtype={"pid": str})[["pid", "faithfulness"]]
-             for f in ("faithfulness.jsonl", "dense_faithfulness.jsonl") if (G / f).exists()]
-    f = pd.concat(faith, ignore_index=True)
-    assert not f.pid.duplicated().any()
-    df = df.merge(f, on="pid", how="left", validate="many_to_one")
-    if not (G / "dense_faithfulness.jsonl").exists():
-        # tanpa penilaian Dense lengkap, hanya prompt yang dipakai ulang (bukan sampel acak) yang bernilai;
-        # Faithfulness Dense dikosongkan agar rata-rata dan uji tidak dihitung dari subset tersebut
-        df.loc[df.method == "Dense", "faithfulness"] = np.nan
     ans = pd.concat([pd.read_json(G / f, lines=True, dtype={"pid": str})
                      for f in ("answers.jsonl", "dense_answers.jsonl")], ignore_index=True)
     assert not ans.pid.duplicated().any()
+    df = ans_mod.add_faithfulness(df, ans)
+    assert df["faithfulness_incl_abstain"].notna().all()   # Qwen: 4 pid galat tetap kosong (entri 2026-11-20)
     ans["abstain"] = ans["answer"].str.contains(ans_mod.ABSTAIN)
     df = df.merge(ans[["pid", "abstain"]], on="pid", how="left", validate="many_to_one")
     assert df[["bleu", "rouge_l", "bertscore_f1", "abstain"]].notna().all().all()
@@ -70,6 +62,7 @@ def main():
     for name, sub in (("clean_C1", df[~df.doc_id.isin(dev_docs)]), ("all_units", df)):
         out[name] = ans_mod.report(sub.reset_index(drop=True), METHODS4, DENSE_PAIRS)
         out[name]["n_units_per_method"] = int(len(sub) // len(METHODS4))
+        out[name]["judge_agreement"] = ans_mod.judge_agreement(sub, METHODS4)
 
     path = config.RESULTS_DIR / "24_dense_answer_metrics.json"
     path.write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -80,8 +73,14 @@ def main():
         for m in METHODS4:
             o = r["overall"][m]
             fa = "-" if o["faithfulness"] is None else f"{o['faithfulness']:.4f}"
-            print(f"   {m:8s} Faith {fa} BERTScore {o['bertscore_f1']:.4f} BLEU {o['bleu']:.4f} "
-                  f"ROUGE-L {o['rouge_l']:.4f} tidak-tersedia {o['abstain_rate']:.3f}")
+            print(f"   {m:8s} Faith {fa} (n {o['faithfulness_n']}, semua {o['faithfulness_incl_abstain']:.4f}, "
+                  f"Qwen {o['faithfulness_qwen']:.4f}, Qwen semua {o['faithfulness_qwen_incl_abstain']:.4f}) "
+                  f"BERTScore {o['bertscore_f1']:.4f} BLEU {o['bleu']:.4f} ROUGE-L {o['rouge_l']:.4f} "
+                  f"tidak-tersedia {o['abstain_rate']:.3f} abstain-murni {o['abstain_only_n']}")
+        for m, a in r["judge_agreement"].items():
+            print(f"   juri {m:8s} n {a['n_pid']} Haiku {a['haiku']:.4f} Qwen {a['qwen']:.4f} "
+                  f"Qwen-Haiku {a['qwen_minus_haiku']:+.4f} (Qwen lebih tinggi {a['qwen_higher']}, Haiku lebih tinggi "
+                  f"{a['haiku_higher']}, sama {a['equal']}) Spearman {a['spearman']:.3f}")
         for k, tests in r["significance"].items():
             for t in tests:
                 print(f"   [{k}] {t['pair']}: delta {t['delta']:+.4f} CI [{t['ci95'][0]:+.4f}, {t['ci95'][1]:+.4f}] "
