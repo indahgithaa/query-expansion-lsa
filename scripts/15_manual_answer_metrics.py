@@ -4,10 +4,15 @@ Aturan pemilihan contoh (ditetapkan sebelum jawaban dilihat): unit yang sama den
 retrieval, yaitu qid 63 skenario TPL, pada seed pertama tempat unit itu menjadi data uji (seed 2), metode LSA-QE.
 Setiap nilai antara dihitung ulang dari rumus lalu dicocokkan dengan skor yang tersimpan.
 
-Masukan : results/05_prompt_map.csv, results/04_test_runs.jsonl, kaggle/input/prompts.jsonl,
-          results/generation/answers.jsonl, results/generation/faithfulness.jsonl, results/09_answer_scores_local.csv
+Faithfulness memakai juri utama Claude Haiku 5.5 (keputusan 2026-12-09 di reports/DECISIONS.md); jawaban abstain murni
+bernilai kosong sesuai scripts/10_eval_answers.py. Jawaban acuan diambil dari dataset QA seperti scripts/05_build_prompts.py.
+
+Masukan : results/05_prompt_map.csv, results/04_test_runs.jsonl, korpus dan dataset QA,
+          results/generation/answers.jsonl, results/generation/faithfulness_haiku.jsonl,
+          results/09_answer_scores_local.csv
 Keluaran: results/15_manual_answer_metrics.md, results/15_manual_answer_metrics.json
 """
+import importlib.util
 import json
 import math
 from collections import Counter, defaultdict
@@ -17,14 +22,18 @@ import pandas as pd
 from qe_lsa import config
 from qe_lsa.answer_metrics import bleu as bleu_lib
 from qe_lsa.answer_metrics import rouge_l as rouge_lib
+from qe_lsa.data import load_corpus
 from qe_lsa.text import tokenize
 
 QID, SCENARIO, METHOD = 63, "TPL", "LSA-QE"
 TOL = 1e-6
-# Terjemahan penulis atas keluaran juri RAGAS (asli berbahasa Inggris).
-STATEMENT_ID = ["Metode skrining status gizi yang direkomendasikan dalam konteks adalah StrongKidz.",
-                "StrongKidz digunakan sebagai alat skrining utama untuk anak di rumah sakit.",
-                "Paediatrics Yorkhill Malnutrition Score (PYMS) digunakan sebagai alat pembanding skrining status gizi."]
+
+
+def _script(name):
+    spec = importlib.util.spec_from_file_location(name, config.ROOT / "scripts" / f"{name}.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
 
 
 def f4(x):
@@ -105,15 +114,15 @@ def main():
     unit = unit[unit.seed == seed]
     pid = unit.loc[unit.method == METHOD, "pid"].item()
 
-    prompt = next(json.loads(l) for l in (config.ROOT / "kaggle/input/prompts.jsonl").open(encoding="utf-8")
-                  if json.loads(l)["pid"] == pid)
     answers = {json.loads(l)["pid"]: json.loads(l)["answer"]
                for l in (config.RESULTS_DIR / "generation/answers.jsonl").open(encoding="utf-8")}
     faith = {json.loads(l)["pid"]: json.loads(l)
-             for l in (config.RESULTS_DIR / "generation/faithfulness.jsonl").open(encoding="utf-8")}
+             for l in (config.RESULTS_DIR / "generation/faithfulness_haiku.jsonl").open(encoding="utf-8")}
+    abstain_only = _script("10_eval_answers").ABSTAIN_ONLY
     stored = pd.read_csv(config.RESULTS_DIR / "09_answer_scores_local.csv", dtype={"pid": str}).set_index("pid")
     runs = pd.read_json(config.RESULTS_DIR / "04_test_runs.jsonl", lines=True)
     run = runs[(runs.seed == seed) & (runs.scenario == SCENARIO) & (runs.qid == QID) & (runs.method == METHOD)].iloc[0]
+    prompt = {"question": run.question, "reference": next(q.answer for q in load_corpus().qas if q.qid == QID)}
 
     cand_raw, ref_raw = answers[pid], prompt["reference"]
     cand, ref = tokenize(cand_raw), tokenize(ref_raw)
@@ -191,21 +200,24 @@ def main():
 
     # Faithfulness
     fr = faith[pid]
-    n_sup = sum(v["verdict"] for v in fr["verdicts"])
-    score = n_sup / len(fr["statements"])
-    assert abs(score - fr["faithfulness"]) < TOL and len(STATEMENT_ID) == len(fr["statements"])
+    assert cand_raw.strip() != abstain_only, "contoh harus bukan jawaban abstain murni"
+    n_sup = sum(1 if v["verdict"] else 0 for v in fr["verdicts"])
+    score = n_sup / len(fr["verdicts"])
+    assert abs(score - fr["faithfulness"]) < TOL
+    zeros = [v for v in fr["verdicts"] if not v["verdict"]]
     md += ["\n## Faithfulness\n",
-           "Langkah 1 dan 2 dikerjakan juri LLM (Qwen3.8-27B INT4, RAGAS 0.4.3): jawaban dipecah menjadi pernyataan, "
-           "lalu setiap pernyataan diberi vonis 1 (didukung lima chunk konteks) atau 0. Keluaran juri berbahasa "
-           "Inggris; terjemahan di bawah dibuat penulis.\n",
-           table(["No", "Pernyataan (terjemahan)", "Pernyataan asli", "Vonis"],
-                 [(k, STATEMENT_ID[k - 1], s, fr["verdicts"][k - 1]["verdict"])
-                  for k, s in enumerate(fr["statements"], 1)]),
-           f"\nFaithfulness = pernyataan didukung / seluruh pernyataan = {n_sup}/{len(fr['statements'])} = "
-           f"**{f4(score)}**\n",
-           "Alasan juri untuk pernyataan bervonis 0 (dikutip apa adanya):\n",
-           "> " + next(v["reason"] for v in fr["verdicts"] if v["verdict"] == 0)]
-    out["faithfulness"] = {"n_statements": len(fr["statements"]), "n_supported": n_sup, "score": score}
+           "Langkah 1 dan 2 dikerjakan juri LLM (Claude Haiku 5.5, prompt RAGAS 0.4.3): jawaban dipecah menjadi "
+           f"{len(fr['statements'])} pernyataan, lalu setiap pernyataan diberi vonis 1 (didukung lima chunk konteks) "
+           "atau 0. Pernyataan dikutip apa adanya dari keluaran juri.\n",
+           table(["No", "Pernyataan", "Vonis"],
+                 [(k, v["statement"].replace("|", "/"), v["verdict"]) for k, v in enumerate(fr["verdicts"], 1)]),
+           f"\nFaithfulness = pernyataan didukung / seluruh pernyataan = {n_sup}/{len(fr['verdicts'])} = "
+           f"**{f4(score)}** (file hasil: {f4(fr['faithfulness'])}).\n"]
+    if zeros:
+        md += ["Alasan juri untuk pernyataan bervonis 0 (dikutip apa adanya):\n"]
+        md += ["> " + v["reason"] + "\n" for v in zeros]
+    out["faithfulness"] = {"judge": "claude-haiku-5-5", "n_statements": len(fr["verdicts"]), "n_supported": n_sup,
+                           "score": score, "verdicts": fr["verdicts"]}
 
     # Rekap ketiga metode pada unit yang sama
     rows = []
@@ -213,7 +225,8 @@ def main():
         q = unit.loc[unit.method == meth, "pid"].item()
         rk = int(runs[(runs.seed == seed) & (runs.scenario == SCENARIO) & (runs.qid == QID) & (runs.method == meth)]
                  ["rank"].iloc[0])
-        rows.append((meth, rk, f4(faith[q]["faithfulness"]), f4(stored.loc[q, "bertscore_f1"]),
+        fa = "- (abstain murni)" if answers[q].strip() == abstain_only else f4(faith[q]["faithfulness"])
+        rows.append((meth, rk, fa, f4(stored.loc[q, "bertscore_f1"]),
                      f4(stored.loc[q, "bleu"]), f4(stored.loc[q, "rouge_l"])))
     md += ["\n## Rekapitulasi ketiga metode pada unit yang sama\n",
            table(["Metode", "Peringkat chunk acuan", "Faithfulness", "BERTScore F1", "BLEU", "ROUGE-L"], rows)]

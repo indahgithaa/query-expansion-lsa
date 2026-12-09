@@ -1,5 +1,8 @@
 """Metrik performa retrieval dan uji signifikansi pada data uji (Subbab 4.11, Tabel 4.53–4.56).
 
+Uji utama: MRR (`significance`). Uji sekunder (keputusan 2026-12-09 di reports/DECISIONS.md): Recall@10 dan NDCG@10
+dengan prosedur yang sama, Holm atas pasangan per metrik (`significance_secondary`). Angka kegagalan = 1 − Recall@10.
+
 Masukan : results/04_test_runs.jsonl
 Keluaran: results/07_retrieval_metrics.json
 """
@@ -11,8 +14,10 @@ import pandas as pd
 
 from qe_lsa import config
 from qe_lsa.data import QTYPES
-from qe_lsa.evaluate import aggregate, holm, stratified_bootstrap, verdict, wilcoxon_test
+from qe_lsa.evaluate import aggregate, holm, stratified_bootstrap, unit_metrics, verdict, wilcoxon_test
 from qe_lsa.pipeline import METHODS
+
+SECONDARY = ("r@10", "ndcg10")
 
 
 def load_wide(df: pd.DataFrame) -> pd.DataFrame:
@@ -35,20 +40,29 @@ def report(wide: pd.DataFrame, methods=METHODS, pairs=config.PAIRS) -> dict:
         out["robustness"][m] = {"mrr_tpl": tpl["mrr"], "mrr_para": para["mrr"], "gap": tpl["mrr"] - para["mrr"],
                                 "fail_tpl": tpl["fail_rate"], "fail_para": para["fail_rate"]}
 
-    rr = {m: 1.0 / wide[m].to_numpy(dtype=float) for m in methods}
     strata = (wide["seed"].astype(str) + "|" + wide["scenario"]).to_numpy()
+    rr = {m: 1.0 / wide[m].to_numpy(dtype=float) for m in methods}
+    out["significance"] = paired_tests(rr, strata, pairs, "delta_mrr")
+    out["significance_secondary"] = {}
+    for k in SECONDARY:
+        vals = {m: np.array([unit_metrics(int(r))[k] for r in wide[m]], dtype=float) for m in methods}
+        out["significance_secondary"][k] = paired_tests(vals, strata, pairs, "delta")
+    return out
+
+
+def paired_tests(vals: dict, strata, pairs, delta_key: str) -> list[dict]:
+    """Selisih berpasangan per unit, bootstrap berstrata, Wilcoxon, Holm atas pasangan, aturan dua syarat."""
     tests = []
     for a, b in pairs:
-        d = rr[a] - rr[b]
+        d = vals[a] - vals[b]
         lo, hi = stratified_bootstrap(d, strata)
-        tests.append({"pair": f"{a} vs {b}", "delta_mrr": float(d.mean()), "ci95": [lo, hi],
+        tests.append({"pair": f"{a} vs {b}", delta_key: float(d.mean()), "ci95": [lo, hi],
                       "wins": int((d > 0).sum()), "losses": int((d < 0).sum()), "ties": int((d == 0).sum()),
                       **wilcoxon_test(d)})
     for t, p_adj in zip(tests, holm([t["p"] for t in tests])):
         t["p_holm"] = p_adj
         t["significant"] = verdict(p_adj, tuple(t["ci95"]))
-    out["significance"] = tests
-    return out
+    return tests
 
 
 def main():

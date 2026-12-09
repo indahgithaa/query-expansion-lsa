@@ -1,0 +1,152 @@
+{
+  "qid": 63,
+  "seed": 2,
+  "doc_id": "D029",
+  "ref_cid": "D029:P0008:C000",
+  "qtype": "Skrining",
+  "paraphrase": {
+    "sha256": "52ef5931efbe40c754a89d0f5d0cecb9ea55ef488553bcbe6047e5d89fe16f81",
+    "first8": "52ef5931efbe40c7",
+    "int": 5976093301554430151,
+    "index": 5,
+    "text": "Alat penapis status gizi apa yang disarankan dipakai?"
+  },
+  "tokens": {
+    "TPL": [
+      "metode",
+      "skrining",
+      "status",
+      "gizi",
+      "direkomendasikan"
+    ],
+    "PARA": [
+      "alat",
+      "penapis",
+      "status",
+      "gizi",
+      "disarankan",
+      "dipakai"
+    ]
+  },
+  "rm3": {
+    "fb": [
+      "D029:P0031:C002",
+      "D029:P0032:C000",
+      "D029:P0010:C000"
+    ],
+    "alpha": [
+      0.6214475994064077,
+      0.23263265305113306,
+      0.1459197475424592
+    ],
+    "terms": {
+      "gizi": 0.1450323751645807,
+      "nilai": 0.04517891386615839,
+      "skrining": 0.04370984712567823,
+      "tinggi": 0.03665335685979903,
+      "strongkidz": 0.03496787770054258,
+      "kejadian": 0.026225908275406936,
+      "menduga": 0.026225908275406936,
+      "antropometri": 0.020686478550351554,
+      "badan": 0.017916763687823863,
+      "alat": 0.10081727218360462,
+      "anak": 0.01748393885027129,
+      "balita": 0.01748393885027129,
+      "diare": 0.01748393885027129,
+      "ndp": 0.01748393885027129,
+      "penelitian": 0.01748393885027129,
+      "pyms": 0.01748393885027129,
+      "sakit": 0.01748393885027129,
+      "sensitivitas": 0.01748393885027129,
+      "spesifisitas": 0.01748393885027129,
+      "status": 0.09522984865820558
+    }
+  },
+  "lsaqe": {
+    "in_vocab": [
+      "alat",
+      "status",
+      "gizi",
+      "disarankan",
+      "dipakai"
+    ],
+    "expansion": [
+      [
+        "anak",
+        0.5610473953523437,
+        1.3930145979172737
+      ],
+      [
+        "skrining",
+        0.5605001731824533,
+        1.3916559097257302
+      ],
+      [
+        "mengidentifikasi",
+        0.5229742437373959,
+        1.2984834470239832
+      ],
+      [
+        "malnutrisi",
+        0.5034728683392026,
+        1.250063828941472
+      ],
+      [
+        "buruk",
+        0.4584872664470592,
+        1.138369878214732
+      ],
+      [
+        "menilai",
+        0.4579403023930946,
+        1.1370118308946293
+      ],
+      [
+        "pembahasan",
+        0.4517967260988839,
+        1.121758054596676
+      ],
+      [
+        "mendeteksi",
+        0.4466552608608501,
+        1.1089924020143889
+      ],
+      [
+        "memiliki",
+        0.43522389038019316,
+        1.080609655591058
+      ],
+      [
+        "berdasarkan",
+        0.4349946163098055,
+        1.0800403950800572
+      ]
+    ]
+  },
+  "ranks": {
+    "Baseline": {
+      "TPL": 20,
+      "TPL_score": 2.450439910302934,
+      "TPL_n_positive": 42,
+      "PARA": 43,
+      "PARA_score": 0.0,
+      "PARA_n_positive": 37
+    },
+    "RM3": {
+      "TPL": 3,
+      "TPL_score": 1.2045054298719744,
+      "TPL_n_positive": 102,
+      "PARA": 6,
+      "PARA_score": 0.7090844564728418,
+      "PARA_n_positive": 70
+    },
+    "LSA-QE": {
+      "TPL": 1,
+      "TPL_score": 20.754197690439653,
+      "TPL_n_positive": 71,
+      "PARA": 5,
+      "PARA_score": 10.918917778960985,
+      "PARA_n_positive": 54
+    }
+  }
+}
