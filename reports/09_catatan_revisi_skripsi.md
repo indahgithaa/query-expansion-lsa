@@ -65,7 +65,7 @@ Angka diambil dari `results/31_human_eval_analysis.md`. Evaluasi ini ditulis seb
 | 6.2, setelah pembahasan Faithfulness | Makna hasil, korelasi dengan metrik otomatis, catatan ahli, keterbatasan |
 | 7.1 poin 2 | Satu kalimat: menurut ahli gizi, tidak ada selisih signifikan antara LSA-QE dan kedua pembanding |
 | 7.2 saran 6 | Tetap berlaku, karena ahli menilai jawaban, bukan vonis Faithfulness. Dapat ditambah saran jumlah soal yang lebih besar |
-| Lampiran | Surat pernyataan validator, instrumen dan rubrik (`results/26_human_eval_pairs_instructions.html`), tabel penilaian per soal (bagian akhir `results/31_human_eval_analysis.md`) |
+| Lampiran | Surat pernyataan validator, instrumen dan rubrik (`results/26_human_eval_pairs_instructions.html`), tabel penilaian per soal (bagian akhir `results/31_human_eval_analysis.md`), isi jawaban lengkap (`results/32_human_eval_appendix.md`) |
 
 Bahan pembahasan 6.2:
 

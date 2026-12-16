@@ -31,9 +31,11 @@ RM3 tidak dinilai ahli karena memperoleh MRR terendah pada subset bersih (0,2801
 | `results/31_human_eval_ratings.csv` | Data rapi: satu baris per jawaban |
 | `results/31_human_eval_analysis.json`, `.md` | Hasil hitung dan tabel |
 | `tests/test_human_eval.py` | Pengujian fungsi Krippendorff's alpha |
+| `scripts/32_human_eval_appendix.py`, `results/32_human_eval_appendix.md` | Lampiran: pertanyaan, jawaban acuan, kedua jawaban, nilai, dan catatan ahli untuk 40 soal |
 
 ```bash
 PYTHONPATH=. python scripts/31_human_eval_analysis.py
+PYTHONPATH=. python scripts/32_human_eval_appendix.py
 python -m pytest tests/test_human_eval.py
 ```
 
