@@ -51,3 +51,27 @@ Tanggal: 2026-11-11. Daftar ini membandingkan isi Bab 1–4 dengan kode dan hasi
 - Penurunan MRR dari TPL ke PARA hampir sama pada ketiga metode (±0,06). LSA-QE unggul di kedua skenario, tetapi tidak membuat sistem lebih tahan terhadap parafrasa (`results/07_retrieval_metrics.json`).
 - RM3 memasukkan angka murni (misalnya penomoran subbab) ke model relevansi, sedangkan LSA membuangnya.
 - Ejaan berbeda antarlaporan (strongkids vs StrongKidz) membuat sebagian *term* ekspansi LSA tidak berkontribusi.
+
+## F. Evaluasi ahli gizi (2026-12-16): penempatan di skripsi
+
+Angka diambil dari `results/31_human_eval_analysis.md`. Evaluasi ini ditulis sebagai analisis tambahan (eksploratif). Rumusan masalah dan tujuan tidak perlu diubah.
+
+| Lokasi | Isi |
+|---|---|
+| 2.11.4 (baru) | Krippendorff's alpha; uji binomial dan korelasi Spearman cukup singkat. Perlu pustaka |
+| 3.7.3 (baru) Penilaian Ahli Gizi | Jumlah dan kualifikasi ahli, 40 soal (80 jawaban), LSA-QE berpasangan dengan Baseline (20) dan Dense (20), nama metode disamarkan, kriteria, alasan RM3 tidak dinilai |
+| 4.13.7 (baru) | Rancangan tabel hasil, rata-rata dua penilai per jawaban, uji Wilcoxon dan binomial, Holm atas dua pasangan |
+| 6.1, setelah Tabel 6.14 | Tabel Kebenaran/Kelengkapan, tabel preferensi dan keamanan, kesepakatan antarpenilai |
+| 6.2, setelah pembahasan Faithfulness | Makna hasil, korelasi dengan metrik otomatis, catatan ahli, keterbatasan |
+| 7.1 poin 2 | Satu kalimat: menurut ahli gizi, tidak ada selisih signifikan antara LSA-QE dan kedua pembanding |
+| 7.2 saran 6 | Tetap berlaku, karena ahli menilai jawaban, bukan vonis Faithfulness. Dapat ditambah saran jumlah soal yang lebih besar |
+| Lampiran | Surat pernyataan validator, instrumen dan rubrik (`results/26_human_eval_pairs_instructions.html`), tabel penilaian per soal (bagian akhir `results/31_human_eval_analysis.md`) |
+
+Bahan pembahasan 6.2:
+
+- Arah nilai condong ke LSA-QE pada kedua pasangan, tetapi tidak signifikan. Jangan ditulis "LSA-QE lebih baik menurut ahli" atau "setara"; 20 soal per pasangan terlalu sedikit untuk menyimpulkan keduanya.
+- BERTScore, BLEU, dan ROUGE-L berkorelasi sedang dengan nilai ahli (rho 0,46–0,53), sedangkan Faithfulness hampir tidak berkorelasi (0,05). Ini mendukung kalimat di 6.2 bahwa Faithfulness mencerminkan kepatuhan pada konteks, bukan ketepatan jawaban.
+- Alpha sekitar 0,5 berarti kesepakatan antarpenilai terbatas; hasil per penilai perlu ikut ditampilkan.
+- Tipe PES: P1 mencatat pada S16 dan S18–S20 bahwa kalimat pertanyaan (misalnya "Bagaimana menyusun diagnosis gizi …") tidak sejalan dengan jawaban acuan yang berisi diagnosis. Ini keterbatasan dataset dan dapat ikut menjelaskan rendahnya nilai tipe PES.
+
+Jumlah ahli adalah dua. Project 30 diisi satu orang dengan dua akun karena lupa akun pertamanya (dikonfirmasi pengguna 2026-12-16). Kode, contoh perhitungan, tabel, dan draf kalimat ada di `reports/10_penilaian_ahli_gizi.md`.
