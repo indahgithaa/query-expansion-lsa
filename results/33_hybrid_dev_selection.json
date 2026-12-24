@@ -1,0 +1,411 @@
+{
+  "n_units": 1026,
+  "criterion": "mean(MRR_TPL, MRR_PARA), dev seed 1-3",
+  "consistency_with_previous": {
+    "Baseline": [
+      0.2635026234556681,
+      0.2635026234556681
+    ],
+    "LSA-QE": [
+      0.3281034682408197,
+      0.3281034682408197
+    ],
+    "Dense": [
+      0.28774586241415245,
+      0.28774586241415245
+    ]
+  },
+  "components": {
+    "Baseline": 0.2635026234556681,
+    "LSA-QE": 0.3281034682408197,
+    "Dense": 0.28774586241415245,
+    "LSI": 0.2814876802493833
+  },
+  "grid": [
+    {
+      "method": "BM25+Dense",
+      "config": "cc=0.1",
+      "PARA": 0.29421422755828125,
+      "TPL": 0.3437798637961789,
+      "criterion": 0.3189970456772301
+    },
+    {
+      "method": "BM25+Dense",
+      "config": "cc=0.2",
+      "PARA": 0.30976179220985406,
+      "TPL": 0.3580927439524562,
+      "criterion": 0.33392726808115514
+    },
+    {
+      "method": "BM25+Dense",
+      "config": "cc=0.3",
+      "PARA": 0.30725540370455945,
+      "TPL": 0.35825220354764253,
+      "criterion": 0.33275380362610096
+    },
+    {
+      "method": "BM25+Dense",
+      "config": "cc=0.4",
+      "PARA": 0.2956646372334237,
+      "TPL": 0.3603956311761575,
+      "criterion": 0.3280301342047906
+    },
+    {
+      "method": "BM25+Dense",
+      "config": "cc=0.5",
+      "PARA": 0.2849425224248658,
+      "TPL": 0.3497952859995858,
+      "criterion": 0.3173689042122258
+    },
+    {
+      "method": "BM25+Dense",
+      "config": "cc=0.6",
+      "PARA": 0.27361769602961666,
+      "TPL": 0.33703688498168066,
+      "criterion": 0.30532729050564866
+    },
+    {
+      "method": "BM25+Dense",
+      "config": "cc=0.7",
+      "PARA": 0.2589977858109732,
+      "TPL": 0.3254088269830651,
+      "criterion": 0.2922033063970192
+    },
+    {
+      "method": "BM25+Dense",
+      "config": "cc=0.8",
+      "PARA": 0.24303251221216843,
+      "TPL": 0.319281089153943,
+      "criterion": 0.2811568006830557
+    },
+    {
+      "method": "BM25+Dense",
+      "config": "cc=0.9",
+      "PARA": 0.2371004511414895,
+      "TPL": 0.3078635951161713,
+      "criterion": 0.2724820231288304
+    },
+    {
+      "method": "BM25+Dense",
+      "config": "rrf=1",
+      "PARA": 0.28840287129919384,
+      "TPL": 0.3523172516526111,
+      "criterion": 0.32036006147590246
+    },
+    {
+      "method": "BM25+Dense",
+      "config": "rrf=10",
+      "PARA": 0.3061783364193915,
+      "TPL": 0.3571928515872615,
+      "criterion": 0.33168559400332653
+    },
+    {
+      "method": "BM25+Dense",
+      "config": "rrf=100",
+      "PARA": 0.30548492402025085,
+      "TPL": 0.35398778729207,
+      "criterion": 0.32973635565616044
+    },
+    {
+      "method": "BM25+Dense",
+      "config": "rrf=30",
+      "PARA": 0.3078406826910248,
+      "TPL": 0.3547671778033475,
+      "criterion": 0.3313039302471862
+    },
+    {
+      "method": "BM25+Dense",
+      "config": "rrf=60",
+      "PARA": 0.30548651458349946,
+      "TPL": 0.3538751490638935,
+      "criterion": 0.32968083182369645
+    },
+    {
+      "method": "LSA-QE+Dense",
+      "config": "cc=0.1",
+      "PARA": 0.30563367038199984,
+      "TPL": 0.3543415102022071,
+      "criterion": 0.32998759029210345
+    },
+    {
+      "method": "LSA-QE+Dense",
+      "config": "cc=0.2",
+      "PARA": 0.3228198985912461,
+      "TPL": 0.35824892690059773,
+      "criterion": 0.3405344127459219
+    },
+    {
+      "method": "LSA-QE+Dense",
+      "config": "cc=0.3",
+      "PARA": 0.3275953891219692,
+      "TPL": 0.36267804030386525,
+      "criterion": 0.34513671471291724
+    },
+    {
+      "method": "LSA-QE+Dense",
+      "config": "cc=0.4",
+      "PARA": 0.325251277065284,
+      "TPL": 0.360171811448838,
+      "criterion": 0.34271154425706096
+    },
+    {
+      "method": "LSA-QE+Dense",
+      "config": "cc=0.5",
+      "PARA": 0.3261107016951348,
+      "TPL": 0.3551005763428512,
+      "criterion": 0.340605639018993
+    },
+    {
+      "method": "LSA-QE+Dense",
+      "config": "cc=0.6",
+      "PARA": 0.323738148017844,
+      "TPL": 0.3532412939608296,
+      "criterion": 0.33848972098933683
+    },
+    {
+      "method": "LSA-QE+Dense",
+      "config": "cc=0.7",
+      "PARA": 0.32179235703646614,
+      "TPL": 0.3547952079427635,
+      "criterion": 0.33829378248961484
+    },
+    {
+      "method": "LSA-QE+Dense",
+      "config": "cc=0.8",
+      "PARA": 0.3209920502583212,
+      "TPL": 0.35483928158129924,
+      "criterion": 0.33791566591981026
+    },
+    {
+      "method": "LSA-QE+Dense",
+      "config": "cc=0.9",
+      "PARA": 0.3166259026468153,
+      "TPL": 0.34917595101895266,
+      "criterion": 0.33290092683288397
+    },
+    {
+      "method": "LSA-QE+Dense",
+      "config": "rrf=1",
+      "PARA": 0.3329714233041559,
+      "TPL": 0.37303435927903134,
+      "criterion": 0.3530028912915936
+    },
+    {
+      "method": "LSA-QE+Dense",
+      "config": "rrf=10",
+      "PARA": 0.33815873665729435,
+      "TPL": 0.37010042169297724,
+      "criterion": 0.35412957917513577
+    },
+    {
+      "method": "LSA-QE+Dense",
+      "config": "rrf=100",
+      "PARA": 0.33292973685445004,
+      "TPL": 0.3698013250620111,
+      "criterion": 0.35136553095823053
+    },
+    {
+      "method": "LSA-QE+Dense",
+      "config": "rrf=30",
+      "PARA": 0.33378321602868344,
+      "TPL": 0.37083158340134975,
+      "criterion": 0.35230739971501657
+    },
+    {
+      "method": "LSA-QE+Dense",
+      "config": "rrf=60",
+      "PARA": 0.33320343155154164,
+      "TPL": 0.36981461593970577,
+      "criterion": 0.3515090237456237
+    },
+    {
+      "method": "LSA-QE+LSI",
+      "config": "cc=0.1",
+      "PARA": 0.2903505776931785,
+      "TPL": 0.3045349256168478,
+      "criterion": 0.29744275165501316
+    },
+    {
+      "method": "LSA-QE+LSI",
+      "config": "cc=0.2",
+      "PARA": 0.2995166632595278,
+      "TPL": 0.32435102207100636,
+      "criterion": 0.3119338426652671
+    },
+    {
+      "method": "LSA-QE+LSI",
+      "config": "cc=0.3",
+      "PARA": 0.30677421742282246,
+      "TPL": 0.3292133454534383,
+      "criterion": 0.3179937814381304
+    },
+    {
+      "method": "LSA-QE+LSI",
+      "config": "cc=0.4",
+      "PARA": 0.3169822188075265,
+      "TPL": 0.3326100017426057,
+      "criterion": 0.32479611027506605
+    },
+    {
+      "method": "LSA-QE+LSI",
+      "config": "cc=0.5",
+      "PARA": 0.3210130453856664,
+      "TPL": 0.34225995624447886,
+      "criterion": 0.3316365008150726
+    },
+    {
+      "method": "LSA-QE+LSI",
+      "config": "cc=0.6",
+      "PARA": 0.32168579304767553,
+      "TPL": 0.34427629417168204,
+      "criterion": 0.3329810436096788
+    },
+    {
+      "method": "LSA-QE+LSI",
+      "config": "cc=0.7",
+      "PARA": 0.3228314342774945,
+      "TPL": 0.3452473061462708,
+      "criterion": 0.3340393702118827
+    },
+    {
+      "method": "LSA-QE+LSI",
+      "config": "cc=0.8",
+      "PARA": 0.3193451448756695,
+      "TPL": 0.3459628559745796,
+      "criterion": 0.33265400042512455
+    },
+    {
+      "method": "LSA-QE+LSI",
+      "config": "cc=0.9",
+      "PARA": 0.3191616583547765,
+      "TPL": 0.3462923669029294,
+      "criterion": 0.33272701262885296
+    },
+    {
+      "method": "LSA-QE+LSI",
+      "config": "rrf=1",
+      "PARA": 0.311271756717704,
+      "TPL": 0.32444509893267753,
+      "criterion": 0.3178584278251908
+    },
+    {
+      "method": "LSA-QE+LSI",
+      "config": "rrf=10",
+      "PARA": 0.3109789704581281,
+      "TPL": 0.3270440563554116,
+      "criterion": 0.31901151340676986
+    },
+    {
+      "method": "LSA-QE+LSI",
+      "config": "rrf=100",
+      "PARA": 0.3069821248438506,
+      "TPL": 0.3261601202062269,
+      "criterion": 0.3165711225250388
+    },
+    {
+      "method": "LSA-QE+LSI",
+      "config": "rrf=30",
+      "PARA": 0.30781993601258156,
+      "TPL": 0.3261889530866543,
+      "criterion": 0.31700444454961796
+    },
+    {
+      "method": "LSA-QE+LSI",
+      "config": "rrf=60",
+      "PARA": 0.30737889620567155,
+      "TPL": 0.32624618447685916,
+      "criterion": 0.3168125403412654
+    }
+  ],
+  "selected": {
+    "LSA-QE+Dense": {
+      "config": "rrf=10",
+      "TPL": 0.37010042169297724,
+      "PARA": 0.33815873665729435,
+      "criterion": 0.35412957917513577
+    },
+    "BM25+Dense": {
+      "config": "cc=0.2",
+      "TPL": 0.3580927439524562,
+      "PARA": 0.30976179220985406,
+      "criterion": 0.33392726808115514
+    },
+    "LSA-QE+LSI": {
+      "config": "cc=0.7",
+      "TPL": 0.3452473061462708,
+      "PARA": 0.3228314342774945,
+      "criterion": 0.3340393702118827
+    }
+  },
+  "leave_one_seed_out": {
+    "LSA-QE+Dense": [
+      {
+        "held_out_seed": 1,
+        "selected_on_other_two": "rrf=1",
+        "heldout_selected": 0.3227608960822952,
+        "heldout_full_selection": 0.3361442088051386,
+        "heldout_best": 0.3363667161711625
+      },
+      {
+        "held_out_seed": 2,
+        "selected_on_other_two": "rrf=10",
+        "heldout_selected": 0.39377801315739547,
+        "heldout_full_selection": 0.39377801315739547,
+        "heldout_best": 0.3982896406196619
+      },
+      {
+        "held_out_seed": 3,
+        "selected_on_other_two": "rrf=10",
+        "heldout_selected": 0.3324008424692614,
+        "heldout_full_selection": 0.3324008424692614,
+        "heldout_best": 0.3382295164780118
+      }
+    ],
+    "BM25+Dense": [
+      {
+        "held_out_seed": 1,
+        "selected_on_other_two": "cc=0.2",
+        "heldout_selected": 0.3144111322239609,
+        "heldout_full_selection": 0.3144111322239609,
+        "heldout_best": 0.3146453356830925
+      },
+      {
+        "held_out_seed": 2,
+        "selected_on_other_two": "rrf=10",
+        "heldout_selected": 0.36967332004492837,
+        "heldout_full_selection": 0.3767451248935543,
+        "heldout_best": 0.3767451248935543
+      },
+      {
+        "held_out_seed": 3,
+        "selected_on_other_two": "cc=0.2",
+        "heldout_selected": 0.3105579473920573,
+        "heldout_full_selection": 0.3105579473920573,
+        "heldout_best": 0.3132181804869626
+      }
+    ],
+    "LSA-QE+LSI": [
+      {
+        "held_out_seed": 1,
+        "selected_on_other_two": "cc=0.7",
+        "heldout_selected": 0.30237192443597755,
+        "heldout_full_selection": 0.30237192443597755,
+        "heldout_best": 0.30237192443597755
+      },
+      {
+        "held_out_seed": 2,
+        "selected_on_other_two": "cc=0.7",
+        "heldout_selected": 0.3714362621641789,
+        "heldout_full_selection": 0.3714362621641789,
+        "heldout_best": 0.3714362621641789
+      },
+      {
+        "held_out_seed": 3,
+        "selected_on_other_two": "cc=0.7",
+        "heldout_selected": 0.32877310259976855,
+        "heldout_full_selection": 0.32877310259976855,
+        "heldout_best": 0.3311854986648068
+      }
+    ]
+  }
+}

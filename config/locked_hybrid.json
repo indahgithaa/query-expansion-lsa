@@ -1,0 +1,48 @@
+{
+  "locked_at": "2026-12-24",
+  "source": "results/33_hybrid_dev_selection.json",
+  "selected": {
+    "LSA-QE+Dense": "rrf=10",
+    "BM25+Dense": "cc=0.2",
+    "LSA-QE+LSI": "cc=0.7"
+  },
+  "pairs": [
+    [
+      "LSA-QE+Dense",
+      "Dense"
+    ],
+    [
+      "LSA-QE+Dense",
+      "LSA-QE"
+    ],
+    [
+      "LSA-QE+Dense",
+      "BM25+Dense"
+    ],
+    [
+      "LSA-QE+LSI",
+      "Dense"
+    ],
+    [
+      "LSA-QE+LSI",
+      "LSA-QE"
+    ]
+  ],
+  "embedding_sha256": [
+    "6c1fc81a40949168594e61d0409aa77172a6c0f35ec5d2f8fa29a718baf86d55",
+    "2d81618e73576fe89933078710e919a969409897da0a338f8ab50106ca7b10e5"
+  ],
+  "sha256_lf": {
+    "qe_lsa/bm25.py": "52a77549a3ff2664aa1b6163e6879e80e0b160382af11b26f5151ce50dfc2dca",
+    "qe_lsa/config.py": "9fd927efa14e8eb89b0d584cb3bdcb99da2405d649f849ac3e912848e32d2ac4",
+    "qe_lsa/data.py": "7e4cf5f76b1292af351514d5e7c6449f23e0dcc9521d88faee3408a5c92ee210",
+    "qe_lsa/evaluate.py": "30dd2e50ccef9fe0ce2aff7688ba89538efb5dd1735732169409f168fa5346bd",
+    "qe_lsa/lsa.py": "1c2ca1a14270c777ef3bdfb1d431e7fe22433ac3cd19ab3bf9ab82bc1eec5b99",
+    "qe_lsa/pipeline.py": "c250ef4e9470703afe871aee00201ddacd8bf63cb7367c0411f16b7663864873",
+    "qe_lsa/split.py": "574eb5fa26448586cb66d4aeb8250b3f12504c7028403d80f86f7a7b62025e59",
+    "qe_lsa/text.py": "5e7a063d9d68bcfe74bf32f485587c457d267042cb5954c348f7d4857bde05d5",
+    "config/paraphrases.json": "916ce83a706fe60740e63758e09b8dc765e0e352c0c3825ae5e118300fcaec5d",
+    "qe_lsa/dense.py": "3c27160c64d1eb506b41e00f0ba855e5fd48d44c10ad3df9ac23e6a6b38cc0ec",
+    "scripts/33_hybrid.py": "b6ccd7cd9849fe9a09f399ae5fefc6161a7175e6fe5d94587f305a8f2156f11a"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "dev": {
+    "n": 1026,
+    "same_rank": 1026,
+    "share": 1.0,
+    "max_top20_score_diff": 0.0
+  },
+  "test": {
+    "n": 3444,
+    "same_rank": 3444,
+    "share": 1.0,
+    "max_top20_score_diff": 4.999961853435764e-07
+  },
+  "pass": true
+}
