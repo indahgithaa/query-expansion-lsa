@@ -2,12 +2,10 @@
 
 Halaman statis di `site/`, di-deploy ke GitHub Pages (branch `gh-pages`) dan sebagai artifact claude.ai.
 
-- **Pertanyaan dataset** pada pengulangan terpilih menampilkan keluaran asli uji (`site/data/runs.json`): token,
-  kata tambahan LSA dari LSA pengulangan itu (kosinus, bobot), lima chunk BM25 berbobot, jawaban Qwen3.8-27B-INT4,
-  dan jawaban acuan.
-- **Pertanyaan lain** dijalankan langsung di browser: LSA-QE (k = 300, n = 10, γ = 2) dengan LSA dari seluruh
-  120 laporan. Di claude.ai jawabannya disusun Claude (kapabilitas `sample`) dengan instruksi prompt yang sama seperti
-  `qe_lsa/generation.py`; di GitHub Pages hanya proses retrieval yang tampil.
+- Pengguna memilih laporan (106 laporan yang masuk data uji) lalu pertanyaan dataset (template dan parafrase); tidak
+  ada kotak ketik. Yang tampil adalah keluaran asli uji (`site/data/runs.json`) pada pengulangan tempat pertanyaan itu
+  diuji: token, kata tambahan LSA dari LSA pengulangan itu (kosinus, bobot), lima chunk BM25 berbobot, jawaban
+  Qwen3.8-27B-INT4, dan jawaban acuan. Tidak ada retrieval langsung maupun pemanggilan LLM di halaman.
 - Cuplikan chunk yang memuat penanda de-identifikasi (`<NAMA>`, `<TGL>`, ...) tidak ditampilkan.
 
 ## Membangun data (`site/data`)
