@@ -15,3 +15,10 @@ kaggle/dense_faith/input/faith_inputs.jsonl
 kaggle/dense_faith/input/faithfulness.jsonl
 kaggle/dense_faith/out_*/
 .venv-judge/
+
+# demo web: aset versi lama (besar, perlu model di browser)
+web/site/data/dense.f16.b64.txt
+web/site/model/
+web/site/lib/
+web/site/index_v1.html
+web/site/app_v1.js
